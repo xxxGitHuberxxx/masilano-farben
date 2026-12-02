@@ -74,8 +74,8 @@
   "subtitle": "Mujeres, niños y el teatro",
   "intro": "Viaja por la vida de Mary Cassatt: de Sevilla, los palcos de los teatros de París y las exposiciones impresionistas a sus cuadros de madres e hijos. Los cuadros proceden de museos que ofrecen sus imágenes libremente.",
   "ending": [
-    "Mary Cassatt muere el 14 de junio de 1926 en su casa de campo de Beaufresne, cerca de París.",
-    "Ayuda a coleccionistas estadounidenses a comprar cuadros impresionistas que hoy cuelgan en muchos museos de Estados Unidos."
+    "Mary Cassatt muere el 14 de junio de 1926 en su casa de campo de Beaufresne.",
+    "Ayuda a amigos estadounidenses como los Havemeyer a formar sus colecciones de arte; gran parte está hoy en el Metropolitan Museum."
   ],
   "epilogue": "Mary Cassatt muere en Beaufresne el 14 de junio de 1926. El camino lleva de Sevilla y los teatros de París a los cuadros de madres e hijos.",
   "life": "1844–1926"
@@ -95,8 +95,8 @@
     "when": "1881–1889",
     "mapLabel": "París",
     "intro": [
-      "Cassatt vive en París con sus padres y su hermana Lydia y pinta a mujeres y niños de su entorno.",
-      "Trabaja a menudo al pastel, porque así puede dibujar rápido y con colores intensos."
+      "Desde 1877 sus padres y su hermana Lydia viven con ella en París, y pinta a mujeres y niños de su entorno.",
+      "A menudo trabaja al pastel; los niños pequeños, que no se están quietos, son para ella un reto especial."
     ]
   },
   "cassatt1": {
@@ -104,8 +104,8 @@
     "when": "1890–1926",
     "mapLabel": "Beaufresne",
     "intro": [
-      "Tras una gran exposición de grabados japoneses en París en 1890, los cuadros de Cassatt se vuelven más claros y planos.",
-      "En 1894 compra la casa de campo de Beaufresne, al norte de París; hacia 1914 tiene que dejar de pintar por problemas de vista."
+      "En 1890 Cassatt visita con Degas una gran exposición de grabados japoneses en París y lleva algo de ello a sus propios cuadros.",
+      "Más tarde compra la casa de campo de Beaufresne, al norte de París; en 1914 tiene que dejar de pintar por problemas de vista."
     ]
   }
 });

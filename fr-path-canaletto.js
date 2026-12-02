@@ -80,10 +80,10 @@
   "subtitle": "Places, canaux et la Tamise",
   "intro": "Voyage à travers la vie de Canaletto : des places et des canaux de Venise et de Padoue jusqu’à la Tamise à Londres. La plupart des images viennent de musées qui partagent librement leurs reproductions.",
   "ending": [
-    "Canaletto meurt à Venise le 19 avril 1768.",
-    "Ses vues façonnent encore aujourd’hui l’image que l’on se fait de la Venise et du Londres du XVIIIe siècle."
+    "Canaletto meurt à Venise en 1768.",
+    "Il est célèbre pour ses vues précises de Venise, les « vedute »."
   ],
-  "epilogue": "Canaletto meurt à Venise le 19 avril 1768. Le parcours mène des places de Venise jusqu’à la Tamise, puis retour.",
+  "epilogue": "Canaletto meurt à Venise en 1768. Le parcours mène des places de Venise jusqu’à la Tamise, puis retour.",
   "life": "1697–1768"
 };
   P.stations = Object.assign(P.stations || {}, {
@@ -92,8 +92,8 @@
     "when": "1697–1739",
     "mapLabel": "Venise",
     "intro": [
-      "Giovanni Antonio Canal naît à Venise le 18 octobre 1697 ; son père peint des décors de théâtre, et le fils l’aide d’abord.",
-      "Vers 1720, il commence à peindre des vues de sa ville, qu’il vend à des voyageurs venus de toute l’Europe."
+      "Giovanni Antonio Canal naît à Venise en 1697 ; son père peint des décors de théâtre.",
+      "Il peint des vues de sa ville, d’abord pour des commanditaires vénitiens, puis aussi pour des voyageurs."
     ]
   },
   "cas2": {
@@ -101,8 +101,8 @@
     "when": "1740–1745",
     "mapLabel": "Padoue",
     "intro": [
-      "Vers 1740, moins de voyageurs viennent à Venise ; Canaletto dessine et peint désormais aussi sur la terre ferme, par exemple à Padoue.",
-      "Ces années-là naissent aussi ses eaux-fortes et de grandes vues de la place Saint-Marc."
+      "Vers 1741, Canaletto peint aussi sur la terre ferme, par exemple à Padoue.",
+      "À Venise, il peint de nouveau la place Saint-Marc et l’entrée du Grand Canal."
     ]
   },
   "cas3": {
@@ -110,8 +110,8 @@
     "when": "1746–1768",
     "mapLabel": "Londres",
     "intro": [
-      "En 1746, Canaletto part pour Londres, où vivent nombre de ses acheteurs, et, avec une courte interruption, reste près de dix ans en Angleterre.",
-      "Il peint la Tamise, le nouveau pont de Westminster et des demeures de campagne ; vers 1755, il rentre à Venise."
+      "Canaletto est très apprécié des collectionneurs anglais ; entre 1746 et 1756, il séjourne à plusieurs reprises en Angleterre.",
+      "Il peint la Tamise, des ponts, des églises et des demeures comme le château de Warwick, ainsi que des paysages imaginaires."
     ]
   }
 });
@@ -122,7 +122,7 @@
       "La vaste place Saint-Marc s’ouvre jusqu’à la basilique, à droite le haut campanile s’élève dans le ciel.",
       "Des promeneurs traversent la place, des toiles tendues pendent sous les arcades."
     ],
-    "fact": "vers 1727–1729. Metropolitan Museum of Art, New York."
+    "fact": "fin des années 1720. Metropolitan Museum of Art, New York."
   },
   "canaletto": {
     "text": [

@@ -74,8 +74,8 @@
   "subtitle": "Donne, bambini e il teatro",
   "intro": "Viaggia nella vita di Mary Cassatt: da Siviglia, dai palchi dei teatri di Parigi e dalle mostre impressioniste fino ai suoi quadri di madri e bambini. Le immagini provengono da musei che mettono liberamente a disposizione le loro riproduzioni.",
   "ending": [
-    "Mary Cassatt muore il 14 giugno 1926 nella sua casa di campagna di Beaufresne, vicino a Parigi.",
-    "Aiuta i collezionisti americani ad acquistare quadri impressionisti che oggi sono in molti musei degli Stati Uniti."
+    "Mary Cassatt muore il 14 giugno 1926 nella sua casa di campagna di Beaufresne.",
+    "Aiuta amici americani come gli Havemeyer a formare le loro collezioni d’arte; gran parte è oggi al Metropolitan Museum."
   ],
   "epilogue": "Mary Cassatt muore a Beaufresne il 14 giugno 1926. Il percorso porta da Siviglia e dai teatri di Parigi ai quadri di madri e bambini.",
   "life": "1844–1926"
@@ -95,8 +95,8 @@
     "when": "1881–1889",
     "mapLabel": "Parigi",
     "intro": [
-      "Cassatt vive a Parigi con i genitori e la sorella Lydia e dipinge donne e bambini del suo ambiente.",
-      "Lavora spesso a pastello, perché le permette di disegnare in fretta e con colori intensi."
+      "Dal 1877 i genitori e la sorella Lydia vivono con lei a Parigi, e lei dipinge donne e bambini del suo ambiente.",
+      "Lavora spesso a pastello; i bambini piccoli, che non stanno fermi, sono per lei una sfida particolare."
     ]
   },
   "cassatt1": {
@@ -104,8 +104,8 @@
     "when": "1890–1926",
     "mapLabel": "Beaufresne",
     "intro": [
-      "Dopo una grande mostra di stampe giapponesi a Parigi nel 1890, i quadri di Cassatt diventano più nitidi e piatti.",
-      "Nel 1894 compra la casa di campagna di Beaufresne, a nord di Parigi; verso il 1914 deve smettere di dipingere a causa degli occhi."
+      "Nel 1890 Cassatt visita con Degas una grande mostra di stampe giapponesi a Parigi e ne riprende alcuni elementi nei suoi quadri.",
+      "Più tardi compra la casa di campagna di Beaufresne, a nord di Parigi; nel 1914 deve smettere di dipingere a causa degli occhi."
     ]
   }
 });

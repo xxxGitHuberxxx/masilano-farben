@@ -200,10 +200,10 @@
   "cover": "gyosorio",
   "intro": "Reise mit Francisco de Goya durch sein Leben: von den heiteren Entwürfen für Wandteppiche über die Bildnisse für Adel und Hof bis zu den Kriegsjahren in Madrid. Dieser Weg ist kürzer als andere, denn nur wenige Bilder von Goya sind als freie Museumsaufnahmen verfügbar. Die Bilder stammen aus Museen, die ihre Aufnahmen frei zur Verfügung stellen.",
   "ending": [
-    "Francisco de Goya stirbt am 16. April 1828 in Bordeaux.",
+    "Francisco de Goya stirbt 1828 in Bordeaux.",
     "Seine Bildnisse zeigen Menschen seiner Zeit, vom Kind bis zum General."
   ],
-  "epilogue": "Francisco de Goya stirbt am 16. April 1828 in Bordeaux. Der Weg führt von den Entwürfen für Wandteppiche über die Bildnisse für Adel und Hof bis zu den späten Jahren.",
+  "epilogue": "Francisco de Goya stirbt 1828 in Bordeaux. Der Weg führt von den Entwürfen für Wandteppiche über die Bildnisse für Adel und Hof bis zu den späten Jahren.",
   "map": {
     "viewBox": "0 0 240 160",
     "lands": [
@@ -222,7 +222,7 @@
       },
       "mapLabel": "Madrid",
       "intro": [
-        "Francisco de Goya wird am 30. März 1746 in Fuendetodos bei Saragossa geboren.",
+        "Francisco de Goya wird 1746 in Fuendetodos bei Saragossa geboren.",
         "Ab 1775 malt er in Madrid Vorlagen für die königliche Teppichmanufaktur: fröhliche Szenen aus dem Alltag."
       ],
       "works": [
@@ -310,7 +310,7 @@
       },
       "mapLabel": "Cádiz",
       "intro": [
-        "1789 wird Goya Hofmaler. 1792 erkrankt er schwer und erholt sich in Cádiz im Haus seines Freundes Sebastián Martínez.",
+        "1792 erkrankt Goya schwer.",
         "Nach der Krankheit ist er taub."
       ],
       "works": [
@@ -342,7 +342,7 @@
       },
       "mapLabel": "Madrid",
       "intro": [
-        "1799 wird Goya erster Hofmaler. Er ist nun der gefragteste Bildnismaler Spaniens.",
+        "1799 wird Goya erster Hofmaler.",
         "Er malt Beamte, Offiziere, Kaufleute und ihre Frauen."
       ],
       "works": [
@@ -414,15 +414,15 @@
       },
       "mapLabel": "Madrid",
       "intro": [
-        "1808 marschieren französische Truppen in Spanien ein. Der Krieg dauert bis 1814.",
-        "Goya bleibt in Madrid und malt weiter Bildnisse, auch von Kindern."
+        "Goya erlebt die Grausamkeiten des Krieges auf der Iberischen Halbinsel und hält sie später in Bildern fest.",
+        "In diesen Jahren malt er weiter Bildnisse, auch von Kindern."
       ],
       "works": [
         {
           "pid": "gymaiquez",
           "text": [
             "Der Schauspieler Isidoro Máiquez schaut uns mit wachem Blick an.",
-            "Er ist einer der berühmtesten Schauspieler Spaniens."
+            "Mit Shakespeares «Othello» hat er 1802 sofort grossen Erfolg."
           ],
           "fact": "um 1807. Art Institute of Chicago."
         },
@@ -470,7 +470,7 @@
       },
       "mapLabel": "Madrid · Bordeaux",
       "intro": [
-        "1819 kauft Goya ein Landhaus bei Madrid, die «Quinta del Sordo».",
+        "Die Wände seines eigenen Hauses bemalt Goya mit den sogenannten «schwarzen» Bildern.",
         "1824 zieht er nach Bordeaux in Frankreich."
       ],
       "works": [

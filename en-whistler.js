@@ -156,7 +156,7 @@
   "intro": "Travel through the life of James McNeill Whistler: from the ships on the Thames, the sea at Trouville and the canals of Venice to the late portraits in Paris and London. The pictures come from museums that share their images freely.",
   "ending": [
     "James McNeill Whistler dies in London on 17 July 1903.",
-    "His quiet pictures in just a few tones are almost like music."
+    "He is one of the first to be captivated by the newly discovered art of Japan."
   ],
   "epilogue": "James McNeill Whistler dies in London on 17 July 1903. The journey leads from the Thames through the sea and Venice to the late portraits.",
   "life": "1834–1903"
@@ -168,7 +168,7 @@
     "mapLabel": "London",
     "intro": [
       "James McNeill Whistler is born in Lowell in the USA on 11 July 1834 and spends some of his childhood in Saint Petersburg.",
-      "In 1855 he goes to Paris to become a painter; from 1859 he lives mainly in London, by the Thames."
+      "In 1855 he goes to Paris and studies there under Charles Gleyre; afterwards he lives mainly in London, by the Thames."
     ]
   },
   "wls2": {
@@ -186,7 +186,7 @@
     "mapLabel": "London",
     "intro": [
       "Whistler gives his pictures titles like pieces of music: nocturne, symphony, arrangement.",
-      "In 1871 he paints his mother Anna, one of his best-known pictures."
+      "In 1871 he paints his mother Anna in profile."
     ]
   },
   "wls4": {
@@ -203,7 +203,7 @@
     "when": "1880–1887",
     "mapLabel": "London",
     "intro": [
-      "Back in London, Whistler paints portraits and many small watercolours.",
+      "In 1880 Whistler returns to London and paints portraits and small pictures, some in watercolour.",
       "He paints shops, beaches and markets, also in Dieppe in France."
     ]
   },
@@ -251,7 +251,7 @@
       "A young woman with red hair stands in a white dress in front of a white curtain.",
       "An animal skin lies at her feet, and she holds a flower in her hand."
     ],
-    "fact": "1861–1863. National Gallery of Art, Washington."
+    "fact": "1861–1863 and 1872. National Gallery of Art, Washington."
   },
   "wltrouville": {
     "text": [
@@ -307,7 +307,7 @@
       "The actor Henry Irving stands in the role of King Philip II of Spain.",
       "His black clothes barely stand out from the dark ground."
     ],
-    "fact": "1876. Metropolitan Museum of Art, New York."
+    "fact": "1876, reworked 1885. Metropolitan Museum of Art, New York."
   },
   "wlgoldgirl": {
     "text": [
@@ -384,7 +384,7 @@
       "Many small figures sit and stand on a bright beach.",
       "Whistler paints them with a few quick brushstrokes."
     ],
-    "fact": "1885. National Gallery of Art, Washington."
+    "fact": "probably 1885. National Gallery of Art, Washington."
   },
   "wldieppe": {
     "text": [

@@ -109,10 +109,10 @@
   "subtitle": "Esquisses, enfants et portraits d’Espagne",
   "intro": "Voyage à travers la vie de Francisco de Goya : des joyeux cartons de tapisserie et des portraits pour la noblesse et la cour jusqu’aux années de guerre à Madrid. Ce parcours est plus court que d’autres, car seuls quelques tableaux de Goya sont disponibles en reproductions libres de musées. Les images viennent de musées qui partagent librement leurs reproductions.",
   "ending": [
-    "Francisco de Goya meurt à Bordeaux le 16 avril 1828.",
+    "Francisco de Goya meurt à Bordeaux en 1828.",
     "Ses portraits montrent les gens de son temps, de l’enfant au général."
   ],
-  "epilogue": "Francisco de Goya meurt à Bordeaux le 16 avril 1828. Le parcours mène des cartons de tapisserie, en passant par les portraits pour la noblesse et la cour, à ses dernières années.",
+  "epilogue": "Francisco de Goya meurt à Bordeaux en 1828. Le parcours mène des cartons de tapisserie, en passant par les portraits pour la noblesse et la cour, à ses dernières années.",
   "life": "1746–1828"
 };
   P.stations = Object.assign(P.stations || {}, {
@@ -121,7 +121,7 @@
     "when": "1746–1787",
     "mapLabel": "Madrid",
     "intro": [
-      "Francisco de Goya naît le 30 mars 1746 à Fuendetodos, près de Saragosse.",
+      "Francisco de Goya naît en 1746 à Fuendetodos, près de Saragosse.",
       "À partir de 1775, il peint à Madrid des cartons pour la manufacture royale de tapisseries : des scènes joyeuses de la vie quotidienne."
     ]
   },
@@ -139,7 +139,7 @@
     "when": "1789–1799",
     "mapLabel": "Cadix",
     "intro": [
-      "En 1789, Goya devient peintre de la cour. En 1792, il tombe gravement malade et se remet à Cadix, chez son ami Sebastián Martínez.",
+      "En 1792, Goya tombe gravement malade.",
       "Après la maladie, il est sourd."
     ]
   },
@@ -148,7 +148,7 @@
     "when": "1800–1805",
     "mapLabel": "Madrid",
     "intro": [
-      "En 1799, Goya devient premier peintre de la cour. Il est désormais le portraitiste le plus recherché d’Espagne.",
+      "En 1799, Goya devient premier peintre de la cour.",
       "Il peint des fonctionnaires, des officiers, des marchands et leurs épouses."
     ]
   },
@@ -157,8 +157,8 @@
     "when": "1806–1812",
     "mapLabel": "Madrid",
     "intro": [
-      "En 1808, les troupes françaises envahissent l’Espagne. La guerre dure jusqu’en 1814.",
-      "Goya reste à Madrid et continue à peindre des portraits, y compris d’enfants."
+      "Goya est témoin des atrocités de la guerre dans la péninsule Ibérique et les fixe plus tard dans des tableaux.",
+      "Ces années-là, il continue à peindre des portraits, y compris d’enfants."
     ]
   },
   "gys6": {
@@ -166,7 +166,7 @@
     "when": "1814–1828",
     "mapLabel": "Madrid · Bordeaux",
     "intro": [
-      "En 1819, Goya achète une maison de campagne près de Madrid, la « Quinta del Sordo ».",
+      "Goya décore les murs de sa propre maison avec les peintures dites « noires ».",
       "En 1824, il s’installe à Bordeaux, en France."
     ]
   }
@@ -288,7 +288,7 @@
   "gymaiquez": {
     "text": [
       "L’acteur Isidoro Máiquez nous regarde d’un œil vif.",
-      "C’est l’un des acteurs les plus célèbres d’Espagne."
+      "En 1802, il connaît un succès immédiat avec « Othello » de Shakespeare."
     ],
     "fact": "vers 1807. Art Institute of Chicago."
   },

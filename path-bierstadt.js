@@ -144,10 +144,10 @@
   "cover": "abmerced",
   "intro": "Reise mit Albert Bierstadt durch sein Leben: von den Wäldern Neuenglands ins Yosemite-Tal, nach Europa und bis in die Berge Kanadas. Die Bilder stammen aus Museen, die ihre Aufnahmen frei zur Verfügung stellen.",
   "ending": [
-    "Albert Bierstadt stirbt am 18. Februar 1902 in New York.",
-    "Seine grossen Bilder der Berge im Westen machen diese Landschaften vielen Menschen bekannt, die sie nie selbst gesehen haben."
+    "Albert Bierstadt stirbt 1902 in New York.",
+    "Sein grosser Ruhm verblasst gegen Ende seines Lebens, als in Amerika der Impressionismus aufkommt."
   ],
-  "epilogue": "Albert Bierstadt stirbt am 18. Februar 1902 in New York. Der Weg führt von Neuengland über Yosemite und Europa bis nach Kanada und Alaska.",
+  "epilogue": "Albert Bierstadt stirbt 1902 in New York. Der Weg führt von Neuengland über Yosemite und Europa bis nach Kanada und Alaska.",
   "map": {
     "viewBox": "0 0 240 160",
     "lands": [
@@ -166,8 +166,8 @@
       },
       "mapLabel": "New Bedford",
       "intro": [
-        "Albert Bierstadt wird am 7. Januar 1830 in Solingen geboren, 1831 wandert die Familie nach New Bedford in Massachusetts aus.",
-        "Von 1853 bis 1857 lernt er in Düsseldorf malen und stellt 1858 in New York eine grosse Schweizer Landschaft aus."
+        "Albert Bierstadt wird 1830 in Solingen geboren; mit zwei Jahren kommt er mit seiner Familie nach New Bedford in Massachusetts.",
+        "Ab 1853 lernt er an der Kunstakademie in Düsseldorf und reist mit dem Maler Worthington Whittredge durch Deutschland, die Schweiz und Italien."
       ],
       "works": [
         {
@@ -198,8 +198,8 @@
       },
       "mapLabel": "Yosemite",
       "intro": [
-        "1859 reist Bierstadt mit dem Landvermesser Frederick W. Lander in die Rocky Mountains.",
-        "1863 verbringt er mit dem Schriftsteller Fitz Hugh Ludlow sieben Wochen im Yosemite-Tal und malt danach in New York grosse Bilder nach seinen Skizzen."
+        "1859 reist Bierstadt mit der Expedition von Oberst Frederick W. Lander in die Rocky Mountains.",
+        "1863 reist er mit dem Schriftsteller Fitz Hugh Ludlow ins Yosemite-Tal, und nach den Skizzen dieser Reise malt er seine grössten Bilder."
       ],
       "works": [
         {
@@ -230,7 +230,7 @@
       },
       "mapLabel": "Rom",
       "intro": [
-        "1867 reist Bierstadt nach London und zieht danach zwei Jahre lang durch Europa.",
+        "1867 reist Bierstadt mit seiner Frau nach Europa und zeigt in London einige seiner bekanntesten Bilder.",
         "In seinem Atelier in Rom malt er ein grosses Bild der Sierra Nevada und zeigt es in Berlin und London."
       ],
       "works": [

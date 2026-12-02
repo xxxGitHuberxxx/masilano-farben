@@ -117,10 +117,10 @@
   "subtitle": "La couleur en petits points",
   "intro": "Voyage à travers la courte vie de Georges Seurat : des petites esquisses à l’huile sur bois et des études pour l’île de la Grande Jatte jusqu’aux ports de la Manche et à la parade de cirque. Les images viennent de musées qui partagent librement leurs reproductions.",
   "ending": [
-    "Georges Seurat meurt à Paris le 29 mars 1891, à seulement 31 ans.",
+    "Georges Seurat meurt jeune, en 1891, à Paris.",
     "Avec ses points de couleur, il a fondé une manière de peindre que d’autres peintres ont poursuivie."
   ],
-  "epilogue": "Georges Seurat meurt à Paris le 29 mars 1891. Le parcours mène des premières esquisses à l’huile jusqu’à la mer, en passant par la Grande Jatte.",
+  "epilogue": "Georges Seurat meurt à Paris en 1891. Le parcours mène des premières esquisses à l’huile jusqu’à la mer, en passant par la Grande Jatte.",
   "life": "1859–1891"
 };
   P.stations = Object.assign(P.stations || {}, {
@@ -129,8 +129,8 @@
     "when": "1859–1881",
     "mapLabel": "Paris",
     "intro": [
-      "Georges Seurat naît à Paris le 2 décembre 1859 et étudie à l’École des beaux-arts à partir de 1878.",
-      "Il lit des livres sur la couleur et la lumière et peint ses premiers petits paysages."
+      "Georges Seurat naît à Paris en 1859 et étudie à l’École des beaux-arts auprès d’Henri Lehmann, élève d’Ingres.",
+      "Il étudie les théories de la couleur de son temps et peint ses premiers petits paysages."
     ]
   },
   "ses2": {
@@ -138,8 +138,8 @@
     "when": "1881–1883",
     "mapLabel": "Montfermeil",
     "intro": [
-      "Dans les villages à l’est de Paris, Seurat peint des paysans au travail, des meules et des jardins.",
-      "Les petits tableaux sur planchettes tiennent dans le couvercle de sa boîte de peinture."
+      "Seurat peint des paysans au travail, des meules et des jardins, par exemple à Montfermeil et au Raincy.",
+      "Il peint en plein air de petites études sur panneaux de bois, qu’il appelle « croquetons »."
     ]
   },
   "seurat1": {
@@ -156,8 +156,8 @@
     "when": "1886–1890",
     "mapLabel": "Manche",
     "intro": [
-      "Presque chaque été, Seurat part sur la côte de la Manche, à Honfleur, Port-en-Bessin et Gravelines.",
-      "Il y peint des ports calmes, des phares et la mer, parfois avec un cadre peint en points."
+      "À partir de 1886, Seurat peint sur la côte de la Manche, à Honfleur, Port-en-Bessin et Gravelines.",
+      "Il y peint des ports calmes, un phare et la mer."
     ]
   },
   "ses5": {
@@ -165,7 +165,7 @@
     "when": "1886–1891",
     "mapLabel": "Paris",
     "intro": [
-      "À Paris, Seurat peint désormais aussi des scènes du soir à la lumière artificielle, comme la parade devant un cirque.",
+      "À Paris, Seurat peint aussi la parade devant un cirque et des jours gris au bord de la Seine.",
       "De jeunes peintres comme Paul Signac reprennent sa manière de peindre par points de couleur."
     ]
   }

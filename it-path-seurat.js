@@ -117,10 +117,10 @@
   "subtitle": "Il colore in piccoli punti",
   "intro": "Viaggia nella breve vita di Georges Seurat: dai piccoli bozzetti a olio su tavola e dagli studi per l’isola della Grande Jatte fino ai porti della Manica e alla parata del circo. Le immagini provengono da musei che mettono liberamente a disposizione le loro riproduzioni.",
   "ending": [
-    "Georges Seurat muore a Parigi il 29 marzo 1891, a soli 31 anni.",
+    "Georges Seurat muore giovane, nel 1891, a Parigi.",
     "Con i suoi punti di colore ha fondato un modo di dipingere che altri pittori hanno proseguito."
   ],
-  "epilogue": "Georges Seurat muore a Parigi il 29 marzo 1891. Il percorso porta dai primi bozzetti a olio, passando per la Grande Jatte, fino al mare.",
+  "epilogue": "Georges Seurat muore a Parigi nel 1891. Il percorso porta dai primi bozzetti a olio, passando per la Grande Jatte, fino al mare.",
   "life": "1859–1891"
 };
   P.stations = Object.assign(P.stations || {}, {
@@ -129,8 +129,8 @@
     "when": "1859–1881",
     "mapLabel": "Parigi",
     "intro": [
-      "Georges Seurat nasce a Parigi il 2 dicembre 1859 e dal 1878 studia all’Accademia di Belle Arti.",
-      "Legge libri sul colore e sulla luce e dipinge i primi piccoli paesaggi."
+      "Georges Seurat nasce a Parigi nel 1859 e studia all’Accademia di Belle Arti con Henri Lehmann, allievo di Ingres.",
+      "Studia le teorie sul colore del suo tempo e dipinge i primi piccoli paesaggi."
     ]
   },
   "ses2": {
@@ -138,8 +138,8 @@
     "when": "1881–1883",
     "mapLabel": "Montfermeil",
     "intro": [
-      "Nei villaggi a est di Parigi Seurat dipinge contadini al lavoro, covoni e giardini.",
-      "I piccoli quadri su tavolette entrano nel coperchio della sua cassetta dei colori."
+      "Seurat dipinge contadini al lavoro, covoni e giardini, per esempio a Montfermeil e a Le Raincy.",
+      "All’aperto dipinge piccoli studi su tavolette di legno e li chiama «croquetons»."
     ]
   },
   "seurat1": {
@@ -156,8 +156,8 @@
     "when": "1886–1890",
     "mapLabel": "Manica",
     "intro": [
-      "Quasi ogni estate Seurat va sulla costa della Manica, a Honfleur, Port-en-Bessin e Gravelines.",
-      "Lì dipinge porti tranquilli, fari e il mare, a volte con una cornice dipinta a punti."
+      "Dal 1886 Seurat dipinge sulla costa della Manica, a Honfleur, Port-en-Bessin e Gravelines.",
+      "Lì dipinge porti tranquilli, un faro e il mare."
     ]
   },
   "ses5": {
@@ -165,7 +165,7 @@
     "when": "1886–1891",
     "mapLabel": "Parigi",
     "intro": [
-      "A Parigi Seurat dipinge ora anche scene serali alla luce artificiale, come la parata davanti a un circo.",
+      "A Parigi Seurat dipinge anche la parata davanti a un circo e giornate grigie sulla Senna.",
       "Giovani pittori come Paul Signac riprendono il suo modo di dipingere a punti di colore."
     ]
   }

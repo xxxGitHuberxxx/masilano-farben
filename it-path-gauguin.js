@@ -93,10 +93,6 @@
     "title": "Natura morta con teiera e frutta",
     "museum": "Metropolitan Museum of Art, New York"
   },
-  "ggpolynes": {
-    "title": "Donna polinesiana con bambini",
-    "museum": "Art Institute of Chicago"
-  },
   "ggtwowomen": {
     "title": "Due donne",
     "museum": "Metropolitan Museum of Art, New York"
@@ -113,10 +109,10 @@
   "subtitle": "Nature morte, Bretagna e mari del Sud",
   "intro": "Viaggia nella vita di Paul Gauguin: da pittore della domenica a Parigi, passando per la Bretagna e Arles, fino a Tahiti. Le immagini provengono da musei che mettono liberamente a disposizione le loro riproduzioni.",
   "ending": [
-    "Paul Gauguin muore l’8 maggio 1903 sull’isola di Hiva Oa.",
-    "I suoi colori intensi e piatti influenzano molti pittori dopo di lui."
+    "Paul Gauguin muore nel 1903 ad Atuona, sull’isola di Hiva Oa.",
+    "Poiché si allontana dai colori naturali, diventa un’ispirazione per molti artisti successivi."
   ],
-  "epilogue": "Paul Gauguin muore l’8 maggio 1903 sull’isola di Hiva Oa. Il percorso porta dalle nature morte di Parigi ai mari del Sud, passando per la Bretagna e Arles.",
+  "epilogue": "Paul Gauguin muore nel 1903 sull’isola di Hiva Oa. Il percorso porta dalle nature morte di Parigi ai mari del Sud, passando per la Bretagna e Arles.",
   "life": "1848–1903"
 };
   P.stations = Object.assign(P.stations || {}, {
@@ -125,8 +121,8 @@
     "when": "1848–1885",
     "mapLabel": "Parigi",
     "intro": [
-      "Paul Gauguin nasce a Parigi il 7 giugno 1848 e trascorre alcuni anni dell’infanzia in Perù.",
-      "Da giovane lavora alla Borsa di Parigi e dipinge nel tempo libero."
+      "Paul Gauguin nasce a Parigi nel 1848 e trascorre alcuni anni dell’infanzia in Perù.",
+      "Da giovane lavora come agente di borsa e dipinge nel tempo libero."
     ]
   },
   "ggs2": {
@@ -135,7 +131,7 @@
     "mapLabel": "Bretagna",
     "intro": [
       "Nel 1883 Gauguin lascia il lavoro e diventa pittore.",
-      "Dal 1886 dipinge a Pont-Aven, un villaggio della Bretagna dove vivono molti artisti."
+      "Dal 1886 dipinge più volte a Pont-Aven, in Bretagna."
     ]
   },
   "ggs3": {
@@ -143,8 +139,8 @@
     "when": "1888",
     "mapLabel": "Arles",
     "intro": [
-      "Nell’ottobre 1888 Gauguin si reca ad Arles, nel sud della Francia, da Vincent van Gogh.",
-      "I due dipingono insieme per circa due mesi, poi si separano dopo un litigio."
+      "Nel 1888 Gauguin si reca ad Arles, nel sud della Francia, da Vincent van Gogh, che glielo ha chiesto più volte.",
+      "Lavorano insieme solo per poco, perché i loro caratteri sono incompatibili."
     ]
   },
   "ggs4": {
@@ -152,8 +148,8 @@
     "when": "1889–1890",
     "mapLabel": "Bretagna",
     "intro": [
-      "Tornato in Bretagna, Gauguin si trasferisce nel piccolo villaggio costiero di Le Pouldu.",
-      "Dipinge campi, covoni e sé stesso, con colori sempre più intensi."
+      "Tornato in Bretagna, Gauguin dipinge anche nel villaggio costiero di Le Pouldu.",
+      "Dipinge campi, covoni e sé stesso, con campiture piatte di colore e contorni scuri."
     ]
   },
   "gauguin1": {
@@ -161,7 +157,7 @@
     "when": "1891–1893",
     "mapLabel": "Tahiti",
     "intro": [
-      "Nel 1891 Gauguin parte per Tahiti, in cerca di una vita lontana dalla grande città moderna.",
+      "Nel 1891 Gauguin parte per Tahiti, in cerca di un modo di vivere più incontaminato.",
       "Dipinge grandi alberi, capanne e gli abitanti dell’isola con colori luminosi."
     ]
   },
@@ -171,7 +167,7 @@
     "mapLabel": "Bretagna",
     "intro": [
       "Nel 1893 Gauguin torna in Francia ed espone a Parigi i suoi quadri di Tahiti.",
-      "Dipinge di nuovo anche in Bretagna."
+      "Dipinge di nuovo anche quadri della Bretagna."
     ]
   },
   "ggs7": {
@@ -332,13 +328,6 @@
       "Sulla parete blu scuro dietro risplendono fiori gialli."
     ],
     "fact": "1896. Metropolitan Museum of Art, New York."
-  },
-  "ggpolynes": {
-    "text": [
-      "Una donna anziana in abito blu tiene un bambino piccolo in grembo.",
-      "Accanto a lei c’è una bambina in abito rosa."
-    ],
-    "fact": "1901. Art Institute of Chicago."
   },
   "ggtwowomen": {
     "text": [

@@ -80,10 +80,10 @@
   "subtitle": "Plazas, canales y el Támesis",
   "intro": "Viaja por la vida de Canaletto: de las plazas y canales de Venecia y Padua al Támesis en Londres. La mayoría de los cuadros proceden de museos que ofrecen sus imágenes libremente.",
   "ending": [
-    "Canaletto muere en Venecia el 19 de abril de 1768.",
-    "Sus vistas siguen marcando hoy la imagen que se tiene de la Venecia y el Londres del siglo XVIII."
+    "Canaletto muere en Venecia en 1768.",
+    "Es famoso por sus precisas vistas de Venecia, las «vedute»."
   ],
-  "epilogue": "Canaletto muere en Venecia el 19 de abril de 1768. El camino lleva de las plazas de Venecia al Támesis y de vuelta.",
+  "epilogue": "Canaletto muere en Venecia en 1768. El camino lleva de las plazas de Venecia al Támesis y de vuelta.",
   "life": "1697–1768"
 };
   P.stations = Object.assign(P.stations || {}, {
@@ -92,8 +92,8 @@
     "when": "1697–1739",
     "mapLabel": "Venecia",
     "intro": [
-      "Giovanni Antonio Canal nace en Venecia el 18 de octubre de 1697; su padre pinta decorados de teatro y al principio el hijo le ayuda.",
-      "Hacia 1720 empieza a pintar vistas de su ciudad, que vende a viajeros de toda Europa."
+      "Giovanni Antonio Canal nace en Venecia en 1697; su padre pinta decorados de teatro.",
+      "Pinta vistas de su ciudad, primero para clientes de Venecia y luego también para viajeros."
     ]
   },
   "cas2": {
@@ -101,8 +101,8 @@
     "when": "1740–1745",
     "mapLabel": "Padua",
     "intro": [
-      "Hacia 1740 llegan menos viajeros a Venecia; Canaletto dibuja y pinta ahora también en tierra firme, por ejemplo en Padua.",
-      "En estos años hace también sus aguafuertes y grandes vistas de la plaza de San Marcos."
+      "Hacia 1741 Canaletto pinta también en tierra firme, por ejemplo en Padua.",
+      "En Venecia vuelve a pintar la plaza de San Marcos y la entrada del Gran Canal."
     ]
   },
   "cas3": {
@@ -110,8 +110,8 @@
     "when": "1746–1768",
     "mapLabel": "Londres",
     "intro": [
-      "En 1746 Canaletto viaja a Londres, donde viven muchos de sus compradores, y con una breve interrupción se queda casi diez años en Inglaterra.",
-      "Pinta el Támesis, el nuevo puente de Westminster y casas de campo; hacia 1755 regresa a Venecia."
+      "Canaletto es muy apreciado por los coleccionistas ingleses; entre 1746 y 1756 está una y otra vez en Inglaterra.",
+      "Pinta el Támesis, puentes, iglesias y residencias como el castillo de Warwick, además de paisajes imaginarios."
     ]
   }
 });
@@ -122,7 +122,7 @@
       "La amplia plaza de San Marcos se abre hasta la basílica, y a la derecha el alto campanario se alza hacia el cielo.",
       "Por la plaza pasean personas y bajo los soportales cuelgan toldos."
     ],
-    "fact": "hacia 1727–1729. Metropolitan Museum of Art, Nueva York."
+    "fact": "finales de la década de 1720. Metropolitan Museum of Art, Nueva York."
   },
   "canaletto": {
     "text": [

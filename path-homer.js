@@ -213,14 +213,6 @@
     "source": "Art Institute of Chicago, 1933.1247: https://www.artic.edu/artworks/16815, CC0 (gemeinfrei)"
   },
   {
-    "id": "hoherring",
-    "title": "Das Heringsnetz",
-    "artist": "Winslow Homer",
-    "year": "1885",
-    "museum": "Art Institute of Chicago",
-    "source": "Art Institute of Chicago, 1937.1039: https://www.artic.edu/artworks/25865, CC0 (gemeinfrei)"
-  },
-  {
     "id": "hocampfire",
     "title": "Lagerfeuer, Adirondacks",
     "artist": "Winslow Homer",
@@ -256,7 +248,7 @@
     "id": "honortheaster",
     "title": "Nordoststurm",
     "artist": "Winslow Homer",
-    "year": "1895",
+    "year": "1895, überarbeitet bis 1901",
     "museum": "Metropolitan Museum of Art, New York",
     "source": "Metropolitan Museum of Art, 10.64.5: https://www.metmuseum.org/art/collection/search/11130, CC0 (gemeinfrei)"
   },
@@ -329,7 +321,7 @@
   "intro": "Reise mit Winslow Homer durch sein Leben: von den ersten Bildern in New York über ein Fischerdorf in England bis an die felsige Küste von Maine und auf die Inseln der Karibik. Die Bilder stammen aus Museen, die ihre Aufnahmen frei zur Verfügung stellen.",
   "ending": [
     "Winslow Homer stirbt am 29. September 1910 in seinem Atelier in Prouts Neck.",
-    "Heute gilt er als einer der wichtigsten Maler Amerikas, und seine Bilder vom Meer hängen in vielen grossen Museen."
+    "Mit Wasserfarben, die er 1873 in Gloucester zum ersten Mal ernsthaft benutzt, malt er bis an sein Lebensende."
   ],
   "epilogue": "Winslow Homer stirbt am 29. September 1910 in Prouts Neck. Der Weg führt von New York über Cullercoats in England bis an die Küste von Maine und in die Karibik.",
   "map": {
@@ -350,8 +342,8 @@
       },
       "mapLabel": "New York",
       "intro": [
-        "Winslow Homer wird am 24. Februar 1836 in Boston geboren und lernt dort bei einem Lithografen, Bilder für den Druck zu zeichnen.",
-        "Ab 1857 zeichnet er für Zeitschriften wie Harper’s Weekly, zieht 1859 nach New York und reist Ende 1866 für etwa ein Jahr nach Frankreich."
+        "Winslow Homer wird 1836 in Boston geboren und lernt dort bei einem Lithografen, Bilder für den Druck zu zeichnen.",
+        "Ab 1857 zeichnet er für Zeitschriften wie Harper’s Weekly, zieht 1859 nach New York und reist Ende 1866 nach Frankreich."
       ],
       "works": [
         {
@@ -627,14 +619,6 @@
           "fact": "1883. Art Institute of Chicago."
         },
         {
-          "pid": "hoherring",
-          "text": [
-            "In einem kleinen Boot zieht ein Fischer ein Netz voller glänzender Heringe aus dem Meer.",
-            "Sein Gefährte, vielleicht ein Junge, nimmt den Fang heraus."
-          ],
-          "fact": "1885. Art Institute of Chicago."
-        },
-        {
           "pid": "hocampfire",
           "text": [
             "Der Bergführer Rufus Wallace sitzt am Lagerfeuer zwischen den Wurzeln einer umgestürzten Hemlocktanne.",
@@ -672,7 +656,7 @@
             "Bei einem Sturm aus Nordosten schlägt eine mächtige Welle an die Felsen und wirft weisse Gischt hoch.",
             "Einige Jahre später überarbeitet Homer das Bild noch einmal."
           ],
-          "fact": "1895. Metropolitan Museum of Art, New York."
+          "fact": "1895, überarbeitet bis 1901. Metropolitan Museum of Art, New York."
         }
       ]
     },

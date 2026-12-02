@@ -108,8 +108,8 @@
   "subtitle": "Luce, paesaggio e figure silenziose",
   "intro": "Viaggia nella vita di Camille Corot: da Roma e dalla campagna italiana, attraverso la Francia, fino al suo studio di Parigi. Le immagini provengono da musei che mettono liberamente a disposizione le loro riproduzioni.",
   "ending": [
-    "Camille Corot muore a Parigi nel febbraio 1875, a 78 anni.",
-    "È considerato il paesaggista francese più influente dell’Ottocento."
+    "Camille Corot muore nel 1875.",
+    "Già in vita si vendono imitazioni e falsi con il suo nome."
   ],
   "epilogue": "Camille Corot muore nel 1875. Il percorso porta da Roma, attraverso i paesaggi della Francia, fino al suo studio di Parigi.",
   "life": "1796–1875"
@@ -120,7 +120,7 @@
     "when": "1825–1828",
     "mapLabel": "Roma e dintorni",
     "intro": [
-      "Camille Corot nasce a Parigi nel 1796; solo a 26 anni lascia il commercio di stoffe e diventa pittore.",
+      "Camille Corot nasce a Parigi il 17 luglio 1796; dopo due apprendistati nel commercio di tessuti, a 26 anni può dedicarsi interamente alla pittura.",
       "Dal 1825 al 1828 vive a Roma e disegna e dipinge spesso all’aperto nella campagna circostante."
     ]
   },
@@ -129,7 +129,7 @@
     "when": "1830–1834",
     "mapLabel": "Normandia e Borgogna",
     "intro": [
-      "Al ritorno Corot dipinge grandi quadri basati sui disegni e bozzetti a olio italiani, costruiti con rigore come paesaggi classici.",
+      "Al ritorno Corot dipinge in studio grandi paesaggi per il Salon, prendendo come modello i suoi studi all’aperto.",
       "Viaggia inoltre per la Francia, per esempio sulla costa della Normandia e in Borgogna, e dipinge anche ritratti."
     ]
   },
@@ -139,7 +139,7 @@
     "mapLabel": "Genova e la Toscana",
     "intro": [
       "Nel 1834 Corot torna in Italia e dipinge tra l’altro una veduta di Genova.",
-      "Nel 1838 espone al Salon di Parigi un paesaggio presso Volterra, in Toscana."
+      "Nel 1838 dipinge una veduta presso Volterra, in Toscana."
     ]
   },
   "jcs4": {
@@ -147,8 +147,8 @@
     "when": "1860–1866",
     "mapLabel": "Francia",
     "intro": [
-      "Con acque tranquille, alberi vaporosi e foglie punteggiate di luce, Corot conquista ora un vasto pubblico.",
-      "Accanto a questi nascono quadri di figura che non espone e non vende quasi mai."
+      "I suoi paesaggi più tardi, in toni argentei con piccoli tocchi di colore più chiaro, portano a Corot successo presso acquirenti e critici.",
+      "Accanto nascono quadri di figura che non espone quasi mai."
     ]
   },
   "jcs5": {
@@ -165,7 +165,7 @@
     "when": "1871–1872",
     "mapLabel": "Francia settentrionale",
     "intro": [
-      "Nel 1871 Corot soggiorna ad Arras, circa 160 chilometri a nord di Parigi, e vi dipinge salici, acque e villaggi.",
+      "Nel 1871 Corot dipinge salici, acque e villaggi nel nord della Francia, presso Arras e Arleux.",
       "Nel 1872 seguono scene di bosco, una spiaggia della Normandia e ritratti come quello di Madame Stumpf e sua figlia."
     ]
   }

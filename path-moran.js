@@ -367,7 +367,7 @@
       "mapLabel": "Yellowstone",
       "intro": [
         "1871 reist Moran mit der Expedition des Geologen Ferdinand Hayden in die Gegend des Yellowstone.",
-        "Seine Skizzen und die Fotos von William Henry Jackson tragen dazu bei, dass der Kongress 1872 Yellowstone zum ersten Nationalpark macht."
+        "1872 wird Yellowstone der erste Nationalpark, und der Kongress kauft Morans grosses Bild der Yellowstone-Schlucht."
       ],
       "works": [
         {
@@ -558,7 +558,7 @@
       },
       "mapLabel": "East Hampton",
       "intro": [
-        "1883 reist Moran nach Kuba und Mexiko, und ab 1884 hat er ein Haus mit Atelier in East Hampton auf Long Island.",
+        "1883 reist Moran nach Kuba und Mexiko; später hat er ein Haus mit Atelier in East Hampton auf Long Island.",
         "1886 fährt er zum ersten Mal nach Venedig, das er danach immer wieder malt."
       ],
       "works": [
@@ -630,7 +630,7 @@
       },
       "mapLabel": "Yellowstone",
       "intro": [
-        "1892 kehrt Moran mit dem Fotografen William Henry Jackson nach Yellowstone zurück und skizziert die Schlucht des Yellowstone neu.",
+        "1892 kehrt Moran nach Yellowstone zurück und skizziert die Schlucht des Yellowstone neu.",
         "Im selben Jahr entstehen auch Bilder aus Colorado und Utah."
       ],
       "works": [
@@ -694,7 +694,7 @@
       },
       "mapLabel": "Arizona",
       "intro": [
-        "Auch im Alter reist Moran weiter, vor allem an den Grand Canyon in Arizona.",
+        "Auch im Alter reist Moran weiter, unter anderem an den Grand Canyon in Arizona und nach Mexiko.",
         "Er malt bis ins hohe Alter und stirbt 1926 in Santa Barbara in Kalifornien."
       ],
       "works": [

@@ -284,6 +284,51 @@
       group:'Esferas', back:'Volver'
     }
   };
+  /* L-BETA-02: Beta-Texte ohne Zusage einer Uhren-Lieferung (Wear OS / Apple Watch). */
+  const BETA_TX = {
+    de: { lead:'Museums-Zifferblätter als Ehrenzeichen in der App, jedes in seinem eigenen Goldrahmen. Wer den Lebensweg eines Malers vollendet, erhält dessen Zifferblatt als Auszeichnung.',
+      entryS:'Ehrenzeichen für Vollender', claimBtn:'Gemälde als Bild sichern', claimed:'Gesichert',
+      claimedLong:'Gesichert am {d}. Das Zifferblatt bleibt in der App dein Ehrenzeichen. Eine Uhren-Version gibt es in dieser Beta nicht.',
+      pending:'Uhren-Version: in dieser Beta nicht vorgesehen',
+      fine:'In dieser Beta sind die Zifferblätter Ehrenzeichen in der App. Eine Lieferung auf Uhren ist nicht zugesagt.',
+      rewardLead:'Das Museums-Zifferblatt als Ehrenzeichen in der App, nur für Vollender.',
+      chooseK:'Dein Zifferblatt-Gemälde', appleWatch:'Als Bild herunterladen',
+      appleHint:'Das Gemälde als Bilddatei, zum Beispiel als Hintergrund oder für das Zifferblatt «Fotos» der Apple Watch.' },
+    en: { lead:'Museum watch faces as in-app honours, each in its own gilded frame. Anyone who completes a painter\u2019s life path receives that painter\u2019s watch face as an award.',
+      entryS:'Honours for finishers', claimBtn:'Save painting as image', claimed:'Saved',
+      claimedLong:'Saved on {d}. The watch face remains your honour in the app. There is no watch version in this beta.',
+      pending:'Watch version: not planned in this beta',
+      fine:'In this beta the watch faces are honours inside the app. Delivery to watches is not promised.',
+      rewardLead:'The museum watch face as an in-app honour, only for finishers.',
+      chooseK:'Your watch-face painting', appleWatch:'Download as image',
+      appleHint:'The painting as an image file, for example as a wallpaper or for the Apple Watch \u201cPhotos\u201d face.' },
+    es: { lead:'Esferas de museo como distinciones dentro de la app, cada una en su marco dorado. Quien completa el camino de vida de un pintor recibe su esfera como distinción.',
+      entryS:'Distinciones para quien completa', claimBtn:'Guardar la pintura como imagen', claimed:'Guardada',
+      claimedLong:'Guardada el {d}. La esfera sigue siendo tu distinción en la app. En esta beta no hay versión para relojes.',
+      pending:'Versión para relojes: no prevista en esta beta',
+      fine:'En esta beta las esferas son distinciones dentro de la app. No se promete su entrega en relojes.',
+      rewardLead:'La esfera de museo como distinción en la app, solo para quien completa.',
+      chooseK:'La pintura de tu esfera', appleWatch:'Descargar como imagen',
+      appleHint:'La pintura como archivo de imagen, por ejemplo como fondo o para la esfera \u00abFotos\u00bb del Apple Watch.' },
+    fr: { lead:'Des cadrans de musée comme distinctions dans l\u2019app, chacun dans son cadre doré. Qui achève le parcours de vie d\u2019un peintre reçoit son cadran comme distinction.',
+      entryS:'Distinctions pour qui achève', claimBtn:'Enregistrer le tableau en image', claimed:'Enregistré',
+      claimedLong:'Enregistré le {d}. Le cadran reste ta distinction dans l\u2019app. Il n\u2019y a pas de version pour montres dans cette bêta.',
+      pending:'Version pour montres : non prévue dans cette bêta',
+      fine:'Dans cette bêta, les cadrans sont des distinctions dans l\u2019app. Aucune livraison sur montre n\u2019est promise.',
+      rewardLead:'Le cadran de musée comme distinction dans l\u2019app, réservé à qui achève.',
+      chooseK:'Le tableau de ton cadran', appleWatch:'Télécharger en image',
+      appleHint:'Le tableau en fichier image, par exemple comme fond d\u2019écran ou pour le cadran \u00ab Photos \u00bb de l\u2019Apple Watch.' },
+    it: { lead:'Quadranti da museo come riconoscimenti nell\u2019app, ognuno nella sua cornice dorata. Chi completa il percorso di vita di un pittore riceve il suo quadrante come riconoscimento.',
+      entryS:'Riconoscimenti per chi completa', claimBtn:'Salva il dipinto come immagine', claimed:'Salvato',
+      claimedLong:'Salvato il {d}. Il quadrante resta il tuo riconoscimento nell\u2019app. In questa beta non esiste una versione per orologi.',
+      pending:'Versione per orologi: non prevista in questa beta',
+      fine:'In questa beta i quadranti sono riconoscimenti nell\u2019app. La consegna su orologi non è promessa.',
+      rewardLead:'Il quadrante da museo come riconoscimento nell\u2019app, solo per chi completa.',
+      chooseK:'Il dipinto del tuo quadrante', appleWatch:'Scarica come immagine',
+      appleHint:'Il dipinto come file immagine, ad esempio come sfondo o per il quadrante \u00abFoto\u00bb dell\u2019Apple Watch.' }
+  };
+  Object.keys(BETA_TX).forEach(function (l) { if (TX[l]) Object.assign(TX[l], BETA_TX[l]); });
+
   let host = null;
   function lang(){ return (host && host.lang) || (window.I18N && window.I18N.lang) || 'de'; }
   function T(){ return TX[lang()] || TX.de; }
@@ -291,7 +336,7 @@
   function esc(s){ return String(s == null ? '' : s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]); }
   function loc(o){ return (o && (o[lang()] || o.de)) || ''; }
   function face(id){ return FACES.find(f => f.id === id) || null; }
-  var IMGV = '?v=1046';
+  var IMGV = '?v=1048';
   function img(f){ return 'img/faces/' + f.id + '.webp' + IMGV; }
   function appleImg(f){ return 'img/watch-apple/' + f.id + '.jpg' + IMGV; }
   function appleFile(f){ return 'Masilano-' + f.id + '.jpg'; }
@@ -309,8 +354,7 @@
     let h = '<div class="zf-choose">';
     if (!claimed) {
       h += '<p class="zf-choose-k">' + esc(P.chooseK) + '</p>';
-      h += '<button type="button" class="btn goldcta" data-zf="claim-wear">' + esc(P.wearOs) + '</button>';
-      h += '<p class="zf-opt-h">' + esc(P.wearOsHint) + '</p>';
+      /* L-BETA-02: keine Wear-OS-Anforderung in der Beta (keine Lieferung zugesagt) */
     }
     h += '<button type="button" class="btn' + (claimed ? ' goldcta' : '') + '" data-zf="claim-apple">' + esc(P.appleWatch) + '</button>';
     h += '<p class="zf-opt-h">' + esc(P.appleHint) + '</p>';

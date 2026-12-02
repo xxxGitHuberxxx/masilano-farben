@@ -15,18 +15,6 @@
     "title": "Sparrows, Bamboo and Falling Snow",
     "museum": "Cleveland Museum of Art"
   },
-  "kefishes": {
-    "title": "Fishes Swimming with Yellow Flowers",
-    "museum": "Metropolitan Museum of Art, New York"
-  },
-  "kecarp": {
-    "title": "Carp Ascending a Waterfall",
-    "museum": "Cleveland Museum of Art"
-  },
-  "kekoi": {
-    "title": "Koi",
-    "museum": "Metropolitan Museum of Art, New York"
-  },
   "keitahana": {
     "title": "No. 15: Itahana",
     "museum": "Art Institute of Chicago"
@@ -69,31 +57,22 @@
   "title": "Keisai Eisen’s Life Journey",
   "part": "Roads and Rivers",
   "subtitle": "From Edo along the Kisokaidō",
-  "intro": "Travel with the Japanese woodblock artist Keisai Eisen: to New Year prints with poems, to fish and birds, along the mountain road Kisokaidō and to the snowy Sumida River in Edo. The pictures come from museums that share their images freely.",
+  "intro": "Travel with the Japanese woodblock artist Keisai Eisen: to New Year prints with poems and sparrows in the snow, along the mountain road Kisokaidō and to the snowy Sumida River in Edo. The pictures come from museums that share their images freely.",
   "ending": [
     "Keisai Eisen dies in 1848.",
     "His woodblock prints are kept today in museums around the world."
   ],
-  "epilogue": "Keisai Eisen dies in 1848. The journey leads from New Year prints with poems via fish and birds to the stations of the Kisokaidō and back to Edo.",
+  "epilogue": "Keisai Eisen dies in 1848. The journey leads from New Year prints with poems and sparrows in the snow to the stations of the Kisokaidō and back to Edo.",
   "life": "1790–1848"
 };
   EN.stations = Object.assign(EN.stations || {}, {
   "kes1": {
-    "place": "New Year Greetings with Poems",
+    "place": "Poem Prints and Sparrows in the Snow",
     "when": "1820–1829",
     "mapLabel": "Japan",
     "intro": [
       "Keisai Eisen lives from 1790 to 1848; he is the son of a painter of the Kanō school and also writes poems.",
-      "Surimono are privately commissioned woodblock prints, often New Year greetings from poetry groups, with poems and especially fine colours."
-    ]
-  },
-  "kes2": {
-    "place": "Fish, Birds and Flowers",
-    "when": "1827–1842",
-    "mapLabel": "Japan",
-    "intro": [
-      "Besides landscapes, Eisen designs prints of fish, birds and plants.",
-      "The animals often fill almost the whole sheet against a plain background."
+      "Two of the prints here are surimono, privately commissioned woodblock prints, often New Year greetings from poetry groups, with poems and especially fine colours."
     ]
   },
   "kes3": {
@@ -133,30 +112,9 @@
   "kesparrows": {
     "text": [
       "Two sparrows fly between slender bamboo stems while fine snowflakes fall.",
-      "The Cleveland Museum of Art dates the colour woodblock print to the late 1820s."
+      "The Cleveland Museum of Art dates the colour woodblock print to about the late 1820s."
     ],
-    "fact": "c. 1827–1829. Cleveland Museum of Art."
-  },
-  "kefishes": {
-    "text": [
-      "Three silvery fish swim past a plant with bright yellow flowers.",
-      "The sheet is a surimono with a poem and came to the Metropolitan Museum in 1919."
-    ],
-    "fact": "c. 1830. Metropolitan Museum of Art, New York."
-  },
-  "kecarp": {
-    "text": [
-      "In the tall, narrow picture a carp twists its way up a blue waterfall.",
-      "In Asia the carp stands for good fortune and perseverance, so in Japan it is often shown climbing waterfalls."
-    ],
-    "fact": "c. 1830–1836. Cleveland Museum of Art."
-  },
-  "kekoi": {
-    "text": [
-      "A large dark carp swims through blue water with pale wavy lines.",
-      "The Metropolitan Museum dates the woodblock print to around 1842 and acquired it in 1917."
-    ],
-    "fact": "c. 1842. Metropolitan Museum of Art, New York."
+    "fact": "c. late 1820s. Cleveland Museum of Art."
   },
   "keitahana": {
     "text": [
@@ -205,7 +163,7 @@
       "Snow covers roofs and trees on the bank, and a small boat drifts on the blue river.",
       "The Art Institute of Chicago dates the sheet to the early 1830s."
     ],
-    "fact": "c. 1830–1833. Art Institute of Chicago."
+    "fact": "early 1830s. Art Institute of Chicago."
   },
   "kesnowdist": {
     "text": [

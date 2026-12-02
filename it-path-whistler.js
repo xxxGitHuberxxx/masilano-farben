@@ -162,7 +162,7 @@
   "intro": "Viaggia nella vita di James McNeill Whistler: dalle navi sul Tamigi, dal mare di Trouville e dai canali di Venezia fino agli ultimi ritratti a Parigi e a Londra. Le immagini provengono da musei che mettono liberamente a disposizione le loro riproduzioni.",
   "ending": [
     "James McNeill Whistler muore a Londra il 17 luglio 1903.",
-    "I suoi quadri silenziosi, in pochi toni, sono quasi come musica."
+    "È tra i primi ad appassionarsi all’arte giapponese, allora appena scoperta."
   ],
   "epilogue": "James McNeill Whistler muore a Londra il 17 luglio 1903. Il percorso porta dal Tamigi, passando per il mare e Venezia, agli ultimi ritratti.",
   "life": "1834–1903"
@@ -174,7 +174,7 @@
     "mapLabel": "Londra",
     "intro": [
       "James McNeill Whistler nasce l’11 luglio 1834 a Lowell, negli Stati Uniti, e trascorre alcuni anni dell’infanzia a San Pietroburgo.",
-      "Nel 1855 va a Parigi per diventare pittore; dal 1859 vive soprattutto a Londra, sul Tamigi."
+      "Nel 1855 va a Parigi e studia con Charles Gleyre; poi vive soprattutto a Londra, sul Tamigi."
     ]
   },
   "wls2": {
@@ -192,7 +192,7 @@
     "mapLabel": "Londra",
     "intro": [
       "Whistler dà ai suoi quadri titoli come brani musicali: notturno, sinfonia, arrangiamento.",
-      "Nel 1871 dipinge sua madre Anna, uno dei suoi quadri più noti."
+      "Nel 1871 dipinge sua madre Anna di profilo."
     ]
   },
   "wls4": {
@@ -209,7 +209,7 @@
     "when": "1880–1887",
     "mapLabel": "Londra",
     "intro": [
-      "Tornato a Londra, Whistler dipinge ritratti e molti piccoli acquerelli.",
+      "Nel 1880 Whistler torna a Londra e dipinge ritratti e piccoli quadri, alcuni ad acquerello.",
       "Dipinge botteghe, spiagge e mercati, anche a Dieppe, in Francia."
     ]
   },
@@ -258,7 +258,7 @@
       "Una giovane donna dai capelli rossi, in abito bianco, sta davanti a una tenda bianca.",
       "Ai suoi piedi c’è una pelle di animale e in mano tiene un fiore."
     ],
-    "fact": "1861–1863. National Gallery of Art, Washington."
+    "fact": "1861–1863 e 1872. National Gallery of Art, Washington."
   },
   "wltrouville": {
     "text": [
@@ -314,7 +314,7 @@
       "L’attore Henry Irving è ritratto nel ruolo del re Filippo II di Spagna.",
       "I suoi abiti neri si distinguono appena dallo sfondo scuro."
     ],
-    "fact": "1876. Metropolitan Museum of Art, New York."
+    "fact": "1876, rielaborato nel 1885. Metropolitan Museum of Art, New York."
   },
   "wlgoldgirl": {
     "text": [
@@ -391,7 +391,7 @@
       "Molte piccole figure siedono e stanno in piedi su una spiaggia chiara.",
       "Whistler le dipinge con poche pennellate rapide."
     ],
-    "fact": "1885. National Gallery of Art, Washington."
+    "fact": "probabilmente 1885. National Gallery of Art, Washington."
   },
   "wldieppe": {
     "text": [

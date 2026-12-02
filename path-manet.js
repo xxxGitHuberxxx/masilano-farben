@@ -45,14 +45,6 @@
     "source": "Metropolitan Museum of Art, 89.21.2: https://www.metmuseum.org/art/collection/search/436948, CC0 (gemeinfrei)"
   },
   {
-    "id": "mnespada",
-    "title": "Mademoiselle V. im Kostüm eines Espada",
-    "artist": "Édouard Manet",
-    "year": "1862",
-    "museum": "Metropolitan Museum of Art, New York",
-    "source": "Metropolitan Museum of Art, 29.100.53: https://www.metmuseum.org/art/collection/search/436945, CC0 (gemeinfrei)"
-  },
-  {
     "id": "mnmajo",
     "title": "Junger Mann im Kostüm eines Majo",
     "artist": "Édouard Manet",
@@ -67,14 +59,6 @@
     "year": "1862",
     "museum": "National Gallery of Art, Washington",
     "source": "National Gallery of Art, Washington, 1962.3.1: https://www.nga.gov/collection/art-object-page.46427.html, CC0 (gemeinfrei)"
-  },
-  {
-    "id": "mnfish",
-    "title": "Fische (Stillleben)",
-    "artist": "Édouard Manet",
-    "year": "1864",
-    "museum": "Art Institute of Chicago",
-    "source": "Art Institute of Chicago, 1942.311: https://www.artic.edu/artworks/44892, CC0 (gemeinfrei)"
   },
   {
     "id": "mnpeonies",
@@ -457,7 +441,7 @@
   "intro": "Reise mit Édouard Manet durch sein Leben: von den ersten Bildern in Paris über seine Begeisterung für Spanien bis zu Bahnhof, Café, Meer und Garten. Manet malt Menschen seiner Zeit, wie er sie sieht, mit kräftigen Kontrasten und viel Schwarz. Die Bilder dieses Weges stammen aus Museen, die ihre Aufnahmen frei zur Verfügung stellen.",
   "ending": [
     "Édouard Manet stirbt am 30. April 1883 in Paris.",
-    "Seine Bilder vom Leben in der Grossstadt hängen heute in Museen auf der ganzen Welt."
+    "Mit den Impressionisten stellt er nie aus; er will im offiziellen Salon bestehen."
   ],
   "epilogue": "Édouard Manet stirbt am 30. April 1883 in Paris. Der Weg führt von den ersten Bildern über Spanien, das Meer und die Grossstadt bis zu den kleinen Stillleben der letzten Jahre.",
   "map": {
@@ -527,7 +511,7 @@
       "mapLabel": "Paris",
       "intro": [
         "Manet liebt die spanische Malerei, lange bevor er selbst nach Spanien reist. In seinem Atelier kleidet er Modelle als Spanier und Toreros.",
-        "1863 heiratet er die Pianistin Suzanne Leenhoff."
+        "1863 heiratet er die Klavierlehrerin Suzanne Leenhoff."
       ],
       "works": [
         {
@@ -537,14 +521,6 @@
             "Modell ist Léon, der Sohn von Suzanne Leenhoff."
           ],
           "fact": "1861. Metropolitan Museum of Art, New York."
-        },
-        {
-          "pid": "mnespada",
-          "text": [
-            "Eine junge Frau im Kostüm eines Stierkämpfers schwingt ein rosa Tuch.",
-            "Modell ist Victorine Meurent, die Manet oft malt. Hinten sieht man eine Szene aus der Arena."
-          ],
-          "fact": "1862. Metropolitan Museum of Art, New York."
         },
         {
           "pid": "mnmajo",
@@ -558,7 +534,7 @@
     },
     {
       "id": "mns3",
-      "place": "Austern, Fische und Blumen",
+      "place": "Austern, Blumen und Früchte",
       "when": "1862–1866",
       "map": {
         "x": 144,
@@ -567,7 +543,7 @@
       "mapLabel": "Paris",
       "intro": [
         "Neben grossen Figurenbildern malt Manet immer wieder Stillleben.",
-        "Austern, Fische, Blumen und Früchte malt er schnell und mit wenigen kräftigen Pinselstrichen."
+        "Austern, Blumen und Früchte malt er mit wenigen kräftigen Pinselstrichen."
       ],
       "works": [
         {
@@ -577,14 +553,6 @@
             "Die hellen Schalen leuchten vor dem dunklen Hintergrund."
           ],
           "fact": "1862. National Gallery of Art, Washington."
-        },
-        {
-          "pid": "mnfish",
-          "text": [
-            "Auf einem weissen Tuch liegen Fische, Austern und eine Zitrone, dahinter ein Kupferkessel.",
-            "Manet malt die glänzenden Fischhäute mit wenigen raschen Strichen."
-          ],
-          "fact": "1864. Art Institute of Chicago."
         },
         {
           "pid": "mnpeonies",
@@ -614,8 +582,8 @@
       },
       "mapLabel": "Boulogne",
       "intro": [
-        "Im Juni 1864 kämpfen vor Cherbourg zwei Kriegsschiffe aus dem amerikanischen Bürgerkrieg, die «Kearsarge» und die «Alabama».",
-        "Im Sommer ist Manet in Boulogne-sur-Mer und malt das Meer und die Schiffe."
+        "1864 malt Manet am Ärmelkanal das Meer und die Schiffe, darunter das amerikanische Kriegsschiff «Kearsarge» vor Boulogne.",
+        "Er malt auch Segelboote auf ruhigem Meer unter einem weiten Himmel."
       ],
       "works": [
         {
@@ -646,7 +614,7 @@
       },
       "mapLabel": "Madrid",
       "intro": [
-        "Im Sommer 1865 reist Manet nach Madrid. Im Prado sieht er die Bilder von Velázquez.",
+        "1865 reist Manet nach Madrid. Im Prado sieht er die Bilder von Velázquez.",
         "Zurück in Paris malt er grosse Einzelfiguren vor einem leeren Hintergrund."
       ],
       "works": [
@@ -918,8 +886,8 @@
       },
       "mapLabel": "Paris",
       "intro": [
-        "1878 zieht Manet in ein neues Atelier in der Rue d’Amsterdam.",
-        "Viele Freunde und Bekannte sitzen ihm dort Modell, oft für ein Pastell."
+        "In diesen Jahren malt Manet viele Bildnisse von Freunden und Bekannten, etwa vom Schriftsteller George Moore.",
+        "Oft arbeitet er dafür mit Pastell."
       ],
       "works": [
         {
@@ -982,8 +950,8 @@
       },
       "mapLabel": "Paris",
       "intro": [
-        "Ab 1879 ist Manet oft krank, sein Bein schmerzt beim Gehen.",
-        "Er malt kleinere Bilder und schmückt Briefe an Freunde mit Wasserfarben."
+        "Ab 1880 verschlechtert sich Manets Gesundheit.",
+        "Er malt nun oft kleinere Bilder, manche mit Wasserfarbe auf Papier."
       ],
       "works": [
         {
@@ -1022,7 +990,7 @@
       },
       "mapLabel": "Bellevue",
       "intro": [
-        "Im Sommer 1880 erholt sich Manet in Bellevue bei Paris.",
+        "1880 malt Manet in Bellevue bei Paris.",
         "Dort malt er den Garten, Früchte und Gemüse."
       ],
       "works": [
@@ -1070,8 +1038,8 @@
       },
       "mapLabel": "Paris",
       "intro": [
-        "1881 erhält Manet den Orden der Ehrenlegion. 1882 zeigt er im Salon «Eine Bar in den Folies-Bergère».",
-        "In den letzten Monaten malt er vor allem kleine Bilder mit Blumen und Früchten."
+        "1881 erhält Manet im Salon eine Medaille zweiter Klasse, und 1882 zeigt er dort «Eine Bar in den Folies-Bergère».",
+        "In den letzten Monaten malt er auch kleine Bilder mit Blumen und Früchten."
       ],
       "works": [
         {

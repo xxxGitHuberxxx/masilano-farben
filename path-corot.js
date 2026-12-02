@@ -200,8 +200,8 @@
   "cover": "jcbartolomeo",
   "intro": "Reise mit Camille Corot durch sein Leben: von Rom und der italienischen Landschaft durch Frankreich bis in sein Pariser Atelier. Die Bilder stammen aus Museen, die ihre Aufnahmen frei zur Verfügung stellen.",
   "ending": [
-    "Camille Corot stirbt im Februar 1875 mit 78 Jahren in Paris.",
-    "Er gilt als der einflussreichste französische Landschaftsmaler des 19. Jahrhunderts."
+    "Camille Corot stirbt 1875.",
+    "Schon zu seinen Lebzeiten werden Nachahmungen und Fälschungen unter seinem Namen verkauft."
   ],
   "epilogue": "Camille Corot stirbt 1875. Der Weg führt von Rom über die Landschaften Frankreichs bis in sein Pariser Atelier.",
   "map": {
@@ -221,7 +221,7 @@
       },
       "mapLabel": "Rom und Umgebung",
       "intro": [
-        "Camille Corot wird 1796 in Paris geboren; erst mit 26 Jahren gibt er den Tuchhandel auf und wird Maler.",
+        "Camille Corot wird am 17. Juli 1796 in Paris geboren; nach zwei Lehrzeiten im Tuchhandel kann er sich mit 26 Jahren ganz der Malerei widmen.",
         "Von 1825 bis 1828 lebt er in Rom und zeichnet und malt oft im Freien in der Landschaft ringsum."
       ],
       "works": [
@@ -269,7 +269,7 @@
       },
       "mapLabel": "Normandie und Burgund",
       "intro": [
-        "Nach der Rückkehr malt Corot grosse Bilder nach seinen Zeichnungen und Ölskizzen aus Italien, streng aufgebaut wie klassische Landschaften.",
+        "Nach der Rückkehr malt Corot im Atelier grosse Landschaften für den Salon und nimmt dafür seine Studien aus dem Freien als Vorlage.",
         "Daneben reist er durch Frankreich, etwa an die Küste der Normandie und nach Burgund, und malt auch Bildnisse."
       ],
       "works": [
@@ -318,7 +318,7 @@
       "mapLabel": "Genua und die Toskana",
       "intro": [
         "1834 reist Corot erneut nach Italien und malt unter anderem eine Ansicht von Genua.",
-        "1838 zeigt er im Pariser Salon eine Landschaft bei Volterra in der Toskana."
+        "1838 malt er eine Ansicht bei Volterra in der Toskana."
       ],
       "works": [
         {
@@ -349,8 +349,8 @@
       },
       "mapLabel": "Frankreich",
       "intro": [
-        "Mit stillem Wasser, duftigen Bäumen und lichtgetupftem Laub findet Corot nun ein breites Publikum.",
-        "Daneben entstehen Figurenbilder, die er kaum je ausstellt oder verkauft."
+        "Seine späteren Landschaften in silbrigen Tönen mit kleinen hellen Farbtupfern bringen Corot Erfolg bei Käufern und Kritikern.",
+        "Daneben entstehen Figurenbilder, die er kaum je ausstellt."
       ],
       "works": [
         {
@@ -437,7 +437,7 @@
       },
       "mapLabel": "Nordfrankreich",
       "intro": [
-        "1871 hält sich Corot in Arras auf, rund 160 Kilometer nördlich von Paris, und malt dort Weiden, Wasser und Dörfer.",
+        "1871 malt Corot im Norden Frankreichs, bei Arras und bei Arleux, Weiden, Wasser und Dörfer.",
         "1872 folgen Waldbilder, ein Strand in der Normandie und Bildnisse wie das von Madame Stumpf und ihrer Tochter."
       ],
       "works": [

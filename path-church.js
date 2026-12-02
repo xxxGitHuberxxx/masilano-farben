@@ -56,7 +56,7 @@
     "id": "feautumnland",
     "title": "Herbstlandschaft, Vermont",
     "artist": "Frederic Edwin Church",
-    "year": "1848 oder 1849",
+    "year": "wahrscheinlich 1848 oder 1849",
     "museum": "Cooper Hewitt, Smithsonian Design Museum, New York",
     "source": "Cooper Hewitt, Smithsonian Design Museum, 1917-4-665-b: https://collection.cooperhewitt.org/view/objects/asitem/id/23427, CC0 (gemeinfrei)"
   },
@@ -168,7 +168,7 @@
     "id": "femoonlight",
     "title": "Berge im Mondlicht, Kolumbien oder Ecuador",
     "artist": "Frederic Edwin Church",
-    "year": "1853",
+    "year": "wahrscheinlich 1853",
     "museum": "Cooper Hewitt, Smithsonian Design Museum, New York",
     "source": "Cooper Hewitt, Smithsonian Design Museum, 1917-4-337-b: https://collection.cooperhewitt.org/view/objects/asitem/id/22915, CC0 (gemeinfrei)"
   },
@@ -864,8 +864,8 @@
   "cover": "feheartandes",
   "intro": "Reise mit Frederic Edwin Church, dem amerikanischen Landschaftsmaler, der mit Pinsel und Ölfarbe um die halbe Welt zog: vom Hudson-Tal über Kolumbien und Ecuador, die Eisberge vor Labrador und Jamaika bis nach Petra, Rom und Athen. Viele Stationen zeigen seine schnellen Ölskizzen auf Karton, die heute im Cooper Hewitt in New York liegen.",
   "ending": [
-    "Frederic Edwin Church stirbt am 7. April 1900 in New York. Sein Haus Olana über dem Hudson ist heute ein Museum.",
-    "Sein Sohn Louis schenkte 1917 Hunderte Ölskizzen dem heutigen Cooper Hewitt in New York. Viele Bilder dieses Weges stammen aus dieser Schenkung."
+    "Frederic Edwin Church stirbt am 7. April 1900 in New York; sein Haus Olana über dem Hudson ist heute eine historische Stätte des Staates New York.",
+    "Viele Ölskizzen dieses Weges sind ein Geschenk seines Sohnes Louis an das heutige Cooper Hewitt in New York."
   ],
   "epilogue": "Frederic Edwin Church stirbt am 7. April 1900 in New York. Der Weg führt vom Hudson über die Anden, die Eisberge und Jamaika bis nach Petra, Rom und Athen.",
   "map": {
@@ -942,7 +942,7 @@
       },
       "mapLabel": "Vermont",
       "intro": [
-        "1848 eröffnet Church ein eigenes Atelier in New York. Schon 1849 wird er Vollmitglied der National Academy of Design.",
+        "Ende 1847 zieht Church nach New York, und 1849 wird er Vollmitglied der National Academy of Design.",
         "Im Sommer reist er zum Skizzieren in die Wälder von Vermont."
       ],
       "works": [
@@ -958,9 +958,9 @@
           "pid": "feautumnland",
           "text": [
             "Ein Hang voller Bäume in Rot, Orange und Grün. Ein kahler Stamm ragt in den Himmel.",
-            "Das Museum datiert die Skizze auf September 1848 oder Juli 1849."
+            "Das Museum datiert die Skizze wahrscheinlich auf September 1848 oder Juli 1849."
           ],
-          "fact": "1848 oder 1849. Cooper Hewitt, Smithsonian Design Museum, New York."
+          "fact": "wahrscheinlich 1848 oder 1849. Cooper Hewitt, Smithsonian Design Museum, New York."
         },
         {
           "pid": "febillowingc",
@@ -1062,8 +1062,8 @@
       },
       "mapLabel": "Kolumbien",
       "intro": [
-        "Im April 1853 reist Church mit dem Geschäftsmann Cyrus Field nach Südamerika. Er folgt den Spuren des Forschers Alexander von Humboldt.",
-        "Von Barranquilla fahren sie den Río Magdalena hinauf bis nach Bogotá."
+        "Im April 1853 reist Church mit seinem Freund und Förderer Cyrus Field nach Südamerika, angeregt vom Buch «Kosmos» des Forschers Alexander von Humboldt.",
+        "Von Barranquilla fahren sie den Río Magdalena hinauf und reiten weiter bis nach Bogotá."
       ],
       "works": [
         {
@@ -1104,7 +1104,7 @@
             "Der Mond steht über einer weiten Ebene, dahinter liegen flache Berge.",
             "Auf der Reise malt Church auch bei Nacht."
           ],
-          "fact": "1853. Cooper Hewitt, Smithsonian Design Museum, New York."
+          "fact": "wahrscheinlich 1853. Cooper Hewitt, Smithsonian Design Museum, New York."
         },
         {
           "pid": "fetoptequend",
@@ -1183,7 +1183,7 @@
       "mapLabel": "Niagara",
       "intro": [
         "Church besucht die Niagarafälle mehrmals, besonders 1856.",
-        "1857 zeigt er in New York ein grosses Bild der Fälle, und viele Menschen kommen, um es zu sehen."
+        "1857 zeigt er in New York ein grosses Bild der Fälle, und begeisterte Kritiken machen ihn bekannt."
       ],
       "works": [
         {
@@ -1231,7 +1231,7 @@
       "mapLabel": "Anden",
       "intro": [
         "1857 reist Church ein zweites Mal nach Ecuador, diesmal mit dem Maler Louis Rémy Mignot.",
-        "Aus seinen Skizzen malt er in New York 1859 sein berühmtes Bild «Das Herz der Anden»."
+        "Aus seinen Skizzen malt er bis 1859 das grosse Bild «Das Herz der Anden», das sehr viele Besucher sehen wollen."
       ],
       "works": [
         {
@@ -1599,7 +1599,7 @@
       "mapLabel": "Petra",
       "intro": [
         "Ende 1867 reist Church mit seiner Familie nach Europa und weiter in den Orient.",
-        "Im Februar 1868 reitet er durch die Wüste nach Petra, im Frühling malt er Jerusalem."
+        "Im Februar 1868 reist er von Jerusalem aus nach Petra, im Frühling malt er Jerusalem."
       ],
       "works": [
         {
@@ -1663,7 +1663,7 @@
       "mapLabel": "Baalbek",
       "intro": [
         "Im Mai 1868 reist Church durch den Libanon zu den Tempeln von Baalbek.",
-        "Danach blickt er von den Bergen auf die Stadt Damaskus."
+        "Vorher ist er in Damaskus und malt die Stadt von den Bergen aus."
       ],
       "works": [
         {

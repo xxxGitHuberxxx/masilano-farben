@@ -81,10 +81,10 @@
   "subtitle": "De la Nouvelle-Angleterre à Yosemite, l’Europe et le Canada",
   "intro": "Voyage à travers la vie d’Albert Bierstadt : des forêts de la Nouvelle-Angleterre à la vallée de Yosemite, en Europe et jusqu’aux montagnes du Canada. Les images viennent de musées qui partagent librement leurs reproductions.",
   "ending": [
-    "Albert Bierstadt meurt à New York le 18 février 1902.",
-    "Ses grands tableaux des montagnes de l’Ouest font connaître ces paysages à beaucoup de gens qui ne les ont jamais vus."
+    "Albert Bierstadt meurt à New York en 1902.",
+    "Sa grande renommée s’efface vers la fin de sa vie, à mesure que l’impressionnisme gagne du terrain en Amérique."
   ],
-  "epilogue": "Albert Bierstadt meurt à New York le 18 février 1902. Le parcours mène de la Nouvelle-Angleterre, par Yosemite et l’Europe, jusqu’au Canada et en Alaska.",
+  "epilogue": "Albert Bierstadt meurt à New York en 1902. Le parcours mène de la Nouvelle-Angleterre, par Yosemite et l’Europe, jusqu’au Canada et en Alaska.",
   "life": "1830–1902"
 };
   P.stations = Object.assign(P.stations || {}, {
@@ -93,8 +93,8 @@
     "when": "1830–1863",
     "mapLabel": "New Bedford",
     "intro": [
-      "Albert Bierstadt naît à Solingen, en Allemagne, le 7 janvier 1830 ; en 1831, la famille émigre à New Bedford, dans le Massachusetts.",
-      "De 1853 à 1857, il apprend la peinture à Düsseldorf et expose en 1858 à New York un grand paysage suisse."
+      "Albert Bierstadt naît à Solingen, en Allemagne, en 1830 ; à deux ans, il arrive avec sa famille à New Bedford, dans le Massachusetts.",
+      "À partir de 1853, il étudie à l’académie des beaux-arts de Düsseldorf et parcourt l’Allemagne, la Suisse et l’Italie avec le peintre Worthington Whittredge."
     ]
   },
   "abs2": {
@@ -102,8 +102,8 @@
     "when": "1859–1866",
     "mapLabel": "Yosemite",
     "intro": [
-      "En 1859, Bierstadt part dans les Rocheuses avec le géomètre Frederick W. Lander.",
-      "En 1863, il passe sept semaines dans la vallée de Yosemite avec l’écrivain Fitz Hugh Ludlow, puis peint à New York de grands tableaux d’après ses esquisses."
+      "En 1859, Bierstadt part dans les Rocheuses avec l’expédition du colonel Frederick W. Lander.",
+      "En 1863, il se rend dans la vallée de Yosemite avec l’écrivain Fitz Hugh Ludlow, et d’après les esquisses de ce voyage il peint ses tableaux les plus ambitieux."
     ]
   },
   "abs3": {
@@ -111,7 +111,7 @@
     "when": "1867–1869",
     "mapLabel": "Rome",
     "intro": [
-      "En 1867, Bierstadt se rend à Londres, puis parcourt l’Europe pendant deux ans.",
+      "En 1867, Bierstadt part pour l’Europe avec sa femme et expose à Londres quelques-uns de ses tableaux les plus connus.",
       "Dans son atelier de Rome, il peint un grand tableau de la Sierra Nevada et l’expose à Berlin et à Londres."
     ]
   },

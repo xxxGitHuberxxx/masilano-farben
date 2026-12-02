@@ -295,7 +295,7 @@
       "Lo sguardo va da Trastevere, oltre il Tevere, verso la rotonda Castel Sant’Angelo.",
       "Le case fiancheggiano la riva e sull’acqua ci sono barche."
     ],
-    "fact": "circa 1815. Statens Museum for Kunst, Copenaghen."
+    "fact": "1815. Statens Museum for Kunst, Copenaghen."
   },
   "ewcolosseum": {
     "text": [

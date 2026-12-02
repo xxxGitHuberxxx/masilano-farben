@@ -108,8 +108,8 @@
   "subtitle": "Luz, paisaje y figuras serenas",
   "intro": "Viaja por la vida de Camille Corot: desde Roma y el campo italiano, a través de Francia, hasta su taller de París. Los cuadros proceden de museos que ofrecen sus imágenes libremente.",
   "ending": [
-    "Camille Corot muere en París en febrero de 1875, a los 78 años.",
-    "Se le considera el paisajista francés más influyente del siglo XIX."
+    "Camille Corot muere en 1875.",
+    "Ya en vida se venden imitaciones y falsificaciones con su nombre."
   ],
   "epilogue": "Camille Corot muere en 1875. El camino lleva de Roma, a través de los paisajes de Francia, hasta su taller de París.",
   "life": "1796–1875"
@@ -120,7 +120,7 @@
     "when": "1825–1828",
     "mapLabel": "Roma y alrededores",
     "intro": [
-      "Camille Corot nace en París en 1796; solo a los 26 años deja el comercio de telas y se hace pintor.",
+      "Camille Corot nace en París el 17 de julio de 1796; tras dos aprendizajes en el comercio de paños, a los 26 años puede dedicarse por completo a la pintura.",
       "De 1825 a 1828 vive en Roma y dibuja y pinta a menudo al aire libre en el campo de los alrededores."
     ]
   },
@@ -129,7 +129,7 @@
     "when": "1830–1834",
     "mapLabel": "Normandía y Borgoña",
     "intro": [
-      "Tras su regreso, Corot pinta grandes cuadros a partir de sus dibujos y bocetos al óleo de Italia, construidos con rigor como paisajes clásicos.",
+      "Tras su regreso, Corot pinta en el taller grandes paisajes para el Salón y toma como modelo sus estudios al aire libre.",
       "Además viaja por Francia, por ejemplo a la costa de Normandía y a Borgoña, y pinta también retratos."
     ]
   },
@@ -139,7 +139,7 @@
     "mapLabel": "Génova y la Toscana",
     "intro": [
       "En 1834 Corot vuelve a viajar a Italia y pinta, entre otras obras, una vista de Génova.",
-      "En 1838 expone en el Salón de París un paisaje cerca de Volterra, en la Toscana."
+      "En 1838 pinta una vista cerca de Volterra, en la Toscana."
     ]
   },
   "jcs4": {
@@ -147,8 +147,8 @@
     "when": "1860–1866",
     "mapLabel": "Francia",
     "intro": [
-      "Con aguas tranquilas, árboles esponjosos y follaje salpicado de luz, Corot conquista ahora a un amplio público.",
-      "Junto a ellos pinta cuadros de figuras que casi nunca expone ni vende."
+      "Sus paisajes posteriores, en tonos plateados con pequeños toques de color más claro, le dan a Corot éxito entre compradores y críticos.",
+      "Junto a ellos surgen cuadros de figuras que casi nunca expone."
     ]
   },
   "jcs5": {
@@ -165,7 +165,7 @@
     "when": "1871–1872",
     "mapLabel": "Norte de Francia",
     "intro": [
-      "En 1871 Corot se aloja en Arras, unos 160 kilómetros al norte de París, y pinta allí sauces, agua y pueblos.",
+      "En 1871 Corot pinta sauces, agua y pueblos en el norte de Francia, cerca de Arras y de Arleux.",
       "En 1872 siguen escenas de bosque, una playa de Normandía y retratos como el de Madame Stumpf y su hija."
     ]
   }

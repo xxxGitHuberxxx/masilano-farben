@@ -19,18 +19,6 @@
     "title": "Moineaux, bambou et neige qui tombe",
     "museum": "Musée d’art de Cleveland"
   },
-  "kefishes": {
-    "title": "Poissons nageant parmi des fleurs jaunes",
-    "museum": "Metropolitan Museum of Art, New York"
-  },
-  "kecarp": {
-    "title": "Carpe remontant une cascade",
-    "museum": "Musée d’art de Cleveland"
-  },
-  "kekoi": {
-    "title": "Carpe koï",
-    "museum": "Metropolitan Museum of Art, New York"
-  },
   "keitahana": {
     "title": "N° 15 : Itahana",
     "museum": "Art Institute of Chicago"
@@ -73,31 +61,22 @@
   "title": "Le parcours de vie de Keisai Eisen",
   "part": "Routes et rivières",
   "subtitle": "D’Edo le long du Kisokaidō",
-  "intro": "Voyage avec le graveur japonais Keisai Eisen : vers des estampes de Nouvel An ornées de poèmes, des poissons et des oiseaux, le long de la route de montagne du Kisokaidō et jusqu’à la rivière Sumida enneigée, à Edo. Les images viennent de musées qui partagent librement leurs reproductions.",
+  "intro": "Voyage avec le graveur japonais Keisai Eisen : vers des estampes de Nouvel An ornées de poèmes et des moineaux sous la neige, le long de la route de montagne du Kisokaidō et jusqu’à la rivière Sumida enneigée, à Edo. Les images viennent de musées qui partagent librement leurs reproductions.",
   "ending": [
     "Keisai Eisen meurt en 1848.",
     "Ses estampes sont aujourd’hui conservées dans des musées du monde entier."
   ],
-  "epilogue": "Keisai Eisen meurt en 1848. Le parcours mène des estampes de Nouvel An ornées de poèmes, en passant par les poissons et les oiseaux, aux relais du Kisokaidō, puis de retour à Edo.",
+  "epilogue": "Keisai Eisen meurt en 1848. Le parcours mène des estampes de Nouvel An ornées de poèmes et des moineaux sous la neige aux relais du Kisokaidō, puis de retour à Edo.",
   "life": "1790–1848"
 };
   P.stations = Object.assign(P.stations || {}, {
   "kes1": {
-    "place": "Vœux de Nouvel An en poèmes",
+    "place": "Feuilles à poèmes et moineaux sous la neige",
     "when": "1820–1829",
     "mapLabel": "Japon",
     "intro": [
       "Keisai Eisen vit de 1790 à 1848 ; il est le fils d’un peintre de l’école Kanō et écrit aussi des poèmes.",
-      "Les surimono sont des estampes commandées à titre privé, souvent des vœux de Nouvel An de cercles de poètes, avec des poèmes et des couleurs particulièrement fines."
-    ]
-  },
-  "kes2": {
-    "place": "Poissons, oiseaux et fleurs",
-    "when": "1827–1842",
-    "mapLabel": "Japon",
-    "intro": [
-      "À côté des paysages, Eisen dessine des estampes de poissons, d’oiseaux et de plantes.",
-      "Souvent, les animaux occupent presque toute la feuille sur un fond simple."
+      "Deux de ces feuilles sont des surimono, des estampes commandées à titre privé, souvent des vœux de Nouvel An de cercles de poètes, avec des poèmes et des couleurs particulièrement fines."
     ]
   },
   "kes3": {
@@ -138,30 +117,9 @@
   "kesparrows": {
     "text": [
       "Deux moineaux volent entre de fines tiges de bambou, tandis que tombent de légers flocons.",
-      "Le Cleveland Museum of Art date l’estampe en couleurs de la fin des années 1820."
+      "Le Cleveland Museum of Art date l’estampe en couleurs des environs de la fin des années 1820."
     ],
-    "fact": "vers 1827–1829. Musée d’art de Cleveland."
-  },
-  "kefishes": {
-    "text": [
-      "Trois poissons argentés nagent devant une plante aux fleurs d’un jaune vif.",
-      "La feuille est un surimono avec un poème, entré au Metropolitan Museum en 1919."
-    ],
-    "fact": "vers 1830. Metropolitan Museum of Art, New York."
-  },
-  "kecarp": {
-    "text": [
-      "Dans l’image haute et étroite, une carpe remonte en se tordant une cascade bleue.",
-      "En Asie, la carpe symbolise la chance et la persévérance ; au Japon, on la montre donc souvent remontant des cascades."
-    ],
-    "fact": "vers 1830–1836. Musée d’art de Cleveland."
-  },
-  "kekoi": {
-    "text": [
-      "Une grande carpe sombre nage dans une eau bleue parcourue de lignes ondulées claires.",
-      "Le Metropolitan Museum date l’estampe vers 1842 et l’a acquise en 1917."
-    ],
-    "fact": "vers 1842. Metropolitan Museum of Art, New York."
+    "fact": "vers la fin des années 1820. Musée d’art de Cleveland."
   },
   "keitahana": {
     "text": [
@@ -210,7 +168,7 @@
       "La neige recouvre les toits et les arbres de la rive, et une petite barque glisse sur la rivière bleue.",
       "L’Art Institute of Chicago date la feuille du début des années 1830."
     ],
-    "fact": "vers 1830–1833. Art Institute of Chicago."
+    "fact": "début des années 1830. Art Institute of Chicago."
   },
   "kesnowdist": {
     "text": [

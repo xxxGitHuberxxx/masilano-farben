@@ -110,10 +110,6 @@
   "dcboats": {
     "title": "Two Boats at the Harbour of Dieppe",
     "museum": "Cleveland Museum of Art"
-  },
-  "dcturkish": {
-    "title": "Figure in Turkish Costume",
-    "museum": "Cleveland Museum of Art"
   }
 });
   EN.paths = EN.paths || {};
@@ -124,7 +120,7 @@
   "intro": "Travel through the life of Eugène Delacroix: from his first drawings in Paris and the journey to Morocco and Spain to the gardens of Nohant and the sea at Dieppe. The pictures come from museums that share their images freely.",
   "ending": [
     "Eugène Delacroix dies in Paris on 13 August 1863.",
-    "His glowing colours later inspire many painters, from the Impressionists to Van Gogh."
+    "He writes a great deal about art, in his diary and in journals."
   ],
   "epilogue": "Eugène Delacroix dies in Paris on 13 August 1863. The journey leads from Paris through Morocco and Spain to Nohant and the sea.",
   "life": "1798–1863"
@@ -136,7 +132,7 @@
     "mapLabel": "Paris",
     "intro": [
       "Eugène Delacroix is born on 26 April 1798 in Charenton-Saint-Maurice near Paris.",
-      "From 1815 he studies with the painter Pierre-Narcisse Guérin and draws people, horses and everyday scenes."
+      "He trains with the painter Pierre-Narcisse Guérin and draws people, horses and everyday scenes."
     ]
   },
   "delacroix1": {
@@ -144,8 +140,8 @@
     "when": "1825–1831",
     "mapLabel": "Paris",
     "intro": [
-      "In 1825 Delacroix travels to England and admires the landscapes of John Constable.",
-      "He paints scenes from books and plays and becomes the leading painter of French Romanticism."
+      "In 1825 Delacroix travels to England; he admires English painting.",
+      "He paints scenes from books, for example by Shakespeare, Byron and Walter Scott, and in 1830 a picture of the revolution in Paris."
     ]
   },
   "dcs3": {
@@ -153,8 +149,8 @@
     "when": "1832",
     "mapLabel": "Tangier",
     "intro": [
-      "In 1832 Delacroix accompanies a French diplomatic mission to Morocco and visits Andalusia on the way back.",
-      "In small notebooks he captures people, clothes, horses and houses in quick watercolours."
+      "In 1832 Delacroix travels to Morocco and southern Spain.",
+      "He captures people, clothing, horses and houses in quick watercolours."
     ]
   },
   "dcs4": {
@@ -163,7 +159,7 @@
     "mapLabel": "Paris",
     "intro": [
       "Back in Paris, Delacroix paints large murals for palaces and churches.",
-      "Alongside them he makes portraits of relatives and friends and pictures based on his memories of North Africa."
+      "Alongside these he paints portraits and pictures with North African subjects."
     ]
   },
   "dcs5": {
@@ -171,7 +167,7 @@
     "when": "1842–1849",
     "mapLabel": "Nohant",
     "intro": [
-      "From 1842 Delacroix is often the guest of the writer George Sand at Nohant, where the composer Frédéric Chopin also lives.",
+      "In the 1840s Delacroix spends several summers as a guest of the writer George Sand at Nohant, where the composer Frédéric Chopin also works.",
       "In the countryside he paints gardens, woods and large flower pictures."
     ]
   },
@@ -180,7 +176,7 @@
     "when": "1850–1863",
     "mapLabel": "Dieppe",
     "intro": [
-      "In the 1850s Delacroix spends several summers in Dieppe on the English Channel and paints the sea and the sky there.",
+      "In the 1850s Delacroix paints the sky and the sea, including at Dieppe on the English Channel.",
       "In 1857 he is elected to the Academy of Fine Arts."
     ]
   }
@@ -189,14 +185,14 @@
   "dctroupe": {
     "text": [
       "A troupe of actors travels along the road with a heavily loaded cart.",
-      "The young Delacroix draws the figures with humour and delicate colours."
+      "The young Delacroix draws the figures in pen and delicate watercolour."
     ],
     "fact": "1818. Metropolitan Museum of Art, New York."
   },
   "dchorse": {
     "text": [
       "A reddish-brown horse stands tied to a post on a wide plain.",
-      "Horses are among Delacroix’s favourite subjects all his life."
+      "Delacroix paints the horse around 1820 in oil on canvas."
     ],
     "fact": "c. 1820. National Gallery of Art, Washington."
   },
@@ -244,7 +240,7 @@
   },
   "dcsaada": {
     "text": [
-      "Saada sits in a splendid green and gold dress, with her daughter Préciada standing behind her.",
+      "Saada sits in a green and gold dress, with her daughter Préciada standing behind her.",
       "Abraham Ben-Chimol is the interpreter of the French mission in Tangier."
     ],
     "fact": "1832. Metropolitan Museum of Art, New York."
@@ -374,13 +370,6 @@
       "Delacroix draws them lightly in pencil with a few touches of colour."
     ],
     "fact": "1854. Cleveland Museum of Art."
-  },
-  "dcturkish": {
-    "text": [
-      "A figure in a yellow jacket and wide red and black robes is seen partly from behind.",
-      "The head is only suggested, because the picture is a quick oil sketch."
-    ],
-    "fact": "c. 1856–1863. Cleveland Museum of Art."
   }
 });
 })();

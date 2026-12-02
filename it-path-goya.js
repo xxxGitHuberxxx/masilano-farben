@@ -109,10 +109,10 @@
   "subtitle": "Bozzetti, bambini e ritratti dalla Spagna",
   "intro": "Viaggia nella vita di Francisco de Goya: dai cartoni allegri per arazzi e dai ritratti per la nobiltà e la corte fino agli anni di guerra a Madrid. Questo percorso è più breve di altri, perché solo pochi quadri di Goya sono disponibili come immagini libere di musei. Le immagini provengono da musei che mettono liberamente a disposizione le loro riproduzioni.",
   "ending": [
-    "Francisco de Goya muore a Bordeaux il 16 aprile 1828.",
+    "Francisco de Goya muore a Bordeaux nel 1828.",
     "I suoi ritratti mostrano le persone del suo tempo, dai bambini ai generali."
   ],
-  "epilogue": "Francisco de Goya muore a Bordeaux il 16 aprile 1828. Il percorso porta dai cartoni per arazzi, passando per i ritratti per la nobiltà e la corte, agli ultimi anni.",
+  "epilogue": "Francisco de Goya muore a Bordeaux nel 1828. Il percorso porta dai cartoni per arazzi, passando per i ritratti per la nobiltà e la corte, agli ultimi anni.",
   "life": "1746–1828"
 };
   P.stations = Object.assign(P.stations || {}, {
@@ -121,7 +121,7 @@
     "when": "1746–1787",
     "mapLabel": "Madrid",
     "intro": [
-      "Francisco de Goya nasce il 30 marzo 1746 a Fuendetodos, vicino a Saragozza.",
+      "Francisco de Goya nasce nel 1746 a Fuendetodos, vicino a Saragozza.",
       "Dal 1775 dipinge a Madrid cartoni per la manifattura reale di arazzi: scene allegre di vita quotidiana."
     ]
   },
@@ -139,7 +139,7 @@
     "when": "1789–1799",
     "mapLabel": "Cadice",
     "intro": [
-      "Nel 1789 Goya diventa pittore di corte. Nel 1792 si ammala gravemente e si riprende a Cadice, nella casa dell’amico Sebastián Martínez.",
+      "Nel 1792 Goya si ammala gravemente.",
       "Dopo la malattia è sordo."
     ]
   },
@@ -148,7 +148,7 @@
     "when": "1800–1805",
     "mapLabel": "Madrid",
     "intro": [
-      "Nel 1799 Goya diventa primo pittore di corte. Ora è il ritrattista più richiesto di Spagna.",
+      "Nel 1799 Goya diventa primo pittore di corte.",
       "Dipinge funzionari, ufficiali, mercanti e le loro mogli."
     ]
   },
@@ -157,8 +157,8 @@
     "when": "1806–1812",
     "mapLabel": "Madrid",
     "intro": [
-      "Nel 1808 le truppe francesi invadono la Spagna. La guerra dura fino al 1814.",
-      "Goya resta a Madrid e continua a dipingere ritratti, anche di bambini."
+      "Goya assiste alle atrocità della guerra nella penisola iberica e in seguito le fissa in quadri.",
+      "In questi anni continua a dipingere ritratti, anche di bambini."
     ]
   },
   "gys6": {
@@ -166,7 +166,7 @@
     "when": "1814–1828",
     "mapLabel": "Madrid · Bordeaux",
     "intro": [
-      "Nel 1819 Goya compra una casa di campagna vicino a Madrid, la «Quinta del Sordo».",
+      "Goya decora le pareti della propria casa con le cosiddette «pitture nere».",
       "Nel 1824 si trasferisce a Bordeaux, in Francia."
     ]
   }
@@ -288,7 +288,7 @@
   "gymaiquez": {
     "text": [
       "L’attore Isidoro Máiquez ci guarda con sguardo vivace.",
-      "È uno degli attori più famosi di Spagna."
+      "Nel 1802 ottiene un successo immediato con l’«Otello» di Shakespeare."
     ],
     "fact": "circa 1807. Art Institute of Chicago."
   },

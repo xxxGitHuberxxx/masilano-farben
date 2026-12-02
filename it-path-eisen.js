@@ -19,18 +19,6 @@
     "title": "Passeri, bambù e neve che cade",
     "museum": "Cleveland Museum of Art"
   },
-  "kefishes": {
-    "title": "Pesci che nuotano con fiori gialli",
-    "museum": "Metropolitan Museum of Art, New York"
-  },
-  "kecarp": {
-    "title": "Carpa che risale una cascata",
-    "museum": "Cleveland Museum of Art"
-  },
-  "kekoi": {
-    "title": "Carpa koi",
-    "museum": "Metropolitan Museum of Art, New York"
-  },
   "keitahana": {
     "title": "N. 15: Itahana",
     "museum": "Art Institute of Chicago"
@@ -73,31 +61,22 @@
   "title": "Il percorso di vita di Keisai Eisen",
   "part": "Strade e fiumi",
   "subtitle": "Da Edo lungo il Kisokaidō",
-  "intro": "Viaggia con l’incisore giapponese Keisai Eisen: tra stampe di Capodanno con poesie, pesci e uccelli, lungo la strada di montagna del Kisokaidō e fino al fiume Sumida innevato a Edo. Le immagini provengono da musei che mettono liberamente a disposizione le loro riproduzioni.",
+  "intro": "Viaggia con l’incisore giapponese Keisai Eisen: tra stampe di Capodanno con poesie e passeri nella neve, lungo la strada di montagna del Kisokaidō e fino al fiume Sumida innevato a Edo. Le immagini provengono da musei che mettono liberamente a disposizione le loro riproduzioni.",
   "ending": [
     "Keisai Eisen muore nel 1848.",
     "Le sue stampe sono oggi conservate in musei di tutto il mondo."
   ],
-  "epilogue": "Keisai Eisen muore nel 1848. Il percorso conduce dalle stampe di Capodanno con poesie, passando per pesci e uccelli, alle stazioni del Kisokaidō e di nuovo a Edo.",
+  "epilogue": "Keisai Eisen muore nel 1848. Il percorso conduce dalle stampe di Capodanno con poesie e dai passeri nella neve alle stazioni del Kisokaidō e di nuovo a Edo.",
   "life": "1790–1848"
 };
   P.stations = Object.assign(P.stations || {}, {
   "kes1": {
-    "place": "Auguri di Capodanno con poesie",
+    "place": "Fogli con poesie e passeri nella neve",
     "when": "1820–1829",
     "mapLabel": "Giappone",
     "intro": [
       "Keisai Eisen vive dal 1790 al 1848; è figlio di un pittore della scuola Kanō e scrive anche poesie.",
-      "I surimono sono stampe commissionate privatamente, spesso auguri di Capodanno di gruppi di poeti, con poesie e colori particolarmente raffinati."
-    ]
-  },
-  "kes2": {
-    "place": "Pesci, uccelli e fiori",
-    "when": "1827–1842",
-    "mapLabel": "Giappone",
-    "intro": [
-      "Oltre ai paesaggi, Eisen disegna stampe con pesci, uccelli e piante.",
-      "Spesso gli animali riempiono quasi tutto il foglio su uno sfondo semplice."
+      "Due di questi fogli sono surimono, stampe commissionate privatamente, spesso auguri di Capodanno di gruppi di poeti, con poesie e colori particolarmente raffinati."
     ]
   },
   "kes3": {
@@ -138,30 +117,9 @@
   "kesparrows": {
     "text": [
       "Due passeri volano tra sottili canne di bambù, mentre cadono fiocchi di neve leggeri.",
-      "Il Cleveland Museum of Art data la stampa a colori alla fine degli anni Venti dell’Ottocento."
+      "Il Cleveland Museum of Art data la stampa a colori intorno alla fine degli anni Venti dell’Ottocento."
     ],
-    "fact": "circa 1827–1829. Cleveland Museum of Art."
-  },
-  "kefishes": {
-    "text": [
-      "Tre pesci argentati nuotano accanto a una pianta dai fiori gialli brillanti.",
-      "Il foglio è un surimono con una poesia ed è giunto al Metropolitan Museum nel 1919."
-    ],
-    "fact": "circa 1830. Metropolitan Museum of Art, New York."
-  },
-  "kecarp": {
-    "text": [
-      "Nell’immagine alta e stretta una carpa risale serpeggiando una cascata azzurra.",
-      "In Asia la carpa simboleggia fortuna e perseveranza, perciò in Giappone la si mostra spesso mentre risale le cascate."
-    ],
-    "fact": "circa 1830–1836. Cleveland Museum of Art."
-  },
-  "kekoi": {
-    "text": [
-      "Una grande carpa scura nuota nell’acqua azzurra solcata da chiare linee ondulate.",
-      "Il Metropolitan Museum data la stampa intorno al 1842 e l’ha acquisita nel 1917."
-    ],
-    "fact": "circa 1842. Metropolitan Museum of Art, New York."
+    "fact": "verso la fine degli anni 1820. Cleveland Museum of Art."
   },
   "keitahana": {
     "text": [
@@ -210,7 +168,7 @@
       "La neve copre tetti e alberi sulla riva, e una piccola barca scivola sul fiume azzurro.",
       "L’Art Institute of Chicago data il foglio ai primi anni Trenta dell’Ottocento."
     ],
-    "fact": "circa 1830–1833. Art Institute of Chicago."
+    "fact": "inizio degli anni 1830. Art Institute of Chicago."
   },
   "kesnowdist": {
     "text": [

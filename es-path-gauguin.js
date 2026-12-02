@@ -93,10 +93,6 @@
     "title": "Bodegón con tetera y frutas",
     "museum": "Metropolitan Museum of Art, Nueva York"
   },
-  "ggpolynes": {
-    "title": "Mujer polinesia con niños",
-    "museum": "Art Institute of Chicago"
-  },
   "ggtwowomen": {
     "title": "Dos mujeres",
     "museum": "Metropolitan Museum of Art, Nueva York"
@@ -113,10 +109,10 @@
   "subtitle": "Bodegones, Bretaña y los mares del Sur",
   "intro": "Viaja por la vida de Paul Gauguin: de pintor de domingo en París a Bretaña, Arlés y Tahití. Los cuadros proceden de museos que ofrecen sus imágenes libremente.",
   "ending": [
-    "Paul Gauguin muere el 8 de mayo de 1903 en la isla de Hiva Oa.",
-    "Sus colores intensos y planos influyen en muchos pintores posteriores."
+    "Paul Gauguin muere en 1903 en Atuona, en la isla de Hiva Oa.",
+    "Como se aparta de los colores naturales, se convierte en una inspiración para muchos artistas posteriores."
   ],
-  "epilogue": "Paul Gauguin muere el 8 de mayo de 1903 en la isla de Hiva Oa. El camino lleva de los bodegones de París, pasando por Bretaña y Arlés, a los mares del Sur.",
+  "epilogue": "Paul Gauguin muere en 1903 en la isla de Hiva Oa. El camino lleva de los bodegones de París, pasando por Bretaña y Arlés, a los mares del Sur.",
   "life": "1848–1903"
 };
   P.stations = Object.assign(P.stations || {}, {
@@ -125,8 +121,8 @@
     "when": "1848–1885",
     "mapLabel": "París",
     "intro": [
-      "Paul Gauguin nace en París el 7 de junio de 1848 y pasa algunos años de su infancia en Perú.",
-      "De joven trabaja en la Bolsa de París y pinta en su tiempo libre."
+      "Paul Gauguin nace en París en 1848 y pasa algunos años de su infancia en Perú.",
+      "De joven trabaja como agente de bolsa y pinta en su tiempo libre."
     ]
   },
   "ggs2": {
@@ -135,7 +131,7 @@
     "mapLabel": "Bretaña",
     "intro": [
       "En 1883 Gauguin deja su empleo y se hace pintor.",
-      "Desde 1886 pinta en Pont-Aven, un pueblo de Bretaña donde viven muchos artistas."
+      "Desde 1886 pinta una y otra vez en Pont-Aven, en Bretaña."
     ]
   },
   "ggs3": {
@@ -143,8 +139,8 @@
     "when": "1888",
     "mapLabel": "Arlés",
     "intro": [
-      "En octubre de 1888 Gauguin viaja a Arlés, en el sur de Francia, para reunirse con Vincent van Gogh.",
-      "Los dos pintan juntos unos dos meses y luego se separan tras una disputa."
+      "En 1888 Gauguin viaja a Arlés, en el sur de Francia, para reunirse con Vincent van Gogh, que se lo ha pedido varias veces.",
+      "Trabajan juntos poco tiempo, porque sus caracteres son incompatibles."
     ]
   },
   "ggs4": {
@@ -152,8 +148,8 @@
     "when": "1889–1890",
     "mapLabel": "Bretaña",
     "intro": [
-      "De vuelta en Bretaña, Gauguin se instala en el pequeño pueblo costero de Le Pouldu.",
-      "Pinta campos, almiares y a sí mismo, con colores cada vez más intensos."
+      "De vuelta en Bretaña, Gauguin pinta también en el pueblo costero de Le Pouldu.",
+      "Pinta campos, almiares y a sí mismo, con zonas planas de color y contornos oscuros."
     ]
   },
   "gauguin1": {
@@ -161,7 +157,7 @@
     "when": "1891–1893",
     "mapLabel": "Tahití",
     "intro": [
-      "En 1891 Gauguin viaja a Tahití, en busca de una vida lejos de la gran ciudad moderna.",
+      "En 1891 Gauguin viaja a Tahití, en busca de una forma de vida más pura.",
       "Pinta grandes árboles, chozas y a la gente de la isla con colores luminosos."
     ]
   },
@@ -171,7 +167,7 @@
     "mapLabel": "Bretaña",
     "intro": [
       "En 1893 Gauguin regresa a Francia y expone en París sus cuadros de Tahití.",
-      "También vuelve a pintar en Bretaña."
+      "También vuelve a pintar cuadros de Bretaña."
     ]
   },
   "ggs7": {
@@ -332,13 +328,6 @@
       "En la pared azul oscuro de detrás brillan flores amarillas."
     ],
     "fact": "1896. Metropolitan Museum of Art, Nueva York."
-  },
-  "ggpolynes": {
-    "text": [
-      "Una mujer mayor con vestido azul tiene a un niño pequeño en el regazo.",
-      "A su lado está de pie una niña con vestido rosa."
-    ],
-    "fact": "1901. Art Institute of Chicago."
   },
   "ggtwowomen": {
     "text": [

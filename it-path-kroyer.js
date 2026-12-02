@@ -14,10 +14,6 @@
     "title": "Ritratto di un pescatore di Hornbæk",
     "museum": "Statens Museum for Kunst, Copenaghen"
   },
-  "psherring": {
-    "title": "Pescatori di Hornbæk alla pesca delle aringhe",
-    "museum": "Statens Museum for Kunst, Copenaghen"
-  },
   "pssardine": {
     "title": "Una fabbrica di sardine a Concarneau",
     "museum": "Statens Museum for Kunst, Copenaghen"
@@ -174,13 +170,6 @@
       "Krøyer lo dipinge su una tavola di legno."
     ],
     "fact": "1875. Statens Museum for Kunst, Copenaghen."
-  },
-  "psherring": {
-    "text": [
-      "Alcuni pescatori in una barca su un mare grigio tirano su le reti, con il pescato argentato in primo piano.",
-      "Krøyer mostra gli uomini al lavoro, da vicino e senza abbellimenti."
-    ],
-    "fact": "1877. Statens Museum for Kunst, Copenaghen."
   },
   "pssardine": {
     "text": [

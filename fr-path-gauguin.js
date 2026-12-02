@@ -93,10 +93,6 @@
     "title": "Nature morte à la théière et aux fruits",
     "museum": "Metropolitan Museum of Art, New York"
   },
-  "ggpolynes": {
-    "title": "Femme polynésienne avec des enfants",
-    "museum": "Art Institute of Chicago"
-  },
   "ggtwowomen": {
     "title": "Deux femmes",
     "museum": "Metropolitan Museum of Art, New York"
@@ -113,10 +109,10 @@
   "subtitle": "Natures mortes, Bretagne et mers du Sud",
   "intro": "Voyage à travers la vie de Paul Gauguin : du peintre du dimanche à Paris jusqu’à Tahiti, en passant par la Bretagne et Arles. Les images viennent de musées qui partagent librement leurs reproductions.",
   "ending": [
-    "Paul Gauguin meurt le 8 mai 1903 sur l’île de Hiva Oa.",
-    "Ses couleurs vives et en aplats marquent de nombreux peintres après lui."
+    "Paul Gauguin meurt en 1903 à Atuona, sur l’île de Hiva Oa.",
+    "Parce qu’il s’affranchit des couleurs naturelles, il devient une source d’inspiration pour de nombreux artistes après lui."
   ],
-  "epilogue": "Paul Gauguin meurt le 8 mai 1903 sur l’île de Hiva Oa. Le parcours mène des natures mortes de Paris aux mers du Sud, en passant par la Bretagne et Arles.",
+  "epilogue": "Paul Gauguin meurt en 1903 sur l’île de Hiva Oa. Le parcours mène des natures mortes de Paris aux mers du Sud, en passant par la Bretagne et Arles.",
   "life": "1848–1903"
 };
   P.stations = Object.assign(P.stations || {}, {
@@ -125,8 +121,8 @@
     "when": "1848–1885",
     "mapLabel": "Paris",
     "intro": [
-      "Paul Gauguin naît à Paris le 7 juin 1848 et passe quelques années de son enfance au Pérou.",
-      "Jeune homme, il travaille à la Bourse de Paris et peint pendant son temps libre."
+      "Paul Gauguin naît à Paris en 1848 et passe quelques années de son enfance au Pérou.",
+      "Jeune homme, il travaille comme agent de change et peint pendant son temps libre."
     ]
   },
   "ggs2": {
@@ -135,7 +131,7 @@
     "mapLabel": "Bretagne",
     "intro": [
       "En 1883, Gauguin quitte son emploi et devient peintre.",
-      "À partir de 1886, il peint à Pont-Aven, un village de Bretagne où vivent de nombreux artistes."
+      "À partir de 1886, il peint à plusieurs reprises à Pont-Aven, en Bretagne."
     ]
   },
   "ggs3": {
@@ -143,8 +139,8 @@
     "when": "1888",
     "mapLabel": "Arles",
     "intro": [
-      "En octobre 1888, Gauguin part pour Arles, dans le sud de la France, rejoindre Vincent van Gogh.",
-      "Les deux peignent ensemble environ deux mois, puis se séparent après une dispute."
+      "En 1888, Gauguin part pour Arles, dans le sud de la France, rejoindre Vincent van Gogh, qui le lui a demandé plusieurs fois.",
+      "Ils ne travaillent ensemble que brièvement, car leurs caractères sont incompatibles."
     ]
   },
   "ggs4": {
@@ -152,8 +148,8 @@
     "when": "1889–1890",
     "mapLabel": "Bretagne",
     "intro": [
-      "De retour en Bretagne, Gauguin s’installe dans le petit village côtier du Pouldu.",
-      "Il peint des champs, des meules et lui-même, avec des couleurs de plus en plus vives."
+      "De retour en Bretagne, Gauguin peint aussi dans le village côtier du Pouldu.",
+      "Il peint des champs, des meules et lui-même, avec des aplats de couleur et des contours sombres."
     ]
   },
   "gauguin1": {
@@ -161,7 +157,7 @@
     "when": "1891–1893",
     "mapLabel": "Tahiti",
     "intro": [
-      "En 1891, Gauguin part pour Tahiti, en quête d’une vie loin de la grande ville moderne.",
+      "En 1891, Gauguin part pour Tahiti, en quête d’un mode de vie plus préservé.",
       "Il peint de grands arbres, des cases et les habitants de l’île dans des couleurs éclatantes."
     ]
   },
@@ -171,7 +167,7 @@
     "mapLabel": "Bretagne",
     "intro": [
       "En 1893, Gauguin revient en France et expose à Paris ses tableaux de Tahiti.",
-      "Il peint aussi de nouveau en Bretagne."
+      "Il peint aussi de nouveau des tableaux de la Bretagne."
     ]
   },
   "ggs7": {
@@ -332,13 +328,6 @@
       "Sur le mur bleu foncé derrière brillent des fleurs jaunes."
     ],
     "fact": "1896. Metropolitan Museum of Art, New York."
-  },
-  "ggpolynes": {
-    "text": [
-      "Une femme âgée en robe bleue tient un petit enfant sur ses genoux.",
-      "À côté d’elle se tient une fillette en robe rose."
-    ],
-    "fact": "1901. Art Institute of Chicago."
   },
   "ggtwowomen": {
     "text": [

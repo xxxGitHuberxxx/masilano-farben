@@ -136,8 +136,8 @@
   "cover": "csboating",
   "intro": "Reise mit Mary Cassatt durch ihr Leben: von Sevilla über die Logen der Pariser Theater und die Ausstellungen der Impressionisten bis zu den Bildern von Müttern und Kindern. Die Bilder stammen aus Museen, die ihre Aufnahmen frei zur Verfügung stellen.",
   "ending": [
-    "Mary Cassatt stirbt am 14. Juni 1926 auf ihrem Landsitz Beaufresne bei Paris.",
-    "Sie hilft amerikanischen Sammlern, Bilder der Impressionisten zu kaufen, die heute in vielen Museen der USA hängen."
+    "Mary Cassatt stirbt am 14. Juni 1926 auf ihrem Landsitz Beaufresne.",
+    "Sie hilft amerikanischen Freunden wie den Havemeyers beim Aufbau ihrer Kunstsammlungen; vieles davon ist heute im Metropolitan Museum."
   ],
   "epilogue": "Mary Cassatt stirbt am 14. Juni 1926 in Beaufresne. Der Weg führt von Sevilla und den Pariser Theatern bis zu den Bildern von Müttern und Kindern.",
   "map": {
@@ -213,8 +213,8 @@
       },
       "mapLabel": "Paris",
       "intro": [
-        "Cassatt lebt mit ihren Eltern und ihrer Schwester Lydia in Paris und malt Frauen und Kinder aus ihrer Umgebung.",
-        "Sie arbeitet oft mit Pastell, weil sie damit schnell und mit kräftigen Farben zeichnen kann."
+        "Seit 1877 leben ihre Eltern und ihre Schwester Lydia bei ihr in Paris, und sie malt Frauen und Kinder aus ihrer Umgebung.",
+        "Oft arbeitet sie mit Pastell; kleine Kinder, die nicht stillhalten, sind für sie eine besondere Herausforderung."
       ],
       "works": [
         {
@@ -277,8 +277,8 @@
       },
       "mapLabel": "Beaufresne",
       "intro": [
-        "Nach einer grossen Ausstellung japanischer Drucke in Paris 1890 werden Cassatts Bilder klarer und flächiger.",
-        "1894 kauft sie den Landsitz Beaufresne nördlich von Paris; um 1914 muss sie wegen ihrer Augen das Malen aufgeben."
+        "1890 besucht Cassatt mit Degas eine grosse Ausstellung japanischer Drucke in Paris und übernimmt manches davon in ihre Bilder.",
+        "Später kauft sie den Landsitz Beaufresne nördlich von Paris; 1914 muss sie wegen ihrer Augen das Malen aufgeben."
       ],
       "works": [
         {

@@ -44,10 +44,10 @@
   "subtitle": "Afueras, bosques y selvas imaginadas",
   "intro": "Viaja por la vida de Henri Rousseau: de las afueras de París, donde trabaja como aduanero, a las selvas que imagina en sus últimos años. Los cuadros proceden de museos que ofrecen sus imágenes libremente.",
   "ending": [
-    "Henri Rousseau muere en París el 2 de septiembre de 1910.",
-    "Pintores jóvenes como Pablo Picasso ya lo admiran en vida, y hoy sus cuadros cuelgan en museos de todo el mundo."
+    "Henri Rousseau muere en París en 1910.",
+    "Artistas jóvenes como Pablo Picasso ya lo admiran en vida; en 1908 lo homenajean con un banquete en el taller de Picasso."
   ],
-  "epilogue": "Henri Rousseau muere en París el 2 de septiembre de 1910. El camino lleva de las afueras de la ciudad a las selvas imaginadas de sus últimos años.",
+  "epilogue": "Henri Rousseau muere en París en 1910. El camino lleva de las afueras de la ciudad a las selvas imaginadas de sus últimos años.",
   "life": "1844–1910"
 };
   P.stations = Object.assign(P.stations || {}, {
@@ -56,8 +56,8 @@
     "when": "1844–1905",
     "mapLabel": "París",
     "intro": [
-      "Henri Rousseau nace el 21 de mayo de 1844 en Laval, en el oeste de Francia, y desde 1871 trabaja en un puesto de aduanas a las afueras de París.",
-      "Aprende a pintar por su cuenta, expone desde 1886 en el Salón de los Independientes y a partir de 1893 se dedica solo a pintar."
+      "Henri Rousseau nace en 1844 en Laval, en el oeste de Francia, y desde 1871 trabaja en un puesto de aduanas a las afueras de París.",
+      "Aprende a pintar por su cuenta, expone desde 1886 en el Salón de los Independientes y, tras dejar la aduana en 1885, se dedica a la pintura."
     ]
   },
   "rss2": {
@@ -66,7 +66,7 @@
     "mapLabel": "París",
     "intro": [
       "En sus últimos años Rousseau pinta grandes cuadros de selva, aunque nunca ha salido de Francia.",
-      "Estudia las plantas en los invernaderos del Jardin des Plantes de París y en libros ilustrados."
+      "Las plantas las ha visto en el Jardin des Plantes de París, tanto plantas de interior como especies tropicales."
     ]
   }
 });

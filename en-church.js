@@ -435,8 +435,8 @@
   "subtitle": "From the Hudson to the Andes, the icebergs and Petra",
   "intro": "Travel with Frederic Edwin Church, the American landscape painter who carried brush and oil paint halfway around the world: from the Hudson Valley through Colombia and Ecuador, the icebergs off Labrador and Jamaica to Petra, Rome and Athens. Many stations show his quick oil sketches on paperboard, now at Cooper Hewitt in New York.",
   "ending": [
-    "Frederic Edwin Church dies in New York on 7 April 1900. His house Olana above the Hudson is a museum today.",
-    "In 1917 his son Louis gave hundreds of oil sketches to what is now Cooper Hewitt in New York. Many pictures on this journey come from that gift."
+    "Frederic Edwin Church dies in New York on 7 April 1900; his house Olana above the Hudson is today a New York State historic site.",
+    "Many of the oil sketches on this journey are a gift from his son Louis to what is now Cooper Hewitt in New York."
   ],
   "epilogue": "Frederic Edwin Church dies in New York on 7 April 1900. The journey leads from the Hudson across the Andes, the icebergs and Jamaica to Petra, Rome and Athens.",
   "life": "1826–1900"
@@ -456,7 +456,7 @@
     "when": "1848–1851",
     "mapLabel": "Vermont",
     "intro": [
-      "In 1848 Church opens his own studio in New York. By 1849 he is a full member of the National Academy of Design.",
+      "In late 1847 Church moves to New York, and in 1849 he becomes a full member of the National Academy of Design.",
       "In summer he travels to the woods of Vermont to sketch."
     ]
   },
@@ -474,8 +474,8 @@
     "when": "1853",
     "mapLabel": "Colombia",
     "intro": [
-      "In April 1853 Church travels to South America with the businessman Cyrus Field. He follows in the footsteps of the explorer Alexander von Humboldt.",
-      "From Barranquilla they travel up the Río Magdalena to Bogotá."
+      "In April 1853 Church travels to South America with his friend and patron Cyrus Field, inspired by the book “Cosmos” by the explorer Alexander von Humboldt.",
+      "From Barranquilla they travel up the Río Magdalena and ride on to Bogotá."
     ]
   },
   "fec5": {
@@ -493,7 +493,7 @@
     "mapLabel": "Niagara",
     "intro": [
       "Church visits Niagara Falls several times, especially in 1856.",
-      "In 1857 he shows a large picture of the falls in New York, and many people come to see it."
+      "In 1857 he shows a large picture of the falls in New York, and enthusiastic reviews make his name."
     ]
   },
   "fec7": {
@@ -502,7 +502,7 @@
     "mapLabel": "Andes",
     "intro": [
       "In 1857 Church travels to Ecuador a second time, now with the painter Louis Rémy Mignot.",
-      "From his sketches he paints his famous picture “Heart of the Andes” in New York in 1859."
+      "From his sketches he paints the large picture “Heart of the Andes” by 1859, and visitors come in great numbers to see it."
     ]
   },
   "fec8": {
@@ -556,7 +556,7 @@
     "mapLabel": "Petra",
     "intro": [
       "At the end of 1867 Church travels with his family to Europe and on to the Near East.",
-      "In February 1868 he rides through the desert to Petra; in spring he paints Jerusalem."
+      "In February 1868 he travels from Jerusalem to Petra; in spring he paints Jerusalem."
     ]
   },
   "fec14": {
@@ -565,7 +565,7 @@
     "mapLabel": "Baalbek",
     "intro": [
       "In May 1868 Church travels through Lebanon to the temples of Baalbek.",
-      "Afterwards he looks down from the mountains on the city of Damascus."
+      "Before that he is in Damascus and paints the city from the mountains."
     ]
   },
   "fec15": {
@@ -660,9 +660,9 @@
   "feautumnland": {
     "text": [
       "A slope full of trees in red, orange and green. A bare trunk rises into the sky.",
-      "The museum dates the sketch to September 1848 or July 1849."
+      "The museum dates the sketch probably to September 1848 or July 1849."
     ],
-    "fact": "1848 or 1849. Cooper Hewitt, Smithsonian Design Museum, New York."
+    "fact": "probably 1848 or 1849. Cooper Hewitt, Smithsonian Design Museum, New York."
   },
   "febillowingc": {
     "text": [
@@ -760,7 +760,7 @@
       "The moon hangs over a wide plain with low mountains behind.",
       "On the journey Church also paints at night."
     ],
-    "fact": "1853. Cooper Hewitt, Smithsonian Design Museum, New York."
+    "fact": "probably 1853. Cooper Hewitt, Smithsonian Design Museum, New York."
   },
   "fetoptequend": {
     "text": [

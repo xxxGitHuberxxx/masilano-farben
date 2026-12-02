@@ -48,10 +48,10 @@
   "subtitle": "Scena di cucina, re e corte",
   "intro": "Viaggia nella vita di Diego Velázquez: dalle scene di cucina di Siviglia, passando per la corte di Madrid e Roma, fino a «Las Meninas». Questo percorso è più breve di altri, perché solo pochi quadri di Velázquez sono disponibili come immagini libere di musei. Le immagini provengono da musei che mettono liberamente a disposizione le loro riproduzioni.",
   "ending": [
-    "Diego Velázquez muore a Madrid il 6 agosto 1660.",
-    "Per quasi quarant’anni dipinge il re e la sua corte."
+    "Diego Velázquez muore a Madrid nel 1660.",
+    "Dal 1623 fino alla morte dipinge il re e la sua corte."
   ],
-  "epilogue": "Diego Velázquez muore a Madrid il 6 agosto 1660. Il percorso porta dalle scene di cucina di Siviglia, passando per la corte e Roma, fino a «Las Meninas».",
+  "epilogue": "Diego Velázquez muore a Madrid nel 1660. Il percorso porta dalle scene di cucina di Siviglia, passando per la corte e Roma, fino a «Las Meninas».",
   "life": "1599–1660"
 };
   P.stations = Object.assign(P.stations || {}, {
@@ -60,7 +60,7 @@
     "when": "1599–1622",
     "mapLabel": "Siviglia",
     "intro": [
-      "Diego Velázquez viene battezzato a Siviglia nel giugno 1599.",
+      "Diego Velázquez nasce a Siviglia nel 1599.",
       "Si forma presso il pittore Francisco Pacheco e dipinge scene di cucina con persone semplici e oggetti quotidiani."
     ]
   },
@@ -78,7 +78,7 @@
     "when": "1629–1648",
     "mapLabel": "Madrid",
     "intro": [
-      "Nel 1629 Velázquez va per la prima volta in Italia e vi studia i grandi pittori.",
+      "Nel 1629 Velázquez va per la prima volta in Italia e vi studia la pittura italiana.",
       "Tornato a Madrid, dipinge non solo il re, ma anche persone che lavorano a corte."
     ]
   },
@@ -88,7 +88,7 @@
     "mapLabel": "Roma",
     "intro": [
       "Nel 1649 Velázquez torna una seconda volta in Italia per acquistare opere d’arte per il re.",
-      "A Roma dipinge ritratti che suscitano grande ammirazione."
+      "A Roma dipinge diversi ritratti, tra cui quello di papa Innocenzo X."
     ]
   },
   "velazquez1": {
@@ -97,7 +97,7 @@
     "mapLabel": "Madrid",
     "intro": [
       "Tornato a Madrid, Velázquez dipinge i figli del re.",
-      "Nel 1656 dipinge «Las Meninas», il suo quadro più famoso."
+      "Nel 1656 dipinge «Las Meninas», in cui mostra sé stesso al lavoro a corte."
     ]
   }
 });
@@ -122,7 +122,7 @@
       "Il giovane re sta in piedi tutto vestito di nero, con un colletto bianco rigido e una catena d’oro.",
       "Velázquez dipinge Filippo IV molte volte, quasi per tutta la vita."
     ],
-    "fact": "1624. Metropolitan Museum of Art, New York."
+    "fact": "probabilmente 1624. Metropolitan Museum of Art, New York."
   },
   "vzcalabazas": {
     "text": [

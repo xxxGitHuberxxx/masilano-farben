@@ -219,14 +219,6 @@
     "year": "1854",
     "museum": "Cleveland Museum of Art",
     "source": "Cleveland Museum of Art, 2021.108: https://clevelandart.org/art/2021.108, CC0 (gemeinfrei)"
-  },
-  {
-    "id": "dcturkish",
-    "title": "Figur in türkischem Kostüm",
-    "artist": "Eugène Delacroix",
-    "year": "um 1856–1863",
-    "museum": "Cleveland Museum of Art",
-    "source": "Cleveland Museum of Art, 1970.159: https://clevelandart.org/art/1970.159, CC0 (gemeinfrei)"
   }
 ];
   window.PATH_WORKS = (window.PATH_WORKS || []).concat(works);
@@ -241,7 +233,7 @@
   "intro": "Reise mit Eugène Delacroix durch sein Leben: von den ersten Zeichnungen in Paris über die Reise nach Marokko und Spanien bis zu den Gärten von Nohant und dem Meer bei Dieppe. Die Bilder stammen aus Museen, die ihre Aufnahmen frei zur Verfügung stellen.",
   "ending": [
     "Eugène Delacroix stirbt am 13. August 1863 in Paris.",
-    "Seine leuchtenden Farben begeistern später viele Maler, von den Impressionisten bis zu Van Gogh."
+    "Er schreibt viel über Kunst, in seinem Tagebuch und in Zeitschriften."
   ],
   "epilogue": "Eugène Delacroix stirbt am 13. August 1863 in Paris. Der Weg führt von Paris über Marokko und Spanien bis nach Nohant und ans Meer.",
   "map": {
@@ -264,14 +256,14 @@
       "mapLabel": "Paris",
       "intro": [
         "Eugène Delacroix wird am 26. April 1798 in Charenton-Saint-Maurice bei Paris geboren.",
-        "Ab 1815 lernt er beim Maler Pierre-Narcisse Guérin und zeichnet Menschen, Pferde und Szenen aus dem Alltag."
+        "Er lernt beim Maler Pierre-Narcisse Guérin und zeichnet Menschen, Pferde und Szenen aus dem Alltag."
       ],
       "works": [
         {
           "pid": "dctroupe",
           "text": [
             "Eine Schauspieltruppe zieht mit einem vollbeladenen Wagen über die Landstrasse.",
-            "Der junge Delacroix zeichnet die Figuren mit Witz und zarten Farben."
+            "Der junge Delacroix zeichnet die Figuren mit Feder und zarten Wasserfarben."
           ],
           "fact": "1818. Metropolitan Museum of Art, New York."
         },
@@ -279,7 +271,7 @@
           "pid": "dchorse",
           "text": [
             "Ein rotbraunes Pferd steht an einem Pfahl angebunden auf einer weiten Ebene.",
-            "Pferde malt Delacroix sein Leben lang besonders gern."
+            "Delacroix malt das Pferd um 1820 mit Ölfarben auf Leinwand."
           ],
           "fact": "um 1820. National Gallery of Art, Washington."
         },
@@ -303,8 +295,8 @@
       },
       "mapLabel": "Paris",
       "intro": [
-        "1825 reist Delacroix nach England und bewundert die Landschaften von John Constable.",
-        "Er malt Szenen aus Büchern und Theaterstücken und wird zum wichtigsten Maler der französischen Romantik."
+        "1825 reist Delacroix nach England; er bewundert die englische Malerei.",
+        "Er malt Szenen aus Büchern, etwa von Shakespeare, Byron und Walter Scott, und 1830 ein Bild zur Revolution in Paris."
       ],
       "works": [
         {
@@ -351,8 +343,8 @@
       },
       "mapLabel": "Tanger",
       "intro": [
-        "1832 begleitet Delacroix eine französische Gesandtschaft nach Marokko und besucht auf dem Rückweg Andalusien.",
-        "In kleinen Heften hält er Menschen, Kleider, Pferde und Häuser in schnellen Aquarellen fest."
+        "1832 reist Delacroix nach Marokko und in den Süden Spaniens.",
+        "Er hält Menschen, Kleider, Pferde und Häuser in schnellen Aquarellen fest."
       ],
       "works": [
         {
@@ -366,7 +358,7 @@
         {
           "pid": "dcsaada",
           "text": [
-            "Saada sitzt in einem prächtigen grünen und goldenen Kleid, hinter ihr steht ihre Tochter Préciada.",
+            "Saada sitzt in einem grünen und goldenen Kleid, hinter ihr steht ihre Tochter Préciada.",
             "Abraham Ben-Chimol ist der Dolmetscher der französischen Gesandtschaft in Tanger."
           ],
           "fact": "1832. Metropolitan Museum of Art, New York."
@@ -416,7 +408,7 @@
       "mapLabel": "Paris",
       "intro": [
         "Zurück in Paris malt Delacroix grosse Wandbilder für Paläste und Kirchen.",
-        "Daneben entstehen Bildnisse von Verwandten und Freunden und Bilder nach seinen Erinnerungen an Nordafrika."
+        "Daneben entstehen Bildnisse und Bilder mit Motiven aus Nordafrika."
       ],
       "works": [
         {
@@ -471,7 +463,7 @@
       },
       "mapLabel": "Nohant",
       "intro": [
-        "Ab 1842 ist Delacroix oft Gast bei der Schriftstellerin George Sand in Nohant, wo auch der Komponist Frédéric Chopin wohnt.",
+        "In den 1840er Jahren ist Delacroix mehrmals im Sommer Gast bei der Schriftstellerin George Sand in Nohant, wo auch der Komponist Frédéric Chopin arbeitet.",
         "Auf dem Land malt er Gärten, Wälder und grosse Blumenbilder."
       ],
       "works": [
@@ -535,7 +527,7 @@
       },
       "mapLabel": "Dieppe",
       "intro": [
-        "In den 1850er-Jahren verbringt Delacroix mehrere Sommer in Dieppe am Ärmelkanal und malt dort das Meer und den Himmel.",
+        "In den 1850er-Jahren malt Delacroix den Himmel und das Meer, auch in Dieppe am Ärmelkanal.",
         "1857 wird er in die Akademie der Schönen Künste aufgenommen."
       ],
       "works": [
@@ -562,14 +554,6 @@
             "Delacroix zeichnet sie leicht mit Bleistift und ein paar Farbtupfen."
           ],
           "fact": "1854. Cleveland Museum of Art."
-        },
-        {
-          "pid": "dcturkish",
-          "text": [
-            "Eine Figur in gelber Jacke und weitem rotem und schwarzem Gewand ist halb von hinten zu sehen.",
-            "Der Kopf ist nur angedeutet, denn das Bild ist eine schnelle Ölskizze."
-          ],
-          "fact": "um 1856–1863. Cleveland Museum of Art."
         }
       ]
     }

@@ -30,10 +30,6 @@
     "title": "Ragazzo con la spada",
     "museum": "Metropolitan Museum of Art, New York"
   },
-  "mnespada": {
-    "title": "Mademoiselle V. in costume da espada",
-    "museum": "Metropolitan Museum of Art, New York"
-  },
   "mnmajo": {
     "title": "Giovane in costume da majo",
     "museum": "Metropolitan Museum of Art, New York"
@@ -41,10 +37,6 @@
   "mnoysters": {
     "title": "Ostriche",
     "museum": "National Gallery of Art, Washington"
-  },
-  "mnfish": {
-    "title": "Pesci (natura morta)",
-    "museum": "Art Institute of Chicago"
   },
   "mnpeonies": {
     "title": "Peonie",
@@ -239,7 +231,7 @@
   "intro": "Viaggia nella vita di Édouard Manet: dai primi quadri a Parigi e dalla passione per la Spagna fino alla ferrovia, al caffè, al mare e al giardino. Manet dipinge le persone del suo tempo come le vede, con forti contrasti e molto nero. Le immagini di questo percorso provengono da musei che mettono liberamente a disposizione le loro riproduzioni.",
   "ending": [
     "Édouard Manet muore a Parigi il 30 aprile 1883.",
-    "Oggi i suoi quadri della vita in città sono esposti in musei di tutto il mondo."
+    "Non espone mai con gli impressionisti; vuole affermarsi al Salon ufficiale."
   ],
   "epilogue": "Édouard Manet muore a Parigi il 30 aprile 1883. Il percorso porta dai primi quadri, passando per la Spagna, il mare e la città, alle piccole nature morte degli ultimi anni.",
   "life": "1832–1883"
@@ -260,16 +252,16 @@
     "mapLabel": "Parigi",
     "intro": [
       "Manet ama la pittura spagnola molto prima di andare in Spagna. Nel suo atelier veste i modelli da spagnoli e da toreri.",
-      "Nel 1863 sposa la pianista Suzanne Leenhoff."
+      "Nel 1863 sposa l’insegnante di pianoforte Suzanne Leenhoff."
     ]
   },
   "mns3": {
-    "place": "Ostriche, pesci e fiori",
+    "place": "Ostriche, fiori e frutta",
     "when": "1862–1866",
     "mapLabel": "Parigi",
     "intro": [
       "Accanto ai grandi quadri di figura, Manet dipinge spesso nature morte.",
-      "Ostriche, pesci, fiori e frutta li dipinge in fretta, con poche pennellate decise."
+      "Ostriche, fiori e frutta li dipinge con poche pennellate decise."
     ]
   },
   "mns4": {
@@ -277,8 +269,8 @@
     "when": "1864",
     "mapLabel": "Boulogne",
     "intro": [
-      "Nel giugno 1864 due navi da guerra della guerra civile americana, la «Kearsarge» e l’«Alabama», si scontrano al largo di Cherbourg.",
-      "In estate Manet è a Boulogne-sur-Mer e dipinge il mare e le navi."
+      "Nel 1864 Manet dipinge il mare e le navi della Manica, tra cui la nave da guerra americana «Kearsarge» davanti a Boulogne.",
+      "Dipinge anche barche a vela su un mare calmo sotto un cielo ampio."
     ]
   },
   "mns5": {
@@ -286,7 +278,7 @@
     "when": "1865–1867",
     "mapLabel": "Madrid",
     "intro": [
-      "Nell’estate del 1865 Manet va a Madrid. Al Prado vede i quadri di Velázquez.",
+      "Nel 1865 Manet va a Madrid. Al Prado vede i quadri di Velázquez.",
       "Tornato a Parigi dipinge grandi figure isolate su uno sfondo vuoto."
     ]
   },
@@ -340,8 +332,8 @@
     "when": "1878–1879",
     "mapLabel": "Parigi",
     "intro": [
-      "Nel 1878 Manet si trasferisce in un nuovo atelier in rue d’Amsterdam.",
-      "Lì posano per lui molti amici e conoscenti, spesso per un pastello."
+      "In questi anni Manet dipinge molti ritratti di amici e conoscenti, per esempio dello scrittore George Moore.",
+      "Spesso li esegue a pastello."
     ]
   },
   "mns12": {
@@ -349,8 +341,8 @@
     "when": "1879–1882",
     "mapLabel": "Parigi",
     "intro": [
-      "Dal 1879 Manet è spesso malato; la gamba gli fa male quando cammina.",
-      "Dipinge quadri più piccoli e decora con acquerelli le lettere agli amici."
+      "Dal 1880 la salute di Manet peggiora.",
+      "Ora dipinge spesso quadri più piccoli, alcuni ad acquerello su carta."
     ]
   },
   "mns13": {
@@ -358,7 +350,7 @@
     "when": "1880",
     "mapLabel": "Bellevue",
     "intro": [
-      "Nell’estate del 1880 Manet si riposa a Bellevue, vicino a Parigi.",
+      "Nel 1880 Manet dipinge a Bellevue, vicino a Parigi.",
       "Lì dipinge il giardino, frutta e verdura."
     ]
   },
@@ -367,8 +359,8 @@
     "when": "1881–1883",
     "mapLabel": "Parigi",
     "intro": [
-      "Nel 1881 Manet riceve la Legion d’onore. Nel 1882 espone al Salon «Un bar alle Folies-Bergère».",
-      "Negli ultimi mesi dipinge soprattutto piccoli quadri di fiori e frutta."
+      "Nel 1881 Manet riceve al Salon una medaglia di seconda classe, e nel 1882 vi espone «Il bar delle Folies-Bergère».",
+      "Negli ultimi mesi dipinge anche piccoli quadri di fiori e frutta."
     ]
   }
 });
@@ -409,13 +401,6 @@
     ],
     "fact": "1861. Metropolitan Museum of Art, New York."
   },
-  "mnespada": {
-    "text": [
-      "Una giovane donna in costume da torero agita un drappo rosa.",
-      "La modella è Victorine Meurent, che Manet dipinge spesso. Sullo sfondo si vede una scena dell’arena."
-    ],
-    "fact": "1862. Metropolitan Museum of Art, New York."
-  },
   "mnmajo": {
     "text": [
       "Un giovane in abito spagnolo sta davanti a uno sfondo vuoto, con un drappo rosso sul braccio.",
@@ -429,13 +414,6 @@
       "I gusci chiari risplendono sullo sfondo scuro."
     ],
     "fact": "1862. National Gallery of Art, Washington."
-  },
-  "mnfish": {
-    "text": [
-      "Su una tovaglia bianca ci sono pesci, ostriche e un limone, dietro un paiolo di rame.",
-      "Manet dipinge la pelle lucida dei pesci con poche pennellate rapide."
-    ],
-    "fact": "1864. Art Institute of Chicago."
   },
   "mnpeonies": {
     "text": [

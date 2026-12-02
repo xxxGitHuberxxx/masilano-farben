@@ -13,10 +13,6 @@
     "title": "Portrait of a Fisherman from Hornbæk",
     "museum": "SMK – National Gallery of Denmark, Copenhagen"
   },
-  "psherring": {
-    "title": "Hornbæk Fishermen Fishing for Herring",
-    "museum": "SMK – National Gallery of Denmark, Copenhagen"
-  },
   "pssardine": {
     "title": "A Sardine Cannery in Concarneau",
     "museum": "SMK – National Gallery of Denmark, Copenhagen"
@@ -172,13 +168,6 @@
       "Krøyer paints him on a wooden panel."
     ],
     "fact": "1875. SMK – National Gallery of Denmark, Copenhagen."
-  },
-  "psherring": {
-    "text": [
-      "Fishermen in a boat on a grey sea haul in their nets, with the silver catch in front.",
-      "Krøyer shows the men at work, close up and without embellishment."
-    ],
-    "fact": "1877. SMK – National Gallery of Denmark, Copenhagen."
   },
   "pssardine": {
     "text": [

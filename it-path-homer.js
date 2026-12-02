@@ -112,10 +112,6 @@
     "title": "Frangenti a Prouts Neck",
     "museum": "Art Institute of Chicago"
   },
-  "hoherring": {
-    "title": "La rete delle aringhe",
-    "museum": "Art Institute of Chicago"
-  },
   "hocampfire": {
     "title": "Fuoco da campo, Adirondack",
     "museum": "Art Institute of Chicago"
@@ -173,7 +169,7 @@
   "intro": "Viaggia nella vita di Winslow Homer: dai primi quadri a New York a un villaggio di pescatori in Inghilterra, fino alla costa rocciosa del Maine e alle isole dei Caraibi. Le immagini provengono da musei che mettono liberamente a disposizione le loro riproduzioni.",
   "ending": [
     "Winslow Homer muore nel suo studio di Prouts Neck il 29 settembre 1910.",
-    "Oggi è considerato uno dei pittori più importanti d’America, e i suoi quadri del mare si trovano in molti grandi musei."
+    "Dipinge ad acquerello, che usa seriamente per la prima volta a Gloucester nel 1873, fino alla fine della vita."
   ],
   "epilogue": "Winslow Homer muore a Prouts Neck il 29 settembre 1910. Il percorso porta da New York, passando per Cullercoats in Inghilterra, fino alla costa del Maine e ai Caraibi.",
   "life": "1836–1910"
@@ -184,8 +180,8 @@
     "when": "1836–1867",
     "mapLabel": "New York",
     "intro": [
-      "Winslow Homer nasce a Boston il 24 febbraio 1836 e lì impara, presso un litografo, a disegnare immagini per la stampa.",
-      "Dal 1857 disegna per riviste come Harper’s Weekly, nel 1859 si trasferisce a New York e alla fine del 1866 parte per la Francia, dove resta circa un anno."
+      "Winslow Homer nasce a Boston nel 1836 e lì impara, presso un litografo, a disegnare immagini per la stampa.",
+      "Dal 1857 disegna per riviste come Harper’s Weekly, nel 1859 si trasferisce a New York e alla fine del 1866 parte per la Francia."
     ]
   },
   "hms2": {
@@ -418,13 +414,6 @@
     ],
     "fact": "1883. Art Institute of Chicago."
   },
-  "hoherring": {
-    "text": [
-      "Su una piccola barca un pescatore tira fuori dal mare una rete piena di aringhe lucenti.",
-      "Il suo compagno, forse un ragazzo, scarica il pescato."
-    ],
-    "fact": "1885. Art Institute of Chicago."
-  },
   "hocampfire": {
     "text": [
       "La guida Rufus Wallace siede accanto al fuoco tra le radici di una tsuga caduta.",
@@ -458,7 +447,7 @@
       "Durante una tempesta da nord-est un’onda possente colpisce gli scogli e solleva spuma bianca.",
       "Alcuni anni dopo Homer rielabora ancora il quadro."
     ],
-    "fact": "1895. Metropolitan Museum of Art, New York."
+    "fact": "1895, rielaborato entro il 1901. Metropolitan Museum of Art, New York."
   },
   "hohut": {
     "text": [

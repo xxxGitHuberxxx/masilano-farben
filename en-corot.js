@@ -103,8 +103,8 @@
   "subtitle": "Light, Landscape and Quiet Figures",
   "intro": "Travel through the life of Camille Corot: from Rome and the Italian countryside across France to his studio in Paris. The pictures come from museums that share their images freely.",
   "ending": [
-    "Camille Corot dies in Paris in February 1875, at the age of 78.",
-    "He is regarded as the most influential French landscape painter of the 19th century."
+    "Camille Corot dies in 1875.",
+    "Even during his lifetime, imitations and fakes are sold under his name."
   ],
   "epilogue": "Camille Corot dies in 1875. The journey leads from Rome through the landscapes of France to his studio in Paris.",
   "life": "1796–1875"
@@ -115,7 +115,7 @@
     "when": "1825–1828",
     "mapLabel": "Rome and Its Surroundings",
     "intro": [
-      "Camille Corot is born in Paris in 1796; only at 26 does he leave the cloth trade and become a painter.",
+      "Camille Corot is born in Paris on 17 July 1796; after two apprenticeships in the cloth trade, at 26 he is able to devote himself entirely to painting.",
       "From 1825 to 1828 he lives in Rome and often draws and paints outdoors in the surrounding countryside."
     ]
   },
@@ -124,7 +124,7 @@
     "when": "1830–1834",
     "mapLabel": "Normandy and Burgundy",
     "intro": [
-      "After his return Corot paints large pictures based on his drawings and oil sketches from Italy, tightly structured like classical landscapes.",
+      "After his return Corot paints large landscapes for the Salon in the studio, using his open-air studies as models.",
       "He also travels through France, for example to the Normandy coast and to Burgundy, and paints portraits as well."
     ]
   },
@@ -134,7 +134,7 @@
     "mapLabel": "Genoa and Tuscany",
     "intro": [
       "In 1834 Corot travels to Italy again and paints, among other things, a view of Genoa.",
-      "In 1838 he shows a landscape near Volterra in Tuscany at the Paris Salon."
+      "In 1838 he paints a view near Volterra in Tuscany."
     ]
   },
   "jcs4": {
@@ -142,8 +142,8 @@
     "when": "1860–1866",
     "mapLabel": "France",
     "intro": [
-      "With quiet water, fluffy trees and foliage flecked with light, Corot now wins over a wide public.",
-      "Alongside them he paints figure pictures that he hardly ever exhibits or sells."
+      "His later landscapes in silvery tones with small touches of brighter colour bring Corot success with buyers and critics.",
+      "Alongside these he paints figure pictures that he hardly ever exhibits."
     ]
   },
   "jcs5": {
@@ -160,7 +160,7 @@
     "when": "1871–1872",
     "mapLabel": "Northern France",
     "intro": [
-      "In 1871 Corot stays in Arras, about 160 kilometres north of Paris, and paints willows, water and villages there.",
+      "In 1871 Corot paints willows, water and villages in northern France, near Arras and Arleux.",
       "In 1872 come forest scenes, a beach in Normandy and portraits such as that of Madame Stumpf and her daughter."
     ]
   }

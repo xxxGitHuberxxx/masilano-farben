@@ -85,14 +85,6 @@
     "source": "National Gallery of Art, Washington, 2016.115.1: https://www.nga.gov/collection/art-object-page.93667.html, CC0 (gemeinfrei)"
   },
   {
-    "id": "cnlock",
-    "title": "Landschaft (Die Schleuse)",
-    "artist": "John Constable",
-    "year": "um 1820–1825",
-    "museum": "Art Institute of Chicago",
-    "source": "Art Institute of Chicago, 1894.1043: https://www.artic.edu/artworks/879, CC0 (gemeinfrei)"
-  },
-  {
     "id": "cnbishop",
     "title": "Die Kathedrale von Salisbury vom Garten des Bischofs aus",
     "artist": "John Constable",
@@ -144,10 +136,10 @@
   "cover": "cnwhitehorse",
   "intro": "Reise mit John Constable durch sein Leben: von den Feldern und Mühlen seiner Heimat Suffolk über die Kathedrale von Salisbury bis zu den Wolken über Hampstead. Die Bilder stammen aus Museen, die ihre Aufnahmen frei zur Verfügung stellen.",
   "ending": [
-    "John Constable stirbt am 31. März 1837 in London.",
-    "Seine frischen Himmel und Landschaften begeistern später die französischen Maler, von Delacroix bis zu den Impressionisten."
+    "John Constable stirbt 1837 in London.",
+    "In Paris hat er grossen Erfolg, und er beeinflusst die französischen Romantiker und die Maler von Barbizon."
   ],
-  "epilogue": "John Constable stirbt am 31. März 1837 in London. Der Weg führt von den Feldern in Suffolk über Salisbury bis zu den Wolken über Hampstead.",
+  "epilogue": "John Constable stirbt 1837 in London. Der Weg führt von den Feldern in Suffolk über Salisbury bis zu den Wolken über Hampstead.",
   "map": {
     "viewBox": "0 0 240 160",
     "lands": [
@@ -165,8 +157,8 @@
       },
       "mapLabel": "East Bergholt",
       "intro": [
-        "John Constable wird am 11. Juni 1776 in East Bergholt in Suffolk geboren; sein Vater besitzt Mühlen am Fluss Stour.",
-        "Ab 1799 lernt er an der Kunstschule der Royal Academy in London, malt aber am liebsten die Felder und Dörfer seiner Heimat."
+        "John Constable wird 1776 in East Bergholt in Suffolk geboren; sein Vater ist ein wohlhabender Müller und Bauer.",
+        "Ab 1799 lernt er an der Kunstschule der Royal Academy in London, malt aber vor allem die Landschaft seiner Heimat."
       ],
       "works": [
         {
@@ -205,7 +197,7 @@
       },
       "mapLabel": "Essex",
       "intro": [
-        "1816 heiratet Constable nach langem Warten Maria Bicknell und zieht mit ihr nach London.",
+        "1816 heiratet Constable gegen den Widerstand ihrer Familie Maria Bicknell; das Paar lebt in London.",
         "Er malt nun grosse Leinwände von fast zwei Metern Breite und wird 1819 assoziiertes Mitglied der Royal Academy."
       ],
       "works": [
@@ -282,14 +274,6 @@
           "fact": "1822. National Gallery of Art, Washington."
         },
         {
-          "pid": "cnlock",
-          "text": [
-            "Unter einem grossen, hellen Baum sitzt ein Mann in Rot an einer hölzernen Schleuse.",
-            "Schleusen und Kähne am Fluss Stour kennt Constable seit seiner Kindheit."
-          ],
-          "fact": "um 1820–1825. Art Institute of Chicago."
-        },
-        {
           "pid": "cnbishop",
           "text": [
             "Zwei hohe Bäume rahmen die helle Kathedrale wie ein Bogen, vorn grasen Kühe.",
@@ -310,7 +294,7 @@
       "mapLabel": "Hampstead",
       "intro": [
         "Constable lebt mit seinen sieben Kindern in Hampstead am Rand von London und malt die weite Heide und den Himmel.",
-        "1829 wird er volles Mitglied der Royal Academy; seine späten Bilder werden immer stürmischer und freier."
+        "1828 stirbt seine Frau Maria, und 1829 wird er volles Mitglied der Royal Academy."
       ],
       "works": [
         {

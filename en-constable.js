@@ -43,10 +43,6 @@
     "title": "Yarmouth Jetty",
     "museum": "National Gallery of Art, Washington"
   },
-  "cnlock": {
-    "title": "Landscape (The Lock)",
-    "museum": "Art Institute of Chicago"
-  },
   "cnbishop": {
     "title": "Salisbury Cathedral from the Bishop’s Grounds",
     "museum": "Metropolitan Museum of Art, New York"
@@ -75,10 +71,10 @@
   "subtitle": "Skies, clouds and rivers",
   "intro": "Travel through the life of John Constable: from the fields and mills of his home county of Suffolk and the cathedral of Salisbury to the clouds over Hampstead. The pictures come from museums that share their images freely.",
   "ending": [
-    "John Constable dies in London on 31 March 1837.",
-    "His fresh skies and landscapes later inspire French painters, from Delacroix to the Impressionists."
+    "John Constable dies in London in 1837.",
+    "He has considerable success in Paris, and he influences the French Romantics and the Barbizon painters."
   ],
-  "epilogue": "John Constable dies in London on 31 March 1837. The journey leads from the fields of Suffolk through Salisbury to the clouds over Hampstead.",
+  "epilogue": "John Constable dies in London in 1837. The journey leads from the fields of Suffolk through Salisbury to the clouds over Hampstead.",
   "life": "1776–1837"
 };
   EN.stations = Object.assign(EN.stations || {}, {
@@ -87,8 +83,8 @@
     "when": "1776–1811",
     "mapLabel": "East Bergholt",
     "intro": [
-      "John Constable is born on 11 June 1776 in East Bergholt in Suffolk; his father owns mills on the River Stour.",
-      "From 1799 he studies at the Royal Academy Schools in London, but he likes painting the fields and villages of his home best."
+      "John Constable is born in 1776 in East Bergholt in Suffolk; his father is a prosperous miller and farmer.",
+      "From 1799 he studies at the Royal Academy Schools in London, but above all he paints the landscape of his home."
     ]
   },
   "cns2": {
@@ -96,7 +92,7 @@
     "when": "1816–1819",
     "mapLabel": "Essex",
     "intro": [
-      "In 1816, after a long wait, Constable marries Maria Bicknell and moves with her to London.",
+      "In 1816, despite opposition from her family, Constable marries Maria Bicknell; the couple live in London.",
       "He now paints large canvases almost two metres wide and in 1819 is elected an associate of the Royal Academy."
     ]
   },
@@ -115,7 +111,7 @@
     "mapLabel": "Hampstead",
     "intro": [
       "Constable lives with his seven children in Hampstead on the edge of London and paints the wide heath and the sky.",
-      "In 1829 he becomes a full member of the Royal Academy; his late pictures grow ever stormier and freer."
+      "In 1828 his wife Maria dies, and in 1829 he becomes a full member of the Royal Academy."
     ]
   }
 });
@@ -189,13 +185,6 @@
       "Large white and pink clouds pile up above the beach."
     ],
     "fact": "1822. National Gallery of Art, Washington."
-  },
-  "cnlock": {
-    "text": [
-      "Beneath a large, pale tree a man in red sits at a wooden lock.",
-      "Constable has known the locks and barges on the River Stour since childhood."
-    ],
-    "fact": "c. 1820–1825. Art Institute of Chicago."
   },
   "cnbishop": {
     "text": [

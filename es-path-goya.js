@@ -109,10 +109,10 @@
   "subtitle": "Bocetos, niños y retratos de España",
   "intro": "Viaja por la vida de Francisco de Goya: de los alegres cartones para tapices y los retratos para la nobleza y la corte a los años de guerra en Madrid. Este camino es más corto que otros, porque solo unos pocos cuadros de Goya están disponibles como imágenes libres de museos. Los cuadros proceden de museos que ofrecen sus imágenes libremente.",
   "ending": [
-    "Francisco de Goya muere en Burdeos el 16 de abril de 1828.",
+    "Francisco de Goya muere en Burdeos en 1828.",
     "Sus retratos muestran a la gente de su tiempo, desde niños hasta generales."
   ],
-  "epilogue": "Francisco de Goya muere en Burdeos el 16 de abril de 1828. El camino lleva de los cartones para tapices, pasando por los retratos para la nobleza y la corte, a sus últimos años.",
+  "epilogue": "Francisco de Goya muere en Burdeos en 1828. El camino lleva de los cartones para tapices, pasando por los retratos para la nobleza y la corte, a sus últimos años.",
   "life": "1746–1828"
 };
   P.stations = Object.assign(P.stations || {}, {
@@ -121,7 +121,7 @@
     "when": "1746–1787",
     "mapLabel": "Madrid",
     "intro": [
-      "Francisco de Goya nace el 30 de marzo de 1746 en Fuendetodos, cerca de Zaragoza.",
+      "Francisco de Goya nace en 1746 en Fuendetodos, cerca de Zaragoza.",
       "Desde 1775 pinta en Madrid cartones para la Real Fábrica de Tapices: escenas alegres de la vida diaria."
     ]
   },
@@ -139,7 +139,7 @@
     "when": "1789–1799",
     "mapLabel": "Cádiz",
     "intro": [
-      "En 1789 Goya es nombrado pintor de cámara. En 1792 enferma gravemente y se recupera en Cádiz, en casa de su amigo Sebastián Martínez.",
+      "En 1792 Goya enferma gravemente.",
       "Tras la enfermedad queda sordo."
     ]
   },
@@ -148,7 +148,7 @@
     "when": "1800–1805",
     "mapLabel": "Madrid",
     "intro": [
-      "En 1799 Goya es nombrado primer pintor de cámara. Ahora es el retratista más solicitado de España.",
+      "En 1799 Goya es nombrado primer pintor de cámara.",
       "Pinta a funcionarios, oficiales, comerciantes y a sus esposas."
     ]
   },
@@ -157,8 +157,8 @@
     "when": "1806–1812",
     "mapLabel": "Madrid",
     "intro": [
-      "En 1808 las tropas francesas invaden España. La guerra dura hasta 1814.",
-      "Goya se queda en Madrid y sigue pintando retratos, también de niños."
+      "Goya presencia las atrocidades de la guerra en la península ibérica y más tarde las plasma en cuadros.",
+      "En estos años sigue pintando retratos, también de niños."
     ]
   },
   "gys6": {
@@ -166,7 +166,7 @@
     "when": "1814–1828",
     "mapLabel": "Madrid · Burdeos",
     "intro": [
-      "En 1819 Goya compra una casa de campo cerca de Madrid, la «Quinta del Sordo».",
+      "Goya decora las paredes de su propia casa con las llamadas «pinturas negras».",
       "En 1824 se traslada a Burdeos, en Francia."
     ]
   }
@@ -288,7 +288,7 @@
   "gymaiquez": {
     "text": [
       "El actor Isidoro Máiquez nos mira con ojos despiertos.",
-      "Es uno de los actores más famosos de España."
+      "En 1802 obtiene un éxito inmediato con «Otelo» de Shakespeare."
     ],
     "fact": "hacia 1807. Art Institute of Chicago."
   },

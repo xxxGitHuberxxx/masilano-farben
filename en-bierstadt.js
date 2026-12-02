@@ -75,10 +75,10 @@
   "subtitle": "From New England to Yosemite, Europe and Canada",
   "intro": "Travel through the life of Albert Bierstadt: from the woods of New England to the Yosemite Valley, to Europe and on to the mountains of Canada. The pictures come from museums that share their images freely.",
   "ending": [
-    "Albert Bierstadt dies in New York on 18 February 1902.",
-    "His large pictures of the mountains of the West make these landscapes known to many people who have never seen them for themselves."
+    "Albert Bierstadt dies in New York in 1902.",
+    "His great fame fades towards the end of his life, as Impressionism gains ground in America."
   ],
-  "epilogue": "Albert Bierstadt dies in New York on 18 February 1902. The journey leads from New England via Yosemite and Europe to Canada and Alaska.",
+  "epilogue": "Albert Bierstadt dies in New York in 1902. The journey leads from New England via Yosemite and Europe to Canada and Alaska.",
   "life": "1830–1902"
 };
   EN.stations = Object.assign(EN.stations || {}, {
@@ -87,8 +87,8 @@
     "when": "1830–1863",
     "mapLabel": "New Bedford",
     "intro": [
-      "Albert Bierstadt is born in Solingen, Germany, on 7 January 1830; in 1831 the family emigrates to New Bedford, Massachusetts.",
-      "From 1853 to 1857 he studies painting in Düsseldorf, and in 1858 he exhibits a large Swiss landscape in New York."
+      "Albert Bierstadt is born in Solingen, Germany, in 1830; at the age of two he comes to New Bedford, Massachusetts, with his family.",
+      "From 1853 he studies at the art academy in Düsseldorf and travels through Germany, Switzerland and Italy with the painter Worthington Whittredge."
     ]
   },
   "abs2": {
@@ -96,8 +96,8 @@
     "when": "1859–1866",
     "mapLabel": "Yosemite",
     "intro": [
-      "In 1859 Bierstadt travels to the Rocky Mountains with the surveyor Frederick W. Lander.",
-      "In 1863 he spends seven weeks in the Yosemite Valley with the writer Fitz Hugh Ludlow, and back in New York he paints large pictures from his sketches."
+      "In 1859 Bierstadt travels to the Rocky Mountains with the expedition of Colonel Frederick W. Lander.",
+      "In 1863 he travels to the Yosemite Valley with the writer Fitz Hugh Ludlow, and from the sketches of this journey he paints his most ambitious pictures."
     ]
   },
   "abs3": {
@@ -105,7 +105,7 @@
     "when": "1867–1869",
     "mapLabel": "Rome",
     "intro": [
-      "In 1867 Bierstadt travels to London and then spends two years travelling through Europe.",
+      "In 1867 Bierstadt travels to Europe with his wife and shows some of his best-known pictures in London.",
       "In his studio in Rome he paints a large picture of the Sierra Nevada and shows it in Berlin and London."
     ]
   },

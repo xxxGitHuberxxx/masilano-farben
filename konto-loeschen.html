@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; connect-src https://masilano-rangliste.masilano.workers.dev http://127.0.0.1:8788 http://127.0.0.1:8789; form-action 'none'; base-uri 'none'">
+<title>Ranglisten-Eintrag löschen · Meisterwerke – Malen nach Zahlen (Masilano)</title>
+<!-- L-BETA-02: Beta-Fassung aus rank01/web-prototyp; PROTOTYP L-RANK-01 v2 – nicht veröffentlicht. Lädt keine fremden Dateien, setzt keine Cookies,
+     speichert den Code nicht. Der Code geht nur per HTTPS an den Ranglisten-Dienst. -->
+<style>
+ body{font:16px/1.5 system-ui,sans-serif;max-width:40rem;margin:2rem auto;padding:0 1rem;color:#2b2722;background:#f6f3ee}
+ h1{font-size:1.5rem} .box{background:#fff;border:1px solid #e4dcd0;border-radius:.5rem;padding:1rem;margin:1rem 0}
+ input{font:inherit;width:100%;box-sizing:border-box;padding:.5rem;text-transform:uppercase} button{font:inherit;padding:.5rem 1rem;margin-top:.5rem}
+ .ok{color:#1d6b2a} .err{color:#a32020} small{color:#6a635c}
+</style>
+</head>
+<body>
+<h1>Ranglisten-Eintrag löschen</h1>
+<p>App: <strong>Meisterwerke – Malen nach Zahlen</strong> · Entwickler: <strong>Masilano</strong></p>
+<p>Diese Seite betrifft nur die freiwilligen Ranglisten. Deinen Malfortschritt speichern wir nicht. Er liegt nur auf deinem Gerät.</p>
+
+<div class="box" id="weg1">
+<h2>Weg 1: in der App</h2>
+<p>Reiter «Rangliste» → «Mich von der Rangliste nehmen». Das Konto und alle Spielstände werden sofort gelöscht. Während des geschlossenen Tests ist die Rangliste geschlossen; der Knopf erscheint nur, wenn du schon früher einen Code hattest. Neue Einträge entstehen in dieser Zeit nicht.</p>
+</div>
+
+<div class="box" id="weg2">
+<h2>Weg 2: hier mit deinem Wiederherstellungscode</h2>
+<p>Gib deinen Code ein (Form <code>MASI-XXXX-XXXX-XXXX-XXXX</code>). Er wird nur zum Löschen an den Ranglisten-Dienst gesendet und nirgends gespeichert.</p>
+<label for="code">Wiederherstellungscode</label>
+<input id="code" autocomplete="off" spellcheck="false" inputmode="text" maxlength="24" placeholder="MASI-XXXX-XXXX-XXXX-XXXX">
+<label><input type="checkbox" id="sure" style="width:auto"> Ich möchte meinen Ranglisten-Eintrag endgültig löschen.</label><br>
+<button type="button" id="go">Endgültig löschen</button>
+<p id="out" role="status"></p>
+</div>
+
+<div class="box" id="weg3">
+<h2>Weg 3: ohne Code und ohne App</h2>
+<p>Schreib uns an <a href="mailto:masilano@mein.gmx">masilano@mein.gmx</a>. Schick bitte <strong>nie den vollständigen Code</strong> per E-Mail. Die <em>Konto-Referenz</em> (Form <code>R-XXXX-XXXX-XXXX</code>) findest du in der App unter «Dein persönlicher Code». Mit ihr finden wir deinen Eintrag, ohne dass jemand damit dein Konto übernehmen kann. Ohne Code und ohne Referenz können wir einen Eintrag meist nicht sicher zuordnen, weil derselbe Fantasiename mehrfach vorkommen kann. Wir löschen innerhalb von 30 Tagen und bestätigen dir die Löschung.</p>
+</div>
+
+<div class="box">
+<h2>Was gelöscht wird</h2>
+<p>Der Fantasiename (als Kennungen), Titel, Land, alle Vollendungen und Zählerstände, der Zeitpunkt der Einwilligung und der Prüfwert des Codes. Danach ist der Code ungültig. Gelöschte Einträge können technisch noch höchstens 30 Tage in den automatischen Wiederherstellungspunkten der Datenbank enthalten sein. Wir stellen sie nicht wieder her. Mehr dazu in der <a href="privacy.html#loeschen">Datenschutzerklärung</a>.</p>
+</div>
+<script>
+(function(){
+  var API = 'https://masilano-rangliste.masilano.workers.dev';
+  try { var h = location.hostname, q = new URLSearchParams(location.search).get('api');
+    if ((h === 'localhost' || h === '127.0.0.1') && q && /^http:\/\/127\.0\.0\.1:\d+$/.test(q)) API = q; } catch (e) {}
+  var RE = /^MASI-[0-9A-F]{4}-[0-9A-F]{4}-[0-9A-F]{4}-[0-9A-F]{4}$/;
+  var out = document.getElementById('out');
+  function say(t, ok){ out.textContent = t; out.className = ok ? 'ok' : 'err'; }
+  document.getElementById('go').addEventListener('click', function(){
+    var code = (document.getElementById('code').value || '').trim().toUpperCase();
+    if (!RE.test(code)) return say('Bitte den Code vollständig eingeben (MASI-XXXX-XXXX-XXXX-XXXX).');
+    if (!document.getElementById('sure').checked) return say('Bitte bestätige das Häkchen.');
+    say('Wird gelöscht …', true);
+    fetch(API + '/me/delete', { method: 'POST', headers: { 'Content-Type': 'application/json', 'Authorization': 'Bearer ' + code }, body: '{}', credentials: 'omit', referrerPolicy: 'no-referrer' })
+      .then(function(r){ return r.json().then(function(b){ return { s: r.status, b: b }; }); })
+      .then(function(r){
+        document.getElementById('code').value = '';
+        if (r.b && r.b.ok) say('Gelöscht. Dein Ranglisten-Eintrag und alle Spielstände sind entfernt. Der Code ist jetzt ungültig.', true);
+        else if (r.s === 401) say('Diesen Code kennen wir nicht (mehr). Vielleicht ist der Eintrag schon gelöscht.');
+        else if (r.s === 429) say('Zu viele Versuche. Bitte warte eine Minute.');
+        else say('Das hat nicht geklappt. Bitte versuch es später noch einmal oder schreib uns (Weg 3).');
+      }).catch(function(){ say('Keine Verbindung zum Ranglisten-Dienst. Bitte später erneut versuchen.'); });
+  });
+})();
+</script>
+</body>
+</html>

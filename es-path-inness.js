@@ -64,10 +64,6 @@
     "title": "Ladera en Étretat",
     "museum": "National Gallery of Art, Washington"
   },
-  "infleecy": {
-    "title": "Nubes algodonosas",
-    "museum": "Museo de Arte de Cleveland"
-  },
   "insisters": {
     "title": "Las hermanas",
     "museum": "Art Institute of Chicago"
@@ -248,13 +244,6 @@
       "Étretat está en la costa de Normandía; en 1879 el cuadro se subasta en Nueva York como «Etretat, Coast of France»."
     ],
     "fact": "1876. National Gallery of Art, Washington."
-  },
-  "infleecy": {
-    "text": [
-      "Un camino rural se pierde en la distancia entre piedras y árboles; arriba pasan nubes blancas y grises.",
-      "Inness firma el cuadro de forma escueta: «G. Inness / 81»."
-    ],
-    "fact": "1881. Museo de Arte de Cleveland."
   },
   "insisters": {
     "text": [

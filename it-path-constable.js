@@ -49,10 +49,6 @@
     "title": "Il molo di Yarmouth",
     "museum": "National Gallery of Art, Washington"
   },
-  "cnlock": {
-    "title": "Paesaggio (La chiusa)",
-    "museum": "Art Institute of Chicago"
-  },
   "cnbishop": {
     "title": "La cattedrale di Salisbury dai giardini del vescovo",
     "museum": "Metropolitan Museum of Art, New York"
@@ -81,10 +77,10 @@
   "subtitle": "Cieli, nuvole e fiumi",
   "intro": "Viaggia nella vita di John Constable: dai campi e dai mulini del suo Suffolk natale e dalla cattedrale di Salisbury fino alle nuvole sopra Hampstead. Le immagini provengono da musei che mettono liberamente a disposizione le loro riproduzioni.",
   "ending": [
-    "John Constable muore a Londra il 31 marzo 1837.",
-    "I suoi cieli e paesaggi freschi entusiasmano in seguito i pittori francesi, da Delacroix agli impressionisti."
+    "John Constable muore a Londra nel 1837.",
+    "A Parigi ha grande successo e influenza i romantici francesi e i pittori di Barbizon."
   ],
-  "epilogue": "John Constable muore a Londra il 31 marzo 1837. Il percorso porta dai campi del Suffolk, passando per Salisbury, fino alle nuvole sopra Hampstead.",
+  "epilogue": "John Constable muore a Londra nel 1837. Il percorso porta dai campi del Suffolk, passando per Salisbury, fino alle nuvole sopra Hampstead.",
   "life": "1776–1837"
 };
   P.stations = Object.assign(P.stations || {}, {
@@ -93,8 +89,8 @@
     "when": "1776–1811",
     "mapLabel": "East Bergholt",
     "intro": [
-      "John Constable nasce l’11 giugno 1776 a East Bergholt, nel Suffolk; il padre possiede mulini sul fiume Stour.",
-      "Dal 1799 studia alla scuola della Royal Academy a Londra, ma preferisce dipingere i campi e i villaggi della sua terra."
+      "John Constable nasce nel 1776 a East Bergholt, nel Suffolk; il padre è un mugnaio e agricoltore benestante.",
+      "Dal 1799 studia alla scuola della Royal Academy a Londra, ma dipinge soprattutto il paesaggio della sua terra."
     ]
   },
   "cns2": {
@@ -102,7 +98,7 @@
     "when": "1816–1819",
     "mapLabel": "Essex",
     "intro": [
-      "Nel 1816, dopo una lunga attesa, Constable sposa Maria Bicknell e si trasferisce con lei a Londra.",
+      "Nel 1816, nonostante l’opposizione della famiglia di lei, Constable sposa Maria Bicknell; la coppia vive a Londra.",
       "Ora dipinge grandi tele larghe quasi due metri e nel 1819 viene eletto membro associato della Royal Academy."
     ]
   },
@@ -121,7 +117,7 @@
     "mapLabel": "Hampstead",
     "intro": [
       "Constable vive con i suoi sette figli a Hampstead, ai margini di Londra, e dipinge l’ampia brughiera e il cielo.",
-      "Nel 1829 diventa membro effettivo della Royal Academy; i suoi ultimi quadri sono sempre più tempestosi e liberi."
+      "Nel 1828 muore la moglie Maria, e nel 1829 diventa membro effettivo della Royal Academy."
     ]
   }
 });
@@ -196,13 +192,6 @@
       "Sopra la spiaggia si accumulano grandi nuvole bianche e rosa."
     ],
     "fact": "1822. National Gallery of Art, Washington."
-  },
-  "cnlock": {
-    "text": [
-      "Sotto un grande albero chiaro un uomo vestito di rosso siede accanto a una chiusa di legno.",
-      "Constable conosce fin da bambino le chiuse e le chiatte del fiume Stour."
-    ],
-    "fact": "circa 1820–1825. Art Institute of Chicago."
   },
   "cnbishop": {
     "text": [

@@ -111,10 +111,10 @@
   "subtitle": "Colour in small dots",
   "intro": "Travel through the short life of Georges Seurat: from the small oil sketches on wood and the studies for the island of La Grande Jatte to the harbours on the English Channel and the circus sideshow. The pictures come from museums that share their images freely.",
   "ending": [
-    "Georges Seurat dies in Paris on 29 March 1891, aged only 31.",
+    "Georges Seurat dies young, in 1891, in Paris.",
     "With his dots of colour he founded a way of painting that other painters carried on."
   ],
-  "epilogue": "Georges Seurat dies in Paris on 29 March 1891. The journey leads from the first oil sketches through La Grande Jatte to the sea.",
+  "epilogue": "Georges Seurat dies in Paris in 1891. The journey leads from the first oil sketches through La Grande Jatte to the sea.",
   "life": "1859–1891"
 };
   EN.stations = Object.assign(EN.stations || {}, {
@@ -123,8 +123,8 @@
     "when": "1859–1881",
     "mapLabel": "Paris",
     "intro": [
-      "Georges Seurat is born in Paris on 2 December 1859 and from 1878 studies at the art academy.",
-      "He reads books about colour and light and paints his first small landscapes."
+      "Georges Seurat is born in Paris in 1859 and studies at the art academy under Henri Lehmann, a pupil of Ingres.",
+      "He studies the theories of colour of his time and paints his first small landscapes."
     ]
   },
   "ses2": {
@@ -132,8 +132,8 @@
     "when": "1881–1883",
     "mapLabel": "Montfermeil",
     "intro": [
-      "In the villages east of Paris, Seurat paints peasants at work, haystacks and gardens.",
-      "The small pictures on wooden panels fit into the lid of his paint box."
+      "Seurat paints peasants at work, haystacks and gardens, for example at Montfermeil and Le Raincy.",
+      "He paints small studies on wooden panels outdoors and calls them “croquetons”."
     ]
   },
   "seurat1": {
@@ -150,8 +150,8 @@
     "when": "1886–1890",
     "mapLabel": "English Channel",
     "intro": [
-      "Almost every summer Seurat travels to the coast of the English Channel: to Honfleur, Port-en-Bessin and Gravelines.",
-      "There he paints quiet harbours, lighthouses and the sea, sometimes with a painted border of dots."
+      "From 1886 Seurat paints on the coast of the English Channel, at Honfleur, Port-en-Bessin and Gravelines.",
+      "There he paints quiet harbours, a lighthouse and the sea."
     ]
   },
   "ses5": {
@@ -159,7 +159,7 @@
     "when": "1886–1891",
     "mapLabel": "Paris",
     "intro": [
-      "In Paris Seurat now also paints evening scenes by artificial light, such as the parade in front of a circus.",
+      "In Paris Seurat also paints the parade in front of a circus and grey days on the Seine.",
       "Young painters such as Paul Signac take up his way of painting with dots of colour."
     ]
   }

@@ -48,10 +48,10 @@
   "subtitle": "Cocina, rey y corte",
   "intro": "Viaja por la vida de Diego Velázquez: de las escenas de cocina de Sevilla, pasando por la corte de Madrid y Roma, hasta «Las Meninas». Este camino es más corto que otros, porque solo unos pocos cuadros de Velázquez están disponibles como imágenes libres de museos. Los cuadros proceden de museos que ofrecen sus imágenes libremente.",
   "ending": [
-    "Diego Velázquez muere en Madrid el 6 de agosto de 1660.",
-    "Durante casi cuarenta años pinta al rey y a su corte."
+    "Diego Velázquez muere en Madrid en 1660.",
+    "Desde 1623 hasta su muerte pinta al rey y a su corte."
   ],
-  "epilogue": "Diego Velázquez muere en Madrid el 6 de agosto de 1660. El camino lleva de las escenas de cocina de Sevilla, pasando por la corte y Roma, hasta «Las Meninas».",
+  "epilogue": "Diego Velázquez muere en Madrid en 1660. El camino lleva de las escenas de cocina de Sevilla, pasando por la corte y Roma, hasta «Las Meninas».",
   "life": "1599–1660"
 };
   P.stations = Object.assign(P.stations || {}, {
@@ -60,7 +60,7 @@
     "when": "1599–1622",
     "mapLabel": "Sevilla",
     "intro": [
-      "Diego Velázquez es bautizado en Sevilla en junio de 1599.",
+      "Diego Velázquez nace en Sevilla en 1599.",
       "Aprende con el pintor Francisco Pacheco y pinta escenas de cocina con gente sencilla y objetos cotidianos."
     ]
   },
@@ -78,7 +78,7 @@
     "when": "1629–1648",
     "mapLabel": "Madrid",
     "intro": [
-      "En 1629 Velázquez viaja por primera vez a Italia y estudia allí a los grandes pintores.",
+      "En 1629 Velázquez viaja por primera vez a Italia y estudia allí la pintura italiana.",
       "De vuelta en Madrid pinta no solo al rey, sino también a personas que trabajan en la corte."
     ]
   },
@@ -88,7 +88,7 @@
     "mapLabel": "Roma",
     "intro": [
       "En 1649 Velázquez viaja por segunda vez a Italia para comprar obras de arte para el rey.",
-      "En Roma pinta retratos que causan gran admiración."
+      "En Roma pinta varios retratos, entre ellos el del papa Inocencio X."
     ]
   },
   "velazquez1": {
@@ -97,7 +97,7 @@
     "mapLabel": "Madrid",
     "intro": [
       "De vuelta en Madrid, Velázquez pinta a los hijos del rey.",
-      "En 1656 pinta «Las Meninas», su cuadro más famoso."
+      "En 1656 pinta «Las Meninas», donde se muestra a sí mismo trabajando en la corte."
     ]
   }
 });
@@ -122,7 +122,7 @@
       "El joven rey está de pie, vestido de negro, con un cuello blanco rígido y una cadena de oro.",
       "Velázquez pinta a Felipe IV muchas veces, casi durante toda su vida."
     ],
-    "fact": "1624. Metropolitan Museum of Art, Nueva York."
+    "fact": "probablemente 1624. Metropolitan Museum of Art, Nueva York."
   },
   "vzcalabazas": {
     "text": [

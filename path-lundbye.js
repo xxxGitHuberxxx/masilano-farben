@@ -66,7 +66,7 @@
     "artist": "J.Th. Lundbye",
     "year": "1838",
     "museum": "Statens Museum for Kunst, Kopenhagen",
-    "source": "Statens Museum for Kunst, Kopenhagen, KMS6762 verso: https://open.smk.dk/artwork/image/KMS6762 verso, Public Domain (SMK Open, Public Domain Mark 1.0) (gemeinfrei)"
+    "source": "Statens Museum for Kunst, Kopenhagen, KMS6762 verso: https://open.smk.dk/artwork/image/KMS6762, Public Domain (SMK Open, Public Domain Mark 1.0) (gemeinfrei)"
   },
   {
     "id": "lbcloudy",

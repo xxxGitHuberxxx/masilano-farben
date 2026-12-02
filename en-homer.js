@@ -107,10 +107,6 @@
     "title": "Prout’s Neck, Breakers",
     "museum": "Art Institute of Chicago"
   },
-  "hoherring": {
-    "title": "The Herring Net",
-    "museum": "Art Institute of Chicago"
-  },
   "hocampfire": {
     "title": "Campfire, Adirondacks",
     "museum": "Art Institute of Chicago"
@@ -168,7 +164,7 @@
   "intro": "Travel through the life of Winslow Homer: from his first pictures in New York to a fishing village in England, the rocky coast of Maine and the islands of the Caribbean. The pictures come from museums that share their images freely.",
   "ending": [
     "Winslow Homer dies in his studio at Prouts Neck on 29 September 1910.",
-    "Today he is regarded as one of America’s most important painters, and his pictures of the sea hang in many major museums."
+    "He goes on painting in watercolour, which he first takes up seriously at Gloucester in 1873, for the rest of his life."
   ],
   "epilogue": "Winslow Homer dies at Prouts Neck on 29 September 1910. The journey leads from New York via Cullercoats in England to the coast of Maine and the Caribbean.",
   "life": "1836–1910"
@@ -179,8 +175,8 @@
     "when": "1836–1867",
     "mapLabel": "New York",
     "intro": [
-      "Winslow Homer is born in Boston on 24 February 1836 and learns there, with a lithographer, to draw pictures for printing.",
-      "From 1857 he draws for magazines such as Harper’s Weekly, moves to New York in 1859 and at the end of 1866 travels to France for about a year."
+      "Winslow Homer is born in Boston in 1836 and learns there, with a lithographer, to draw pictures for printing.",
+      "From 1857 he draws for magazines such as Harper’s Weekly, moves to New York in 1859 and at the end of 1866 travels to France."
     ]
   },
   "hms2": {
@@ -412,13 +408,6 @@
     ],
     "fact": "1883. Art Institute of Chicago."
   },
-  "hoherring": {
-    "text": [
-      "In a small boat a fisherman hauls a net full of glistening herring out of the sea.",
-      "His companion, possibly a boy, unloads the catch."
-    ],
-    "fact": "1885. Art Institute of Chicago."
-  },
   "hocampfire": {
     "text": [
       "The guide Rufus Wallace sits by the campfire among the roots of a fallen hemlock.",
@@ -452,7 +441,7 @@
       "In a storm from the northeast a mighty wave strikes the rocks and throws up white spray.",
       "A few years later Homer reworks the picture once more."
     ],
-    "fact": "1895. Metropolitan Museum of Art, New York."
+    "fact": "1895, reworked by 1901. Metropolitan Museum of Art, New York."
   },
   "hohut": {
     "text": [

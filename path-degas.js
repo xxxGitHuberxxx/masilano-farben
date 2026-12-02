@@ -45,14 +45,6 @@
     "source": "Metropolitan Museum of Art, 66.65.2: https://www.metmuseum.org/art/collection/search/436120, CC0 (gemeinfrei)"
   },
   {
-    "id": "dgitalianwc",
-    "title": "Italienerin",
-    "artist": "Edgar Degas",
-    "year": "um 1856–1857",
-    "museum": "Metropolitan Museum of Art, New York",
-    "source": "Metropolitan Museum of Art, 2003.20.5: https://www.metmuseum.org/art/collection/search/364337, CC0 (gemeinfrei)"
-  },
-  {
     "id": "dgibis",
     "title": "Junge Frau mit Ibissen",
     "artist": "Edgar Degas",
@@ -880,10 +872,10 @@
   "cover": "dgdance74",
   "intro": "Reise mit Edgar Degas durch sein Leben: von den ersten Bildnissen seiner Familie in Paris über Italien und New Orleans bis zu den Rennbahnen, Cafés und Ballettsälen von Paris. Degas malt mit Öl, Pastell und Gouache und zeigt Menschen in Bewegung und bei der Arbeit. Die Bilder dieses Weges stammen aus Museen, die ihre Aufnahmen frei zur Verfügung stellen.",
   "ending": [
-    "Edgar Degas stirbt am 27. September 1917 in Paris.",
-    "Seine Tänzerinnen, Jockeys und Bildnisse hängen heute in Museen auf der ganzen Welt."
+    "Edgar Degas stirbt 1917 in Paris.",
+    "Von den 1860er Jahren bis nach 1900 ist die Pariser Oper ein Mittelpunkt seiner Arbeit."
   ],
-  "epilogue": "Edgar Degas stirbt am 27. September 1917 in Paris. Der Weg führt von den frühen Bildnissen über Italien und New Orleans zu den Rennbahnen, Cafés und Ballettsälen von Paris.",
+  "epilogue": "Edgar Degas stirbt 1917 in Paris. Der Weg führt von den frühen Bildnissen über Italien und New Orleans zu den Rennbahnen, Cafés und Ballettsälen von Paris.",
   "map": {
     "viewBox": "0 0 240 160",
     "lands": [
@@ -902,8 +894,8 @@
       },
       "mapLabel": "Paris",
       "intro": [
-        "Edgar Degas wird am 19. Juli 1834 in Paris geboren. Sein Vater ist Bankier.",
-        "1855 beginnt er an der Ecole des Beaux-Arts in Paris. Seine ersten Modelle sind er selbst und seine Brüder."
+        "Edgar Degas wird 1834 in Paris geboren. Sein Vater ist Bankier.",
+        "1855 beginnt er an der Ecole des Beaux-Arts in Paris. Er malt sich selbst und seine Brüder."
       ],
       "works": [
         {
@@ -951,7 +943,7 @@
       "mapLabel": "Italien",
       "intro": [
         "1856 reist Degas nach Italien. Er lebt bis 1859 vor allem in Neapel, Rom und Florenz.",
-        "Er zeichnet nach alten Meistern und malt Menschen, die ihm auf der Strasse begegnen."
+        "Er besucht Verwandte in Neapel und Florenz und zeichnet in Rom nach dem lebenden Modell."
       ],
       "works": [
         {
@@ -961,14 +953,6 @@
             "Hinter ihr öffnet sich der Blick auf Häuser unter einem hellen Himmel."
           ],
           "fact": "1857. Metropolitan Museum of Art, New York."
-        },
-        {
-          "pid": "dgitalianwc",
-          "text": [
-            "Eine junge Frau in roter Jacke, weisser Schürze und Haube trägt einen Krug auf der Schulter.",
-            "Degas zeichnet sie mit Bleistift und gibt ihr mit Wasserfarbe leuchtende Farben."
-          ],
-          "fact": "um 1856–1857. Metropolitan Museum of Art, New York."
         },
         {
           "pid": "dgibis",
@@ -991,7 +975,7 @@
       "mapLabel": "Paris",
       "intro": [
         "Zurück in Paris malt Degas Menschen aus seiner Familie und seinem Umfeld.",
-        "Seine Schwester Thérèse heiratet 1863 ihren Cousin Edmondo Morbilli aus Neapel."
+        "1862 lernt er im Louvre den Maler Édouard Manet kennen."
       ],
       "works": [
         {
@@ -1030,7 +1014,7 @@
       },
       "mapLabel": "Normandie",
       "intro": [
-        "1861 besucht Degas Freunde in der Normandie, eine Gegend mit vielen Pferden. Von da an malt er immer wieder Jockeys und Rennen.",
+        "Ein Besuch in der Normandie 1861 bringt Degas vielleicht zum ersten Mal auf die Rennbahn. Von da an malt er immer wieder Jockeys und Rennen.",
         "Er beobachtet die Pferde vor dem Start, wenn Reiter und Tiere unruhig warten."
       ],
       "works": [
@@ -1158,8 +1142,8 @@
       },
       "mapLabel": "Oper",
       "intro": [
-        "Degas liebt die Musik. Er malt Musiker aus dem Orchester der Pariser Oper und Menschen aus der Welt der Musik.",
-        "In der Oper sieht er auch die Ballettszenen, die später sein grosses Thema werden."
+        "Degas malt Musiker aus dem Orchester der Pariser Oper und Menschen aus der Welt der Musik.",
+        "Die Oper bleibt von nun an ein Mittelpunkt seiner Arbeit."
       ],
       "works": [
         {
@@ -1254,8 +1238,8 @@
       },
       "mapLabel": "New Orleans",
       "intro": [
-        "Im Herbst 1872 reist Degas nach New Orleans. Seine Mutter stammte von dort, und seine Brüder René und Achille leben dort.",
-        "Bis zum Frühjahr 1873 malt er seine amerikanischen Verwandten."
+        "1872 reist Degas nach New Orleans, wo seine Mutter geboren wurde und wo zwei seiner Brüder leben.",
+        "Bis 1873 malt er dort seine amerikanischen Verwandten."
       ],
       "works": [
         {
@@ -1351,7 +1335,7 @@
       "mapLabel": "Paris",
       "intro": [
         "1874 stellt Degas mit Monet, Renoir und anderen in der ersten Ausstellung der Impressionisten in Paris aus.",
-        "Bis 1886 nimmt er an sieben der acht Ausstellungen teil. Er malt Wäscherinnen, Tänzerinnen und Menschen aus seinem Umfeld."
+        "Bis 1886 stellt er immer wieder mit dieser Gruppe aus. Er malt Wäscherinnen, Tänzerinnen und Menschen aus seinem Umfeld."
       ],
       "works": [
         {
@@ -1438,8 +1422,8 @@
       },
       "mapLabel": "Champs-Elysées",
       "intro": [
-        "In den Cafés an den Champs-Elysées singen Sängerinnen am Abend unter Lampen, oft im Freien.",
-        "Ab etwa 1876 arbeitet Degas mit der Monotypie: Er malt auf eine Platte, druckt ein einziges Blatt und malt danach oft mit Pastell darüber."
+        "Degas zeichnet Sängerinnen und Zuschauer in den Café-Konzerten von Paris.",
+        "Ab etwa 1876 arbeitet Degas mit der Monotypie: Er malt auf eine Platte, druckt ein einziges Blatt und malt danach manchmal mit Pastell darüber."
       ],
       "works": [
         {
@@ -1494,7 +1478,7 @@
       },
       "mapLabel": "Bühne",
       "intro": [
-        "Die alte Oper an der Rue Le Peletier brennt 1873 ab. 1875 wird die neue Oper von Charles Garnier eröffnet.",
+        "Degas malt das Ballett der Pariser Oper vom Zuschauerraum und vom Orchestergraben aus.",
         "Degas zeigt die Tänzerinnen im hellen Bühnenlicht, oft von oben gesehen."
       ],
       "works": [
@@ -1566,7 +1550,7 @@
       },
       "mapLabel": "Probe",
       "intro": [
-        "Degas besucht Proben und Unterrichtsstunden. In seinem Atelier lässt er junge Tänzerinnen Modell stehen.",
+        "Degas malt Proben und Unterrichtsstunden; in seinem Atelier arbeitet er mit Modellen.",
         "Für grosse Bilder zeichnet er zuerst einzelne Figuren, auch den Geiger, der die Musik zur Stunde spielt."
       ],
       "works": [
@@ -1631,7 +1615,7 @@
       "mapLabel": "Kulissen",
       "intro": [
         "Degas zeichnet die Tänzerinnen auch in Pausen, beim Warten und hinter der Bühne.",
-        "1881 zeigt er in der Ausstellung der Impressionisten seine Figur der kleinen vierzehnjährigen Tänzerin aus Wachs."
+        "Degas arbeitet auch als Bildhauer, vor allem in späteren Jahren."
       ],
       "works": [
         {
@@ -1894,8 +1878,8 @@
       },
       "mapLabel": "Burgund",
       "intro": [
-        "1890 reist Degas mit dem Bildhauer Albert Bartholomé in einer Kutsche durch Burgund.",
-        "1892 zeigt er bei dem Kunsthändler Durand-Ruel Landschaften, die er aus der Erinnerung in Monotypie und Pastell gestaltet."
+        "1890 reist Degas durch Burgund; danach macht er Landschaften in der Technik der Monotypie.",
+        "1892 zeigt er bei dem Kunsthändler Durand-Ruel Landschaften in Monotypie und Pastell."
       ],
       "works": [
         {
@@ -1942,8 +1926,8 @@
       },
       "mapLabel": "Atelier",
       "intro": [
-        "In den 1890er Jahren arbeitet Degas grösser und mit kräftigen Farben.",
-        "Er paust Figuren auf dünnes Papier, um sie in neuen Bildern zu wiederholen und neu zu färben."
+        "In den 1890er Jahren arbeitet Degas mit breiteren Strichen und kräftigeren Farben, auch wegen seiner schwächer werdenden Augen.",
+        "Er zeichnet viele Tänzerinnen mit Kohle und Pastell."
       ],
       "works": [
         {

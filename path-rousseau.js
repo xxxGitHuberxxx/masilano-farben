@@ -72,10 +72,10 @@
   "cover": "hrmonkeys",
   "intro": "Reise mit Henri Rousseau durch sein Leben: von den Vororten von Paris, wo er als Zöllner arbeitet, bis zu den Urwäldern, die er sich in seinen letzten Jahren ausdenkt. Die Bilder stammen aus Museen, die ihre Aufnahmen frei zur Verfügung stellen.",
   "ending": [
-    "Henri Rousseau stirbt am 2. September 1910 in Paris.",
-    "Junge Maler wie Pablo Picasso schätzen ihn schon zu Lebzeiten, heute hängen seine Bilder in Museen auf der ganzen Welt."
+    "Henri Rousseau stirbt 1910 in Paris.",
+    "Junge Künstler wie Pablo Picasso bewundern ihn schon zu Lebzeiten; 1908 feiern sie ihn mit einem Fest in Picassos Atelier."
   ],
-  "epilogue": "Henri Rousseau stirbt am 2. September 1910 in Paris. Der Weg führt von den Vororten der Stadt bis zu den erfundenen Urwäldern seiner letzten Jahre.",
+  "epilogue": "Henri Rousseau stirbt 1910 in Paris. Der Weg führt von den Vororten der Stadt bis zu den erfundenen Urwäldern seiner letzten Jahre.",
   "map": {
     "viewBox": "0 0 240 160",
     "lands": [
@@ -93,8 +93,8 @@
       },
       "mapLabel": "Paris",
       "intro": [
-        "Henri Rousseau wird am 21. Mai 1844 in Laval im Westen Frankreichs geboren und arbeitet ab 1871 an einer Zollstelle am Rand von Paris.",
-        "Er bringt sich das Malen selbst bei, stellt ab 1886 im Salon der Unabhängigen aus und malt ab 1893 nur noch."
+        "Henri Rousseau wird 1844 in Laval im Westen Frankreichs geboren und arbeitet ab 1871 an einer Zollstelle am Rand von Paris.",
+        "Er bringt sich das Malen selbst bei, stellt ab 1886 im Salon der Unabhängigen aus und widmet sich nach dem Abschied vom Zolldienst 1885 ganz der Malerei."
       ],
       "works": [
         {
@@ -142,7 +142,7 @@
       "mapLabel": "Paris",
       "intro": [
         "In seinen letzten Jahren malt Rousseau grosse Urwaldbilder, obwohl er Frankreich nie verlassen hat.",
-        "Die Pflanzen studiert er in den Gewächshäusern des Jardin des Plantes in Paris und in Büchern mit Abbildungen."
+        "Die Pflanzen hat er im Jardin des Plantes in Paris gesehen, Zimmerpflanzen ebenso wie tropische Arten."
       ],
       "works": [
         {

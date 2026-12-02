@@ -30,10 +30,6 @@
     "title": "La vieille Italienne",
     "museum": "Metropolitan Museum of Art, New York"
   },
-  "dgitalianwc": {
-    "title": "Femme italienne",
-    "museum": "Metropolitan Museum of Art, New York"
-  },
   "dgibis": {
     "title": "Jeune femme aux ibis",
     "museum": "Metropolitan Museum of Art, New York"
@@ -450,10 +446,10 @@
   "subtitle": "Portraits, courses de chevaux, danseuses et pastel",
   "intro": "Voyage à travers la vie d’Edgar Degas : des premiers portraits de sa famille à Paris, en passant par l’Italie et La Nouvelle-Orléans, jusqu’aux champs de courses, aux cafés et aux salles de danse de Paris. Degas peint à l’huile, au pastel et à la gouache et montre des personnes en mouvement et au travail. Les images de ce parcours viennent de musées qui partagent librement leurs reproductions.",
   "ending": [
-    "Edgar Degas meurt à Paris le 27 septembre 1917.",
-    "Aujourd’hui, ses danseuses, ses jockeys et ses portraits sont exposés dans des musées du monde entier."
+    "Edgar Degas meurt à Paris en 1917.",
+    "Des années 1860 jusqu’après 1900, l’Opéra de Paris est au centre de son travail."
   ],
-  "epilogue": "Edgar Degas meurt à Paris le 27 septembre 1917. Le parcours mène des premiers portraits, en passant par l’Italie et La Nouvelle-Orléans, aux champs de courses, aux cafés et aux salles de danse de Paris.",
+  "epilogue": "Edgar Degas meurt à Paris en 1917. Le parcours mène des premiers portraits, en passant par l’Italie et La Nouvelle-Orléans, aux champs de courses, aux cafés et aux salles de danse de Paris.",
   "life": "1834–1917"
 };
   P.stations = Object.assign(P.stations || {}, {
@@ -462,8 +458,8 @@
     "when": "1834–1857",
     "mapLabel": "Paris",
     "intro": [
-      "Edgar Degas naît à Paris le 19 juillet 1834. Son père est banquier.",
-      "En 1855, il entre à l’École des beaux-arts de Paris. Ses premiers modèles sont lui-même et ses frères."
+      "Edgar Degas naît à Paris en 1834. Son père est banquier.",
+      "En 1855, il entre à l’École des beaux-arts de Paris. Il peint son propre portrait et ceux de ses frères."
     ]
   },
   "dgs2": {
@@ -472,7 +468,7 @@
     "mapLabel": "Italie",
     "intro": [
       "En 1856, Degas part pour l’Italie. Jusqu’en 1859, il vit surtout à Naples, à Rome et à Florence.",
-      "Il dessine d’après les maîtres anciens et peint des gens qu’il croise dans la rue."
+      "Il rend visite à des parents à Naples et à Florence et dessine d’après le modèle vivant à Rome."
     ]
   },
   "dgs3": {
@@ -481,7 +477,7 @@
     "mapLabel": "Paris",
     "intro": [
       "De retour à Paris, Degas peint des membres de sa famille et de son entourage.",
-      "En 1863, sa sœur Thérèse épouse son cousin Edmondo Morbilli, de Naples."
+      "En 1862, il rencontre le peintre Édouard Manet au Louvre."
     ]
   },
   "dgs4": {
@@ -489,7 +485,7 @@
     "when": "1861–1872",
     "mapLabel": "Normandie",
     "intro": [
-      "En 1861, Degas rend visite à des amis en Normandie, une région riche en chevaux. Dès lors, il peint sans cesse des jockeys et des courses.",
+      "Un séjour en Normandie en 1861 lui fait peut-être découvrir les courses. Dès lors, il peint sans cesse des jockeys et des courses.",
       "Il observe les chevaux avant le départ, quand cavaliers et bêtes attendent, nerveux."
     ]
   },
@@ -507,8 +503,8 @@
     "when": "1868–1871",
     "mapLabel": "Opéra",
     "intro": [
-      "Degas aime la musique. Il peint des musiciens de l’orchestre de l’Opéra de Paris et des personnes du monde de la musique.",
-      "À l’Opéra, il voit aussi les scènes de ballet qui deviendront plus tard son grand sujet."
+      "Degas peint des musiciens de l’orchestre de l’Opéra de Paris et des personnes du monde de la musique.",
+      "Désormais, l’Opéra reste au centre de son travail."
     ]
   },
   "dgs7": {
@@ -525,8 +521,8 @@
     "when": "1872–1873",
     "mapLabel": "Nouvelle-Orléans",
     "intro": [
-      "À l’automne 1872, Degas part pour La Nouvelle-Orléans. Sa mère en était originaire, et ses frères René et Achille y vivent.",
-      "Jusqu’au printemps 1873, il peint ses parents américains."
+      "En 1872, Degas se rend à La Nouvelle-Orléans, où sa mère est née et où vivent deux de ses frères.",
+      "Jusqu’en 1873, il y peint sa famille américaine."
     ]
   },
   "degas1": {
@@ -544,7 +540,7 @@
     "mapLabel": "Paris",
     "intro": [
       "En 1874, Degas expose avec Monet, Renoir et d’autres à la première exposition des impressionnistes à Paris.",
-      "Jusqu’en 1886, il participe à sept des huit expositions. Il peint des repasseuses, des danseuses et des personnes de son entourage."
+      "Jusqu’en 1886, il expose régulièrement avec ce groupe. Il peint des repasseuses, des danseuses et des personnes de son entourage."
     ]
   },
   "dgs11": {
@@ -552,8 +548,8 @@
     "when": "1876–1884",
     "mapLabel": "Champs-Élysées",
     "intro": [
-      "Dans les cafés des Champs-Élysées, des chanteuses se produisent le soir sous les lampes, souvent en plein air.",
-      "À partir de 1876 environ, Degas pratique le monotype : il peint sur une plaque, imprime une seule feuille, puis la reprend souvent au pastel."
+      "Degas dessine des chanteuses et des spectateurs dans les cafés-concerts de Paris.",
+      "À partir de 1876 environ, Degas pratique le monotype : il peint sur une plaque, imprime une seule feuille, puis la reprend parfois au pastel."
     ]
   },
   "dgs12": {
@@ -561,7 +557,7 @@
     "when": "1876–1880",
     "mapLabel": "Scène",
     "intro": [
-      "L’ancien opéra de la rue Le Peletier brûle en 1873. En 1875, le nouvel opéra de Charles Garnier est inauguré.",
+      "Degas peint le ballet de l’Opéra de Paris depuis la salle et depuis la fosse d’orchestre.",
       "Degas montre les danseuses dans la vive lumière de la scène, souvent vues d’en haut."
     ]
   },
@@ -570,7 +566,7 @@
     "when": "1877–1880",
     "mapLabel": "Répétition",
     "intro": [
-      "Degas assiste aux répétitions et aux cours. Dans son atelier, il fait poser de jeunes danseuses.",
+      "Degas peint des répétitions et des leçons ; dans son atelier, il travaille avec des modèles.",
       "Pour les grands tableaux, il dessine d’abord des figures isolées, dont le violoniste qui joue la musique du cours."
     ]
   },
@@ -580,7 +576,7 @@
     "mapLabel": "Coulisses",
     "intro": [
       "Degas dessine aussi les danseuses pendant les pauses, quand elles attendent et derrière la scène.",
-      "En 1881, il présente à l’exposition des impressionnistes sa figure en cire de la petite danseuse de quatorze ans."
+      "Degas est aussi sculpteur, surtout dans ses dernières années."
     ]
   },
   "dgs15": {
@@ -615,8 +611,8 @@
     "when": "1890–1898",
     "mapLabel": "Bourgogne",
     "intro": [
-      "En 1890, Degas traverse la Bourgogne en voiture à cheval avec le sculpteur Albert Bartholomé.",
-      "En 1892, il expose chez le marchand Durand-Ruel des paysages faits de mémoire, en monotype et au pastel."
+      "En 1890, Degas traverse la Bourgogne ; il réalise ensuite des paysages en monotype.",
+      "En 1892, il expose chez le marchand Durand-Ruel des paysages en monotype et au pastel."
     ]
   },
   "dgs19": {
@@ -624,8 +620,8 @@
     "when": "1880–1898",
     "mapLabel": "Atelier",
     "intro": [
-      "Dans les années 1890, Degas travaille plus grand et avec des couleurs vives.",
-      "Il décalque des figures sur du papier fin pour les reprendre dans de nouvelles images et les colorer autrement."
+      "Dans les années 1890, Degas travaille avec des traits plus larges et des couleurs plus vives, en partie à cause de sa vue qui baisse.",
+      "Il dessine de nombreuses danseuses au fusain et au pastel."
     ]
   },
   "dgs20": {
@@ -674,13 +670,6 @@
       "Derrière elle, la vue s’ouvre sur des maisons sous un ciel clair."
     ],
     "fact": "1857. Metropolitan Museum of Art, New York."
-  },
-  "dgitalianwc": {
-    "text": [
-      "Une jeune femme en veste rouge, tablier blanc et coiffe porte une cruche sur l’épaule.",
-      "Degas la dessine au crayon et lui donne de vives couleurs à l’aquarelle."
-    ],
-    "fact": "vers 1856–1857. Metropolitan Museum of Art, New York."
   },
   "dgibis": {
     "text": [

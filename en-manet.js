@@ -23,10 +23,6 @@
     "title": "Boy with a Sword",
     "museum": "Metropolitan Museum of Art, New York"
   },
-  "mnespada": {
-    "title": "Mademoiselle V. in the Costume of an Espada",
-    "museum": "Metropolitan Museum of Art, New York"
-  },
   "mnmajo": {
     "title": "Young Man in the Costume of a Majo",
     "museum": "Metropolitan Museum of Art, New York"
@@ -34,10 +30,6 @@
   "mnoysters": {
     "title": "Oysters",
     "museum": "National Gallery of Art, Washington"
-  },
-  "mnfish": {
-    "title": "Fish (Still Life)",
-    "museum": "Art Institute of Chicago"
   },
   "mnpeonies": {
     "title": "Peonies",
@@ -232,7 +224,7 @@
   "intro": "Travel through the life of Édouard Manet: from his first pictures in Paris and his passion for Spain to the railway, the café, the sea and the garden. Manet paints the people of his time as he sees them, with strong contrasts and a great deal of black. The pictures on this journey come from museums that share their images freely.",
   "ending": [
     "Édouard Manet dies in Paris on 30 April 1883.",
-    "Today his pictures of life in the city hang in museums all over the world."
+    "He never exhibits with the Impressionists; he wants to succeed at the official Salon."
   ],
   "epilogue": "Édouard Manet dies in Paris on 30 April 1883. The journey leads from his first pictures through Spain, the sea and the city to the small still lifes of his last years.",
   "life": "1832–1883"
@@ -253,16 +245,16 @@
     "mapLabel": "Paris",
     "intro": [
       "Manet loves Spanish painting long before he travels to Spain himself. In his studio he dresses models as Spaniards and toreros.",
-      "In 1863 he marries the pianist Suzanne Leenhoff."
+      "In 1863 he marries the piano teacher Suzanne Leenhoff."
     ]
   },
   "mns3": {
-    "place": "Oysters, Fish and Flowers",
+    "place": "Oysters, Flowers and Fruit",
     "when": "1862–1866",
     "mapLabel": "Paris",
     "intro": [
       "Alongside large figure paintings, Manet keeps painting still lifes.",
-      "He paints oysters, fish, flowers and fruit quickly, with a few bold brushstrokes."
+      "He paints oysters, flowers and fruit with a few bold brushstrokes."
     ]
   },
   "mns4": {
@@ -270,8 +262,8 @@
     "when": "1864",
     "mapLabel": "Boulogne",
     "intro": [
-      "In June 1864 two warships from the American Civil War, the “Kearsarge” and the “Alabama”, fight off Cherbourg.",
-      "In the summer Manet is in Boulogne-sur-Mer and paints the sea and the ships."
+      "In 1864 Manet paints the sea and ships on the English Channel, among them the American warship “Kearsarge” off Boulogne.",
+      "He also paints sailing boats on a calm sea beneath a wide sky."
     ]
   },
   "mns5": {
@@ -279,7 +271,7 @@
     "when": "1865–1867",
     "mapLabel": "Madrid",
     "intro": [
-      "In the summer of 1865 Manet travels to Madrid. In the Prado he sees the paintings of Velázquez.",
+      "In 1865 Manet travels to Madrid. In the Prado he sees the paintings of Velázquez.",
       "Back in Paris he paints large single figures against an empty background."
     ]
   },
@@ -333,8 +325,8 @@
     "when": "1878–1879",
     "mapLabel": "Paris",
     "intro": [
-      "In 1878 Manet moves into a new studio on the Rue d’Amsterdam.",
-      "Many friends and acquaintances sit for him there, often for a pastel."
+      "In these years Manet paints many portraits of friends and acquaintances, for example of the writer George Moore.",
+      "He often works in pastel for them."
     ]
   },
   "mns12": {
@@ -342,8 +334,8 @@
     "when": "1879–1882",
     "mapLabel": "Paris",
     "intro": [
-      "From 1879 Manet is often ill; his leg hurts when he walks.",
-      "He paints smaller pictures and decorates letters to friends with watercolours."
+      "From 1880 Manet’s health deteriorates.",
+      "He now often paints smaller pictures, some in watercolour on paper."
     ]
   },
   "mns13": {
@@ -351,7 +343,7 @@
     "when": "1880",
     "mapLabel": "Bellevue",
     "intro": [
-      "In the summer of 1880 Manet rests at Bellevue near Paris.",
+      "In 1880 Manet paints at Bellevue near Paris.",
       "There he paints the garden, fruit and vegetables."
     ]
   },
@@ -360,8 +352,8 @@
     "when": "1881–1883",
     "mapLabel": "Paris",
     "intro": [
-      "In 1881 Manet receives the Legion of Honour. In 1882 he shows “A Bar at the Folies-Bergère” at the Salon.",
-      "In his last months he mainly paints small pictures of flowers and fruit."
+      "In 1881 Manet receives a second-class medal at the Salon, and in 1882 he shows “A Bar at the Folies-Bergère” there.",
+      "In his last months he also paints small pictures of flowers and fruit."
     ]
   }
 });
@@ -401,13 +393,6 @@
     ],
     "fact": "1861. Metropolitan Museum of Art, New York."
   },
-  "mnespada": {
-    "text": [
-      "A young woman in a bullfighter’s costume swings a pink cloth.",
-      "The model is Victorine Meurent, whom Manet often paints. Behind her is a scene from the bullring."
-    ],
-    "fact": "1862. Metropolitan Museum of Art, New York."
-  },
   "mnmajo": {
     "text": [
       "A young man in Spanish dress stands against a bare background, a red cloth over his arm.",
@@ -421,13 +406,6 @@
       "The pale shells glow against the dark background."
     ],
     "fact": "1862. National Gallery of Art, Washington."
-  },
-  "mnfish": {
-    "text": [
-      "Fish, oysters and a lemon lie on a white cloth, with a copper pot behind them.",
-      "Manet paints the shiny skins of the fish with a few quick strokes."
-    ],
-    "fact": "1864. Art Institute of Chicago."
   },
   "mnpeonies": {
     "text": [

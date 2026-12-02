@@ -162,7 +162,7 @@
   "intro": "Viaja por la vida de James McNeill Whistler: de los barcos del Támesis, el mar de Trouville y los canales de Venecia a los últimos retratos en París y Londres. Los cuadros proceden de museos que ofrecen sus imágenes libremente.",
   "ending": [
     "James McNeill Whistler muere en Londres el 17 de julio de 1903.",
-    "Sus cuadros tranquilos, de pocos tonos, suenan casi como música."
+    "Es uno de los primeros en entusiasmarse con el arte japonés, entonces recién descubierto."
   ],
   "epilogue": "James McNeill Whistler muere en Londres el 17 de julio de 1903. El camino lleva del Támesis, pasando por el mar y Venecia, a los últimos retratos.",
   "life": "1834–1903"
@@ -174,7 +174,7 @@
     "mapLabel": "Londres",
     "intro": [
       "James McNeill Whistler nace el 11 de julio de 1834 en Lowell, en Estados Unidos, y pasa algunos años de su infancia en San Petersburgo.",
-      "En 1855 va a París para hacerse pintor; desde 1859 vive sobre todo en Londres, junto al Támesis."
+      "En 1855 va a París y estudia allí con Charles Gleyre; después vive sobre todo en Londres, junto al Támesis."
     ]
   },
   "wls2": {
@@ -192,7 +192,7 @@
     "mapLabel": "Londres",
     "intro": [
       "Whistler da a sus cuadros títulos como de piezas musicales: nocturno, sinfonía, arreglo.",
-      "En 1871 pinta a su madre Anna, uno de sus cuadros más conocidos."
+      "En 1871 pinta a su madre Anna de perfil."
     ]
   },
   "wls4": {
@@ -209,7 +209,7 @@
     "when": "1880–1887",
     "mapLabel": "Londres",
     "intro": [
-      "De vuelta en Londres, Whistler pinta retratos y muchas pequeñas acuarelas.",
+      "En 1880 Whistler vuelve a Londres y pinta retratos y cuadros pequeños, algunos con acuarela.",
       "Pinta tiendas, playas y mercados, también en Dieppe, en Francia."
     ]
   },
@@ -258,7 +258,7 @@
       "Una joven pelirroja con vestido blanco está de pie ante una cortina blanca.",
       "A sus pies hay una piel de animal y en la mano sostiene una flor."
     ],
-    "fact": "1861–1863. National Gallery of Art, Washington."
+    "fact": "1861–1863 y 1872. National Gallery of Art, Washington."
   },
   "wltrouville": {
     "text": [
@@ -314,7 +314,7 @@
       "El actor Henry Irving aparece en el papel del rey Felipe II de España.",
       "Su ropa negra apenas se distingue del fondo oscuro."
     ],
-    "fact": "1876. Metropolitan Museum of Art, Nueva York."
+    "fact": "1876, retocado en 1885. Metropolitan Museum of Art, Nueva York."
   },
   "wlgoldgirl": {
     "text": [
@@ -391,7 +391,7 @@
       "Muchas figuras pequeñas están sentadas y de pie en una playa clara.",
       "Whistler las pinta con unas pocas pinceladas rápidas."
     ],
-    "fact": "1885. National Gallery of Art, Washington."
+    "fact": "probablemente 1885. National Gallery of Art, Washington."
   },
   "wldieppe": {
     "text": [

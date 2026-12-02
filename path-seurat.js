@@ -216,10 +216,10 @@
   "cover": "sehonfleur",
   "intro": "Reise mit Georges Seurat durch sein kurzes Leben: von den kleinen Ölskizzen auf Holz über die Studien zur Insel La Grande Jatte bis zu den Häfen am Ärmelkanal und der Zirkusparade. Die Bilder stammen aus Museen, die ihre Aufnahmen frei zur Verfügung stellen.",
   "ending": [
-    "Georges Seurat stirbt am 29. März 1891 in Paris, nur 31 Jahre alt.",
+    "Georges Seurat stirbt früh, 1891, in Paris.",
     "Mit seinen Farbpunkten hat er eine eigene Malweise begründet, die andere Maler weiterführen."
   ],
-  "epilogue": "Georges Seurat stirbt am 29. März 1891 in Paris. Der Weg führt von den ersten Ölskizzen über die Grande Jatte bis ans Meer.",
+  "epilogue": "Georges Seurat stirbt 1891 in Paris. Der Weg führt von den ersten Ölskizzen über die Grande Jatte bis ans Meer.",
   "map": {
     "viewBox": "0 0 240 160",
     "lands": [
@@ -237,8 +237,8 @@
       },
       "mapLabel": "Paris",
       "intro": [
-        "Georges Seurat wird am 2. Dezember 1859 in Paris geboren und studiert ab 1878 an der Kunstakademie.",
-        "Er liest Bücher über Farben und Licht und malt erste kleine Landschaften."
+        "Georges Seurat wird 1859 in Paris geboren und lernt an der Kunstakademie bei Henri Lehmann, einem Schüler von Ingres.",
+        "Er beschäftigt sich mit den Lehren seiner Zeit über Farben und malt erste kleine Landschaften."
       ],
       "works": [
         {
@@ -277,8 +277,8 @@
       },
       "mapLabel": "Montfermeil",
       "intro": [
-        "In den Dörfern östlich von Paris malt Seurat Bauern bei der Arbeit, Heuhaufen und Gärten.",
-        "Die kleinen Bilder auf Holzbrettchen passen in den Deckel seines Malkastens."
+        "Seurat malt Bauern bei der Arbeit, Heuhaufen und Gärten, etwa in Montfermeil und Le Raincy.",
+        "Kleine Studien auf Holztafeln malt er im Freien und nennt sie «croquetons»."
       ],
       "works": [
         {
@@ -437,8 +437,8 @@
       },
       "mapLabel": "Ärmelkanal",
       "intro": [
-        "Fast jeden Sommer reist Seurat an die Küste des Ärmelkanals, nach Honfleur, Port-en-Bessin und Gravelines.",
-        "Dort malt er stille Häfen, Leuchttürme und das Meer, manchmal mit einem gemalten Rahmen aus Punkten."
+        "Ab 1886 malt Seurat an der Küste des Ärmelkanals, in Honfleur, Port-en-Bessin und Gravelines.",
+        "Dort malt er stille Häfen, einen Leuchtturm und das Meer."
       ],
       "works": [
         {
@@ -485,7 +485,7 @@
       },
       "mapLabel": "Paris",
       "intro": [
-        "In Paris malt Seurat nun auch Abendszenen bei künstlichem Licht, etwa die Parade vor einem Zirkus.",
+        "In Paris malt Seurat auch die Parade vor einem Zirkus und trübe Tage an der Seine.",
         "Junge Maler wie Paul Signac übernehmen seine Malweise mit Farbpunkten."
       ],
       "works": [

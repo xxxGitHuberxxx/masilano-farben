@@ -117,14 +117,6 @@
     "source": "National Gallery of Art, Washington, 2014.136.79: https://www.nga.gov/collection/art-object-page.178145.html, CC0 (gemeinfrei)"
   },
   {
-    "id": "infleecy",
-    "title": "Schäfchenwolken",
-    "artist": "George Inness",
-    "year": "1881",
-    "museum": "Cleveland Museum of Art",
-    "source": "Cleveland Museum of Art, 1942.889: https://clevelandart.org/art/1942.889, CC0 (gemeinfrei)"
-  },
-  {
     "id": "insisters",
     "title": "Die Schwestern",
     "artist": "George Inness",
@@ -362,14 +354,6 @@
         "Im Dezember 1884 kauft er das Anwesen in Montclair und zieht im Februar 1885 ganz dorthin, sein Atelier in New York behält er."
       ],
       "works": [
-        {
-          "pid": "infleecy",
-          "text": [
-            "Ein Feldweg führt zwischen Steinen und Bäumen in die Ferne, darüber ziehen weisse und graue Wolken.",
-            "Inness signiert das Bild knapp mit „G. Inness / 81“."
-          ],
-          "fact": "1881. Cleveland Museum of Art."
-        },
         {
           "pid": "insisters",
           "text": [

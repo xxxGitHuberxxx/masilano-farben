@@ -40,7 +40,7 @@
     "id": "wlwhitegirl",
     "title": "Symphonie in Weiss Nr. 1: Das weisse Mädchen",
     "artist": "James McNeill Whistler",
-    "year": "1861–1863",
+    "year": "1861–1863 und 1872",
     "museum": "National Gallery of Art, Washington",
     "source": "National Gallery of Art, Washington, 1943.6.2: https://www.nga.gov/collection/art-object-page.12198.html, CC0 (gemeinfrei)"
   },
@@ -104,7 +104,7 @@
     "id": "wlirving",
     "title": "Arrangement in Schwarz Nr. 3: Sir Henry Irving als Philipp II. von Spanien",
     "artist": "James McNeill Whistler",
-    "year": "1876",
+    "year": "1876, überarbeitet 1885",
     "museum": "Metropolitan Museum of Art, New York",
     "source": "Metropolitan Museum of Art, 10.86: https://www.metmuseum.org/art/collection/search/13209, CC0 (gemeinfrei)"
   },
@@ -192,7 +192,7 @@
     "id": "wlbeach",
     "title": "Strandszene",
     "artist": "James McNeill Whistler",
-    "year": "1885",
+    "year": "wahrscheinlich 1885",
     "museum": "National Gallery of Art, Washington",
     "source": "National Gallery of Art, Washington, 1991.7.3: https://www.nga.gov/collection/art-object-page.72048.html, CC0 (gemeinfrei)"
   },
@@ -305,7 +305,7 @@
   "intro": "Reise mit James McNeill Whistler durch sein Leben: von den Schiffen auf der Themse über das Meer bei Trouville und die Kanäle von Venedig bis zu den späten Bildnissen in Paris und London. Die Bilder stammen aus Museen, die ihre Aufnahmen frei zur Verfügung stellen.",
   "ending": [
     "James McNeill Whistler stirbt am 17. Juli 1903 in London.",
-    "Seine stillen Bilder in wenigen Tönen klingen fast wie Musik."
+    "Er ist einer der Ersten, die sich für die damals neu entdeckte japanische Kunst begeistern."
   ],
   "epilogue": "James McNeill Whistler stirbt am 17. Juli 1903 in London. Der Weg führt von der Themse über das Meer und Venedig bis zu den späten Bildnissen.",
   "map": {
@@ -328,7 +328,7 @@
       "mapLabel": "London",
       "intro": [
         "James McNeill Whistler wird am 11. Juli 1834 in Lowell in den USA geboren und verbringt einige Kinderjahre in Sankt Petersburg.",
-        "1855 geht er nach Paris, um Maler zu werden; ab 1859 lebt er vor allem in London an der Themse."
+        "1855 geht er nach Paris und lernt dort bei Charles Gleyre; danach lebt er vor allem in London an der Themse."
       ],
       "works": [
         {
@@ -369,7 +369,7 @@
             "Eine junge Frau mit rotem Haar steht in einem weissen Kleid vor einem weissen Vorhang.",
             "Zu ihren Füssen liegt ein Tierfell, in der Hand hält sie eine Blume."
           ],
-          "fact": "1861–1863. National Gallery of Art, Washington."
+          "fact": "1861–1863 und 1872. National Gallery of Art, Washington."
         }
       ]
     },
@@ -416,7 +416,7 @@
       "mapLabel": "London",
       "intro": [
         "Whistler gibt seinen Bildern Titel wie Musikstücke: Nocturne, Symphonie, Arrangement.",
-        "1871 malt er seine Mutter Anna, eines seiner bekanntesten Bilder."
+        "1871 malt er seine Mutter Anna im Profil."
       ],
       "works": [
         {
@@ -465,7 +465,7 @@
             "Der Schauspieler Henry Irving steht in der Rolle von König Philipp II. von Spanien.",
             "Seine schwarze Kleidung hebt sich kaum vom dunklen Grund ab."
           ],
-          "fact": "1876. Metropolitan Museum of Art, New York."
+          "fact": "1876, überarbeitet 1885. Metropolitan Museum of Art, New York."
         },
         {
           "pid": "wlgoldgirl",
@@ -527,7 +527,7 @@
       },
       "mapLabel": "London",
       "intro": [
-        "Zurück in London malt Whistler Bildnisse und viele kleine Aquarelle.",
+        "1880 kehrt Whistler nach London zurück und malt Bildnisse und kleine Bilder, manche mit Wasserfarbe.",
         "Er malt Läden, Strände und Märkte, auch in Dieppe in Frankreich."
       ],
       "works": [
@@ -585,7 +585,7 @@
             "Viele kleine Figuren sitzen und stehen an einem hellen Strand.",
             "Whistler malt sie mit wenigen schnellen Pinselstrichen."
           ],
-          "fact": "1885. National Gallery of Art, Washington."
+          "fact": "wahrscheinlich 1885. National Gallery of Art, Washington."
         },
         {
           "pid": "wldieppe",

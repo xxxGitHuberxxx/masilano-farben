@@ -117,12 +117,12 @@
   "title": "Berthe Morisot’s Life Journey",
   "part": "Paris, Lorient, Bougival and Mézy",
   "subtitle": "Sisters, gardens and a daughter",
-  "intro": "Travel through the life of Berthe Morisot: from the first pictures of her sister Edma and the Impressionist exhibitions to the gardens of Bougival and the portraits of her daughter Julie. The pictures come from museums that share their images freely.",
+  "intro": "Travel through the life of Berthe Morisot: from the first pictures of her sister Edma and the Impressionist exhibitions to the gardens and the portraits of her daughter Julie. The pictures come from museums that share their images freely.",
   "ending": [
-    "Berthe Morisot dies in Paris on 2 March 1895.",
-    "Her light, quick brushstrokes make her one of the great painters of Impressionism."
+    "Berthe Morisot dies in Paris in 1895.",
+    "She shows her work at seven of the eight Impressionist exhibitions."
   ],
-  "epilogue": "Berthe Morisot dies in Paris on 2 March 1895. The journey leads from the pictures of her sister to the portraits of her daughter.",
+  "epilogue": "Berthe Morisot dies in Paris in 1895. The journey leads from the pictures of her sister to the portraits of her daughter.",
   "life": "1841–1895"
 };
   EN.stations = Object.assign(EN.stations || {}, {
@@ -131,7 +131,7 @@
     "when": "1841–1870",
     "mapLabel": "Paris",
     "intro": [
-      "Berthe Morisot is born in Bourges on 14 January 1841; in 1852 the family moves to Paris.",
+      "Berthe Morisot is born in Bourges on 14 January 1841 and grows up in Passy near Paris.",
       "With her sister Edma she learns to paint, also with the landscape painter Camille Corot, and in 1864 she first shows pictures at the Salon."
     ]
   },
@@ -140,8 +140,8 @@
     "when": "1869–1873",
     "mapLabel": "Lorient",
     "intro": [
-      "In 1869 Edma marries a naval officer, moves to Lorient in Brittany and gives up painting.",
-      "Berthe often visits her and paints Edma and her little daughters again and again."
+      "In 1869 Edma marries, moves to Lorient in Brittany and stops painting.",
+      "But she continues to pose often for Berthe, also with her little daughters."
     ]
   },
   "mos3": {
@@ -154,12 +154,12 @@
     ]
   },
   "mos4": {
-    "place": "Bougival and Paris",
+    "place": "Gardens, Forest and City",
     "when": "1881–1886",
     "mapLabel": "Bougival",
     "intro": [
-      "From 1881 the family spends the summers in Bougival on the Seine, where Morisot paints in the garden.",
-      "In 1883 she moves into a new house in Paris; her brushstrokes become ever freer and lighter."
+      "In the 1880s Morisot often paints outdoors: in gardens, in the forest of Compiègne and on the avenue leading to the Bois de Boulogne.",
+      "Her home becomes a meeting place for painters and writers such as Renoir, Degas and Stéphane Mallarmé."
     ]
   },
   "mos5": {
@@ -168,7 +168,7 @@
     "mapLabel": "Mézy",
     "intro": [
       "Morisot paints her daughter Julie and other girls in gardens and rooms, often in pastel.",
-      "She spends the summers of 1890 and 1891 in Mézy on the Seine; in 1892 her husband Eugène dies."
+      "In her last years she also tries her hand at lithography and drypoint."
     ]
   }
 });

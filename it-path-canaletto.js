@@ -80,10 +80,10 @@
   "subtitle": "Piazze, canali e il Tamigi",
   "intro": "Viaggia nella vita di Canaletto: dalle piazze e dai canali di Venezia e Padova fino al Tamigi a Londra. La maggior parte delle immagini proviene da musei che mettono liberamente a disposizione le loro riproduzioni.",
   "ending": [
-    "Canaletto muore a Venezia il 19 aprile 1768.",
-    "Le sue vedute plasmano ancora oggi l’immagine che si ha della Venezia e della Londra del Settecento."
+    "Canaletto muore a Venezia nel 1768.",
+    "È famoso per le sue vedute precise di Venezia."
   ],
-  "epilogue": "Canaletto muore a Venezia il 19 aprile 1768. Il percorso porta dalle piazze di Venezia al Tamigi e ritorno.",
+  "epilogue": "Canaletto muore a Venezia nel 1768. Il percorso porta dalle piazze di Venezia al Tamigi e ritorno.",
   "life": "1697–1768"
 };
   P.stations = Object.assign(P.stations || {}, {
@@ -92,8 +92,8 @@
     "when": "1697–1739",
     "mapLabel": "Venezia",
     "intro": [
-      "Giovanni Antonio Canal nasce a Venezia il 18 ottobre 1697; il padre dipinge scenografie per il teatro e all’inizio il figlio lo aiuta.",
-      "Intorno al 1720 comincia a dipingere vedute della sua città, che vende a viaggiatori di tutta Europa."
+      "Giovanni Antonio Canal nasce a Venezia nel 1697; il padre dipinge scenografie per il teatro.",
+      "Dipinge vedute della sua città, prima per committenti veneziani, poi anche per i viaggiatori."
     ]
   },
   "cas2": {
@@ -101,8 +101,8 @@
     "when": "1740–1745",
     "mapLabel": "Padova",
     "intro": [
-      "Intorno al 1740 arrivano meno viaggiatori a Venezia; Canaletto disegna e dipinge ora anche sulla terraferma, per esempio a Padova.",
-      "In questi anni nascono anche le sue acqueforti e grandi vedute di piazza San Marco."
+      "Intorno al 1741 Canaletto dipinge anche in terraferma, per esempio a Padova.",
+      "A Venezia dipinge di nuovo piazza San Marco e l’ingresso del Canal Grande."
     ]
   },
   "cas3": {
@@ -110,8 +110,8 @@
     "when": "1746–1768",
     "mapLabel": "Londra",
     "intro": [
-      "Nel 1746 Canaletto si reca a Londra, dove vivono molti dei suoi acquirenti, e con una breve interruzione resta in Inghilterra quasi dieci anni.",
-      "Dipinge il Tamigi, il nuovo ponte di Westminster e residenze di campagna; intorno al 1755 torna a Venezia."
+      "Canaletto è molto apprezzato dai collezionisti inglesi; tra il 1746 e il 1756 è più volte in Inghilterra.",
+      "Dipinge il Tamigi, ponti, chiese e residenze come il castello di Warwick, oltre a paesaggi immaginari."
     ]
   }
 });
@@ -122,7 +122,7 @@
       "L’ampia piazza San Marco si apre fino alla basilica, a destra l’alto campanile si slancia nel cielo.",
       "Sulla piazza passeggiano persone e sotto i portici pendono tende parasole."
     ],
-    "fact": "circa 1727–1729. Metropolitan Museum of Art, New York."
+    "fact": "fine degli anni 1720. Metropolitan Museum of Art, New York."
   },
   "canaletto": {
     "text": [

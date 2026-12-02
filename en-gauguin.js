@@ -87,10 +87,6 @@
     "title": "Still Life with Teapot and Fruit",
     "museum": "Metropolitan Museum of Art, New York"
   },
-  "ggpolynes": {
-    "title": "Polynesian Woman with Children",
-    "museum": "Art Institute of Chicago"
-  },
   "ggtwowomen": {
     "title": "Two Women",
     "museum": "Metropolitan Museum of Art, New York"
@@ -107,10 +103,10 @@
   "subtitle": "Still lifes, Brittany and the South Seas",
   "intro": "Travel through the life of Paul Gauguin: from Sunday painter in Paris through Brittany and Arles to Tahiti. The pictures come from museums that share their images freely.",
   "ending": [
-    "Paul Gauguin dies on the island of Hiva Oa on 8 May 1903.",
-    "His strong, flat colours influence many painters after him."
+    "Paul Gauguin dies in 1903 at Atuona on the island of Hiva Oa.",
+    "Because he breaks away from natural colours, he becomes an inspiration for many later artists."
   ],
-  "epilogue": "Paul Gauguin dies on the island of Hiva Oa on 8 May 1903. The journey leads from the still lifes in Paris through Brittany and Arles to the South Seas.",
+  "epilogue": "Paul Gauguin dies on the island of Hiva Oa in 1903. The journey leads from the still lifes in Paris through Brittany and Arles to the South Seas.",
   "life": "1848–1903"
 };
   EN.stations = Object.assign(EN.stations || {}, {
@@ -119,8 +115,8 @@
     "when": "1848–1885",
     "mapLabel": "Paris",
     "intro": [
-      "Paul Gauguin is born in Paris on 7 June 1848 and spends some of his childhood in Peru.",
-      "As a young man he works at the Paris stock exchange and paints in his free time."
+      "Paul Gauguin is born in Paris in 1848 and spends some of his childhood in Peru.",
+      "As a young man he works as a stockbroker and paints in his free time."
     ]
   },
   "ggs2": {
@@ -129,7 +125,7 @@
     "mapLabel": "Brittany",
     "intro": [
       "In 1883 Gauguin gives up his job and becomes a painter.",
-      "From 1886 he paints in Pont-Aven, a village in Brittany where many artists live."
+      "From 1886 he paints again and again at Pont-Aven in Brittany."
     ]
   },
   "ggs3": {
@@ -137,8 +133,8 @@
     "when": "1888",
     "mapLabel": "Arles",
     "intro": [
-      "In October 1888 Gauguin travels to Arles in the south of France to join Vincent van Gogh.",
-      "The two paint together for about two months, then they part after a quarrel."
+      "In 1888 Gauguin travels to Arles in the south of France to join Vincent van Gogh, who has asked him several times.",
+      "They work together only briefly, for their characters prove incompatible."
     ]
   },
   "ggs4": {
@@ -146,8 +142,8 @@
     "when": "1889–1890",
     "mapLabel": "Brittany",
     "intro": [
-      "Back in Brittany, Gauguin moves to the small coastal village of Le Pouldu.",
-      "He paints fields, haystacks and himself, with ever stronger colours."
+      "Back in Brittany, Gauguin also paints in the coastal village of Le Pouldu.",
+      "He paints fields, haystacks and himself, with flat areas of colour and dark outlines."
     ]
   },
   "gauguin1": {
@@ -155,7 +151,7 @@
     "when": "1891–1893",
     "mapLabel": "Tahiti",
     "intro": [
-      "In 1891 Gauguin travels to Tahiti, in search of a life far from the modern city.",
+      "In 1891 Gauguin travels to Tahiti, in search of a purer, less spoiled way of life.",
       "He paints big trees, huts and the people of the island in glowing colours."
     ]
   },
@@ -165,7 +161,7 @@
     "mapLabel": "Brittany",
     "intro": [
       "In 1893 Gauguin returns to France and shows his pictures from Tahiti in Paris.",
-      "He also paints in Brittany again."
+      "He also paints pictures of Brittany again."
     ]
   },
   "ggs7": {
@@ -325,13 +321,6 @@
       "Yellow flowers glow on the dark blue wall behind."
     ],
     "fact": "1896. Metropolitan Museum of Art, New York."
-  },
-  "ggpolynes": {
-    "text": [
-      "An older woman in a blue dress holds a small child on her lap.",
-      "A girl in a pink dress stands beside her."
-    ],
-    "fact": "1901. Art Institute of Chicago."
   },
   "ggtwowomen": {
     "text": [

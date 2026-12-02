@@ -295,7 +295,7 @@
       "La vue part du Trastevere, au-delà du Tibre, vers le château Saint-Ange tout rond.",
       "Des maisons bordent la rive et des barques reposent sur l’eau."
     ],
-    "fact": "vers 1815. Statens Museum for Kunst, Copenhague."
+    "fact": "1815. Statens Museum for Kunst, Copenhague."
   },
   "ewcolosseum": {
     "text": [

@@ -29,6 +29,7 @@ function applyWorkOrder(){
 const UL = () => (window.MASILANO_UNLOCK && window.MASILANO_UNLOCK.enabled()) ? window.MASILANO_UNLOCK : null;
 function payLocked(pid){ const u = UL(); return !!(u && pid && u.isLocked(pid)); }
 function ingestPathData(){
+  if (window.MASILANO_BETA_PRUNE) window.MASILANO_BETA_PRUNE();
   invalidateAlbumIndex();
   const src = window.PATHS || [];
   if (src !== PATHS) {
@@ -110,7 +111,7 @@ function loadTitles(){
     return Promise.resolve(window.MASILANO_TITLES);
   }
   if (titlesLoading) return titlesLoading;
-  const src = 'titles.js?v=1046';
+  const src = 'titles.js?v=1048';
   const boot = (I && I.loadScriptOnce) ? I.loadScriptOnce(src) : new Promise((res, rej) => {
     const s = document.createElement('script');
     s.src = src; s.onload = res; s.onerror = rej; document.head.appendChild(s);
@@ -122,7 +123,7 @@ function loadTitles(){
   return titlesLoading;
 }
 function assetPin(src){
-  return src.indexOf('?') >= 0 ? src : src + '?v=1046';
+  return src.indexOf('?') >= 0 ? src : src + '?v=1048';
 }
 function loadOnce(src){
   const url = assetPin(src);
@@ -1141,12 +1142,12 @@ function updateProgress(){ $('#pFill').style.width = (100 * S.nFilled / S.pz.R) 
 
 let saveT = 0;
 function persist(){
+  // L-BETA-02: sofort speichern (vorher 250 ms verzoegert); beta-save.js spiegelt in IndexedDB
   clearTimeout(saveT);
-  saveT = setTimeout(() => {
-    const arr = []; S.filled.forEach((v, i) => v && arr.push(i));
-    writeSave(S.p.id, { total: S.pz.R, filled: arr });
-    if (S.nFilled >= S.pz.R) clearLastIf(S.p.id); else rememberLast(S.p);
-  }, 250);
+  if (!S || !S.pz) return;
+  const arr = []; S.filled.forEach((v, i) => v && arr.push(i));
+  writeSave(S.p.id, { total: S.pz.R, filled: arr });
+  if (S.nFilled >= S.pz.R) clearLastIf(S.p.id); else rememberLast(S.p);
 }
 
 function fillRegion(r, sx, sy){
@@ -1620,6 +1621,7 @@ function showScreen(id){
     if (tabId === 'rankings') {
       const Lb = window.MASILANO_LB;
       if (Lb && Lb.showPage) Lb.showPage();
+      else ensureLb().catch(() => {});
     }
     syncOverlayBack();
   } else {
@@ -1688,7 +1690,7 @@ function renderStoryEntry(){
     b.setAttribute('aria-label', t('pathAria', { title: L(path,'title') }));
     const pct = N ? Math.round(100 * n / N) : 0;
     b.innerHTML = `<div class="cv" style="background-image:url(data/${path.cover}-thumb.jpg)"></div>
-      <div class="tx"><div class="k">${pathKickerText(path)}</div><div class="n">${L(path,'title')}</div>
+      <div class="tx"><div class="k">${pathKickerText(path)}${window.MASILANO_BETA_SHORT ? window.MASILANO_BETA_SHORT(path) : ''}</div><div class="n">${L(path,'title')}</div>
       <div class="s">${L(path,'part')} · ${n ? t('paintedOf', { n, N }) : t('startNow')}</div>
       <div class="bar"><div style="width:${pct}%"></div></div></div><div class="go">›</div>`;
     b.onclick = () => { pathCtx = { path }; storyCtx = null; showPath(path); };
@@ -1855,7 +1857,7 @@ function showPath(path, opts){
   const steps = pathSteps(path), n = pathDoneCount(path), N = steps.length;
   $('#pathHead').innerHTML = `<div class="cv" style="background-image:url(data/${path.cover}-orig.jpg)"></div>
     <div><h1>${L(path,'title')}</h1><div class="life">${path.name} · ${L(path,'life') || path.life} · ${L(path,'part')}</div>
-    <p class="intro">${L(path,'intro')}</p>
+    <p class="intro">${L(path,'intro')}</p>${window.MASILANO_BETA_SHORT_NOTE ? window.MASILANO_BETA_SHORT_NOTE(path) : ''}
     <div class="prog">${t('picturesPainted', { n, N })}<div class="bar"><div style="width:${100 * n / Math.max(1,N)}%"></div></div></div></div>`;
   renderPathMap(path);
   const list = $('#pathList'); list.innerHTML = '';
@@ -2374,10 +2376,22 @@ function renderDailyFact(){
 }
 
 let quoteTimer = null, quoteIdx = -1, quoteBound = false;
+const QUOTE_AUTHORS = [['vg', 'Vincent van Gogh'], ['monet', 'Claude Monet'], ['cezanne', 'Paul Cézanne'], ['klimt', 'Gustav Klimt']];
+function quoteAuthor(id){
+  const hit = QUOTE_AUTHORS.find(a => String(id || '').indexOf(a[0]) === 0);
+  return hit ? hit[1] : '';
+}
 function homeQuoteList(){
   const all = (window.I18N && I.homeQuotes) || [];
   const lang = (I && I.lang) || 'de';
-  return all.map(q => q[lang] || q.de).filter(q => q && q.text);
+  return all.map(q => {
+    const x = q[lang] || q.de;
+    if (!x || !x.text) return null;
+    const who = quoteAuthor(q.id);
+    // Beta: ohne Autorennamen keine Zitatkarte (sonst wirkt das Zitat wie vom Maler des Bildes darunter).
+    if (!who) return null;
+    return { text: x.text, cite: who + ' – ' + String(x.cite || '').replace(/\.$/, '') };
+  }).filter(Boolean);
 }
 function pickQuoteIndex(len){
   if (len <= 1) return 0;
@@ -2803,7 +2817,7 @@ function albumRewardHtml(album){
   const faces = album.faces.map(f => {
     const F = window.MASILANO_FACES;
     const loc = (f.n && (f.n[I.lang] || f.n.de)) || f.id;
-    return `<button type="button" class="albrface" data-face="${esc(f.id)}"><img src="img/faces/${esc(f.id)}.webp?v=1046" alt="" width="72" height="72" loading="lazy" decoding="async"><span><span class="fn">${esc(loc)}</span><span class="fa">${esc(unlocked ? t(albumFaceState(album) === 'claimed' ? 'albumFaceClaimed' : 'albumFaceReady') : t('albumFaceRemain', { n: remain }))}</span></span></button>`;
+    return `<button type="button" class="albrface" data-face="${esc(f.id)}"><img src="img/faces/${esc(f.id)}.webp?v=1048" alt="" width="72" height="72" loading="lazy" decoding="async"><span><span class="fn">${esc(loc)}</span><span class="fa">${esc(unlocked ? t(albumFaceState(album) === 'claimed' ? 'albumFaceClaimed' : 'albumFaceReady') : t('albumFaceRemain', { n: remain }))}</span></span></button>`;
   }).join('');
   return `<section class="albreward${unlocked ? ' done' : ''}"><div class="rk">${esc(unlocked ? t('albumRewardDoneK') : t('albumRewardK'))}</div><p class="rlead">${esc(unlocked ? t('albumRewardDoneLead') : t('albumRewardLead', { N: album.N }))}</p><div class="albrfaces">${faces}</div></section>`;
 }
@@ -3837,14 +3851,14 @@ function loadShop(){
     if (!document.querySelector('link[data-shop-css]')) {
       const l = document.createElement('link');
       l.rel = 'stylesheet';
-      l.href = 'shop.css?v=1046';
+      l.href = 'shop.css?v=1048';
       l.setAttribute('data-shop-css', '1');
       document.head.appendChild(l);
     }
     const need = [];
-    if (!window.MASILANO_SHOP_CONFIG) need.push('shop-config.js?v=1046');
-    if (!window.MASILANO_SHOP_RES) need.push('shop-res.js?v=1046');
-    need.push('shop.js?v=1046');
+    if (!window.MASILANO_SHOP_CONFIG) need.push('shop-config.js?v=1048');
+    if (!window.MASILANO_SHOP_RES) need.push('shop-res.js?v=1048');
+    need.push('shop.js?v=1048');
     let i = 0;
     const next = () => {
       if (i >= need.length) {
@@ -3885,7 +3899,7 @@ function currentShopPid(){
   return null;
 }
 function openShop(pid, opts){
-  if (!SHOP_PREVIEW) return;
+  if (!SHOP_PREVIEW) { if (window.MASILANO_BETA_UI && window.MASILANO_BETA && window.MASILANO_BETA.prints === 'coming-soon') window.MASILANO_BETA_UI.printsSoon(); return; }
   const id = pid || currentShopPid();
   if (!id) return;
   loadShop().then(mod => {
@@ -3913,7 +3927,7 @@ bindShopEntries();
 let swReload = false;
 if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost' || location.hostname === '127.0.0.1')) {
   const hadCtrl = !!navigator.serviceWorker.controller;
-  navigator.serviceWorker.register('./sw.js?v=1046', { scope: './' }).catch(e => console.warn('SW', e));
+  navigator.serviceWorker.register('./sw.js?v=1048', { scope: './' }).catch(e => console.warn('SW', e));
   function requestSwReload(){
     if (!hadCtrl) return;           // first install: nothing to reload
     if (S) swReload = true; else location.reload();

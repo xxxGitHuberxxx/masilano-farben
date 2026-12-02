@@ -24,7 +24,7 @@
     "id": "vzphilip",
     "title": "Philipp IV., König von Spanien",
     "artist": "Diego Velázquez",
-    "year": "1624",
+    "year": "wahrscheinlich 1624",
     "museum": "Metropolitan Museum of Art, New York",
     "source": "Metropolitan Museum of Art, 14.40.639: https://www.metmuseum.org/art/collection/search/437873, CC0 (gemeinfrei)"
   },
@@ -80,10 +80,10 @@
   "cover": "vzpareja",
   "intro": "Reise mit Diego Velázquez durch sein Leben: von den Küchenbildern in Sevilla über den Königshof in Madrid und Rom bis zu «Las Meninas». Dieser Weg ist kürzer als andere, denn nur wenige Bilder von Velázquez sind als freie Museumsaufnahmen verfügbar. Die Bilder stammen aus Museen, die ihre Aufnahmen frei zur Verfügung stellen.",
   "ending": [
-    "Diego Velázquez stirbt am 6. August 1660 in Madrid.",
-    "Fast vierzig Jahre lang malt er den König und seinen Hof."
+    "Diego Velázquez stirbt 1660 in Madrid.",
+    "Von 1623 bis zu seinem Tod malt er den König und seinen Hof."
   ],
-  "epilogue": "Diego Velázquez stirbt am 6. August 1660 in Madrid. Der Weg führt von den Küchenbildern in Sevilla über den Königshof und Rom bis zu «Las Meninas».",
+  "epilogue": "Diego Velázquez stirbt 1660 in Madrid. Der Weg führt von den Küchenbildern in Sevilla über den Königshof und Rom bis zu «Las Meninas».",
   "map": {
     "viewBox": "0 0 240 160",
     "lands": [
@@ -102,7 +102,7 @@
       },
       "mapLabel": "Sevilla",
       "intro": [
-        "Diego Velázquez wird im Juni 1599 in Sevilla getauft.",
+        "Diego Velázquez wird 1599 in Sevilla geboren.",
         "Er lernt bei dem Maler Francisco Pacheco und malt Küchenbilder mit einfachen Menschen und Dingen des Alltags."
       ],
       "works": [
@@ -144,7 +144,7 @@
             "Der junge König steht ganz in Schwarz da, mit einem steifen weissen Kragen und einer goldenen Kette.",
             "Velázquez malt Philipp IV. viele Male, fast sein ganzes Leben lang."
           ],
-          "fact": "1624. Metropolitan Museum of Art, New York."
+          "fact": "wahrscheinlich 1624. Metropolitan Museum of Art, New York."
         }
       ]
     },
@@ -158,7 +158,7 @@
       },
       "mapLabel": "Madrid",
       "intro": [
-        "1629 reist Velázquez zum ersten Mal nach Italien und studiert dort die grossen Maler.",
+        "1629 reist Velázquez zum ersten Mal nach Italien und studiert dort die italienische Malerei.",
         "Zurück in Madrid malt er nicht nur den König, sondern auch Menschen, die am Hof arbeiten."
       ],
       "works": [
@@ -191,7 +191,7 @@
       "mapLabel": "Rom",
       "intro": [
         "1649 reist Velázquez ein zweites Mal nach Italien, um für den König Kunstwerke zu kaufen.",
-        "In Rom malt er Bildnisse, die grosses Aufsehen erregen."
+        "In Rom malt er mehrere Bildnisse, darunter Papst Innozenz X."
       ],
       "works": [
         {
@@ -215,7 +215,7 @@
       "mapLabel": "Madrid",
       "intro": [
         "Zurück in Madrid malt Velázquez die Kinder des Königs.",
-        "1656 entsteht «Las Meninas», sein berühmtestes Bild."
+        "1656 entsteht «Las Meninas»; darin zeigt er sich selbst bei der Arbeit am Hof."
       ],
       "works": [
         {

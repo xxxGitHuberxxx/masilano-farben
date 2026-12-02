@@ -294,7 +294,7 @@
       "The view looks from Trastevere across the Tiber to the round Castel Sant’Angelo.",
       "Houses line the bank, and boats lie on the water."
     ],
-    "fact": "c. 1815. SMK – National Gallery of Denmark, Copenhagen."
+    "fact": "1815. SMK – National Gallery of Denmark, Copenhagen."
   },
   "ewcolosseum": {
     "text": [

@@ -24,33 +24,9 @@
     "id": "kesparrows",
     "title": "Spatzen, Bambus und fallender Schnee",
     "artist": "Keisai Eisen",
-    "year": "um 1827–1829",
+    "year": "gegen Ende der 1820er Jahre",
     "museum": "Cleveland Museum of Art",
     "source": "Cleveland Museum of Art, 1930.192: https://clevelandart.org/art/1930.192, CC0 (gemeinfrei)"
-  },
-  {
-    "id": "kefishes",
-    "title": "Schwimmende Fische mit gelben Blumen",
-    "artist": "Keisai Eisen",
-    "year": "um 1830",
-    "museum": "Metropolitan Museum of Art, New York",
-    "source": "Metropolitan Museum of Art, New York, JP1148: https://www.metmuseum.org/art/collection/search/54354, CC0 (gemeinfrei)"
-  },
-  {
-    "id": "kecarp",
-    "title": "Karpfen, der einen Wasserfall hinaufsteigt",
-    "artist": "Keisai Eisen",
-    "year": "um 1830–1836",
-    "museum": "Cleveland Museum of Art",
-    "source": "Cleveland Museum of Art, 1940.1049: https://clevelandart.org/art/1940.1049, CC0 (gemeinfrei)"
-  },
-  {
-    "id": "kekoi",
-    "title": "Karpfen",
-    "artist": "Keisai Eisen",
-    "year": "um 1842",
-    "museum": "Metropolitan Museum of Art, New York",
-    "source": "Metropolitan Museum of Art, New York, JP222: https://www.metmuseum.org/art/collection/search/36696, CC0 (gemeinfrei)"
   },
   {
     "id": "keitahana",
@@ -104,7 +80,7 @@
     "id": "kesnow",
     "title": "Schnee am Sumida-Fluss",
     "artist": "Keisai Eisen",
-    "year": "um 1830–1833",
+    "year": "Anfang der 1830er Jahre",
     "museum": "Art Institute of Chicago",
     "source": "Art Institute of Chicago, 1928.1122: https://www.artic.edu/artworks/89593, CC0 (gemeinfrei)"
   },
@@ -134,12 +110,12 @@
   "part": "Strassen und Flüsse",
   "subtitle": "Von Edo über den Kisokaidō",
   "cover": "kesuwa",
-  "intro": "Reise mit dem japanischen Holzschnittkünstler Keisai Eisen: zu Neujahrsblättern mit Gedichten, zu Fischen und Vögeln, über die Bergstrasse Kisokaidō und an den verschneiten Sumida-Fluss in Edo. Die Bilder stammen aus Museen, die ihre Aufnahmen frei zur Verfügung stellen.",
+  "intro": "Reise mit dem japanischen Holzschnittkünstler Keisai Eisen: zu Neujahrsblättern mit Gedichten und Spatzen im Schnee, über die Bergstrasse Kisokaidō und an den verschneiten Sumida-Fluss in Edo. Die Bilder stammen aus Museen, die ihre Aufnahmen frei zur Verfügung stellen.",
   "ending": [
     "Keisai Eisen stirbt 1848.",
     "Seine Holzschnitte werden heute in Museen auf der ganzen Welt aufbewahrt."
   ],
-  "epilogue": "Keisai Eisen stirbt 1848. Der Weg führt von Neujahrsblättern mit Gedichten über Fische und Vögel zu den Stationen des Kisokaidō und zurück nach Edo.",
+  "epilogue": "Keisai Eisen stirbt 1848. Der Weg führt von Neujahrsblättern mit Gedichten und Spatzen im Schnee zu den Stationen des Kisokaidō und zurück nach Edo.",
   "map": {
     "viewBox": "0 0 240 160",
     "lands": [
@@ -152,7 +128,7 @@
   "stations": [
     {
       "id": "kes1",
-      "place": "Neujahrsgrüsse mit Gedichten",
+      "place": "Gedichtblätter und Spatzen im Schnee",
       "when": "1820–1829",
       "map": {
         "x": 150,
@@ -161,7 +137,7 @@
       "mapLabel": "Japan",
       "intro": [
         "Keisai Eisen lebt von 1790 bis 1848; er ist der Sohn eines Malers der Kanō-Schule und schreibt auch Gedichte.",
-        "Surimono sind privat bestellte Holzschnitte, oft Neujahrsgrüsse von Dichtergruppen, mit Gedichten und besonders feinen Farben."
+        "Zwei der Blätter hier sind Surimono, privat bestellte Holzschnitte, oft Neujahrsgrüsse von Dichtergruppen, mit Gedichten und besonders feinen Farben."
       ],
       "works": [
         {
@@ -179,54 +155,14 @@
             "Für den Druck wurden auch Metallfarben verwendet, und er ist mit „Keisai ga“, von Keisai gemalt, signiert."
           ],
           "fact": "um 1820–1829. Art Institute of Chicago."
-        }
-      ]
-    },
-    {
-      "id": "kes2",
-      "place": "Fische, Vögel und Blumen",
-      "when": "1827–1842",
-      "map": {
-        "x": 146,
-        "y": 88
-      },
-      "mapLabel": "Japan",
-      "intro": [
-        "Neben Landschaften entwirft Eisen Blätter mit Fischen, Vögeln und Pflanzen.",
-        "Oft füllen die Tiere fast das ganze Blatt vor einem schlichten Grund."
-      ],
-      "works": [
+        },
         {
           "pid": "kesparrows",
           "text": [
             "Zwei Spatzen fliegen zwischen schlanken Bambusstängeln, während feine Schneeflocken fallen.",
-            "Das Cleveland Museum of Art datiert den Farbholzschnitt in die späten 1820er Jahre."
+            "Das Cleveland Museum of Art datiert den Farbholzschnitt ungefähr in die späten 1820er Jahre."
           ],
-          "fact": "um 1827–1829. Cleveland Museum of Art."
-        },
-        {
-          "pid": "kefishes",
-          "text": [
-            "Drei silbrige Fische schwimmen an einer Pflanze mit leuchtend gelben Blüten vorbei.",
-            "Das Blatt ist ein Surimono mit Gedicht und kam 1919 ins Metropolitan Museum."
-          ],
-          "fact": "um 1830. Metropolitan Museum of Art, New York."
-        },
-        {
-          "pid": "kecarp",
-          "text": [
-            "Im hohen, schmalen Bild windet sich ein Karpfen einen blauen Wasserfall hinauf.",
-            "In Asien steht der Karpfen für Glück und Ausdauer, darum zeigt man ihn in Japan oft, wie er Wasserfälle hinaufsteigt."
-          ],
-          "fact": "um 1830–1836. Cleveland Museum of Art."
-        },
-        {
-          "pid": "kekoi",
-          "text": [
-            "Ein grosser dunkler Karpfen schwimmt durch blaues Wasser mit hellen Wellenlinien.",
-            "Das Metropolitan Museum datiert den Holzschnitt um 1842 und erwarb ihn 1917."
-          ],
-          "fact": "um 1842. Metropolitan Museum of Art, New York."
+          "fact": "gegen Ende der 1820er Jahre. Cleveland Museum of Art."
         }
       ]
     },
@@ -314,7 +250,7 @@
             "Schnee bedeckt Dächer und Bäume am Ufer, und auf dem blauen Fluss treibt ein kleines Boot.",
             "Das Art Institute of Chicago datiert das Blatt in die frühen 1830er Jahre."
           ],
-          "fact": "um 1830–1833. Art Institute of Chicago."
+          "fact": "Anfang der 1830er Jahre. Art Institute of Chicago."
         },
         {
           "pid": "kesnowdist",

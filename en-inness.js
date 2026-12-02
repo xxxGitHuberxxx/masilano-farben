@@ -59,10 +59,6 @@
     "title": "Hillside at Étretat",
     "museum": "National Gallery of Art, Washington"
   },
-  "infleecy": {
-    "title": "Fleecy Clouds",
-    "museum": "Cleveland Museum of Art"
-  },
   "insisters": {
     "title": "The Sisters",
     "museum": "Art Institute of Chicago"
@@ -242,13 +238,6 @@
       "Étretat lies on the Normandy coast; in 1879 the picture was auctioned in New York as “Etretat, Coast of France”."
     ],
     "fact": "1876. National Gallery of Art, Washington."
-  },
-  "infleecy": {
-    "text": [
-      "A field path leads into the distance between stones and trees, while white and grey clouds drift by above.",
-      "Inness signs the picture briefly “G. Inness / 81”."
-    ],
-    "fact": "1881. Cleveland Museum of Art."
   },
   "insisters": {
     "text": [

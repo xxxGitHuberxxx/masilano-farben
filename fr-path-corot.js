@@ -108,8 +108,8 @@
   "subtitle": "Lumière, paysage et figures paisibles",
   "intro": "Voyage à travers la vie de Camille Corot : de Rome et de la campagne italienne jusqu’à son atelier parisien, en traversant la France. Les images viennent de musées qui partagent librement leurs reproductions.",
   "ending": [
-    "Camille Corot meurt à Paris en février 1875, à 78 ans.",
-    "Il est considéré comme le paysagiste français le plus influent du XIXe siècle."
+    "Camille Corot meurt en 1875.",
+    "De son vivant déjà, des imitations et des faux sont vendus sous son nom."
   ],
   "epilogue": "Camille Corot meurt en 1875. Le parcours mène de Rome à son atelier parisien, à travers les paysages de France.",
   "life": "1796–1875"
@@ -120,7 +120,7 @@
     "when": "1825–1828",
     "mapLabel": "Rome et ses environs",
     "intro": [
-      "Camille Corot naît à Paris en 1796 ; ce n’est qu’à 26 ans qu’il quitte le commerce des draps pour devenir peintre.",
+      "Camille Corot naît à Paris le 17 juillet 1796 ; après deux apprentissages dans le commerce du drap, il peut se consacrer entièrement à la peinture à 26 ans.",
       "De 1825 à 1828, il vit à Rome et dessine et peint souvent en plein air dans la campagne environnante."
     ]
   },
@@ -129,7 +129,7 @@
     "when": "1830–1834",
     "mapLabel": "Normandie et Bourgogne",
     "intro": [
-      "À son retour, Corot peint de grands tableaux d’après ses dessins et esquisses à l’huile d’Italie, rigoureusement construits comme des paysages classiques.",
+      "De retour, Corot peint à l’atelier de grands paysages pour le Salon, en prenant pour modèles ses études en plein air.",
       "Il voyage aussi à travers la France, par exemple sur la côte normande et en Bourgogne, et peint également des portraits."
     ]
   },
@@ -139,7 +139,7 @@
     "mapLabel": "Gênes et la Toscane",
     "intro": [
       "En 1834, Corot repart pour l’Italie et y peint notamment une vue de Gênes.",
-      "En 1838, il expose au Salon de Paris un paysage près de Volterra, en Toscane."
+      "En 1838, il peint une vue près de Volterra, en Toscane."
     ]
   },
   "jcs4": {
@@ -147,8 +147,8 @@
     "when": "1860–1866",
     "mapLabel": "France",
     "intro": [
-      "Avec ses eaux calmes, ses arbres vaporeux et son feuillage moucheté de lumière, Corot séduit désormais un large public.",
-      "Parallèlement, il peint des figures qu’il n’expose et ne vend presque jamais."
+      "Ses paysages plus tardifs, aux tons argentés rehaussés de petites touches de couleur claire, valent à Corot le succès auprès des acheteurs et des critiques.",
+      "À côté naissent des tableaux de figures qu’il n’expose presque jamais."
     ]
   },
   "jcs5": {
@@ -165,7 +165,7 @@
     "when": "1871–1872",
     "mapLabel": "Nord de la France",
     "intro": [
-      "En 1871, Corot séjourne à Arras, à quelque 160 kilomètres au nord de Paris, et y peint des saules, de l’eau et des villages.",
+      "En 1871, Corot peint des saules, de l’eau et des villages dans le nord de la France, près d’Arras et d’Arleux.",
       "En 1872 suivent des scènes de forêt, une plage normande et des portraits comme celui de Madame Stumpf et de sa fille."
     ]
   }

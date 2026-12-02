@@ -85,10 +85,10 @@
   "subtitle": "Portraits, travaux des champs et troupeaux",
   "intro": "Voyage à travers la vie de Jean-François Millet : des premiers portraits à Cherbourg et à Paris aux scènes des champs de Barbizon et aux paysages de ses dernières années. La plupart des images viennent de musées qui partagent librement leurs reproductions.",
   "ending": [
-    "Jean-François Millet meurt à Barbizon le 20 janvier 1875.",
-    "Ses tableaux de la vie à la campagne inspirent plus tard de nombreux peintres, parmi lesquels Vincent van Gogh, qui copie de nombreux motifs de Millet."
+    "Jean-François Millet meurt à Barbizon en 1875.",
+    "Ses tableaux de la vie à la campagne influencent plus tard d’autres peintres, comme le jeune Vincent van Gogh."
   ],
-  "epilogue": "Jean-François Millet meurt à Barbizon le 20 janvier 1875. Le parcours mène des premiers portraits aux troupeaux et aux meules de ses dernières années.",
+  "epilogue": "Jean-François Millet meurt à Barbizon en 1875. Le parcours mène des premiers portraits aux troupeaux et aux meules de ses dernières années.",
   "life": "1814–1875"
 };
   P.stations = Object.assign(P.stations || {}, {
@@ -97,8 +97,8 @@
     "when": "1814–1848",
     "mapLabel": "Cherbourg",
     "intro": [
-      "Jean-François Millet naît le 4 octobre 1814 à Gruchy, près de Gréville, sur la côte normande, dans une famille de paysans.",
-      "Il apprend à peindre à Cherbourg, part pour Paris en 1837 chez Paul Delaroche et gagne d’abord sa vie avec des portraits."
+      "Jean-François Millet naît en 1814 à Gruchy, en Normandie ; son père est un riche cultivateur.",
+      "Il apprend à peindre à Cherbourg, part pour Paris en 1837 chez Paul Delaroche et gagne sa vie avec de petits tableaux et des portraits."
     ]
   },
   "millet1": {
@@ -106,17 +106,17 @@
     "when": "1849–1862",
     "mapLabel": "Barbizon",
     "intro": [
-      "En 1849, Millet s’installe avec sa famille à Barbizon, à l’orée de la forêt de Fontainebleau, et y reste jusqu’à la fin de sa vie.",
-      "Il y peint paysannes, bergères et travailleurs des champs avec calme et gravité, sans les embellir."
+      "En 1849, Millet s’installe à Barbizon, à l’orée de la forêt de Fontainebleau ; c’est là aussi qu’il meurt.",
+      "Il y peint paysannes, bergères et travailleurs des champs à l’ouvrage."
     ]
   },
   "mls3": {
-    "place": "Dernières années : Vichy, l’Auvergne et Barbizon",
+    "place": "Dernières années : l’Auvergne et Barbizon",
     "when": "1863–1875",
     "mapLabel": "Vichy",
     "intro": [
-      "Dans les années 1860, Millet devient plus connu ; avec sa femme, il passe plusieurs étés à Vichy et se promène dans les collines d’Auvergne.",
-      "Dans ses derniers tableaux, le ciel, la lumière et le paysage prennent plus de place, et en 1868 il reçoit la croix de la Légion d’honneur."
+      "Les dix dernières années de Millet sont des années de succès ; en 1867, l’Exposition universelle de Paris présente un large choix de ses œuvres.",
+      "En 1868, il reçoit la Légion d’honneur et peint désormais aussi des bergères en Auvergne et des meules en automne."
     ]
   }
 });

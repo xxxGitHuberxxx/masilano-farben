@@ -81,10 +81,10 @@
   "subtitle": "De Nueva Inglaterra a Yosemite, Europa y Canadá",
   "intro": "Viaja por la vida de Albert Bierstadt: de los bosques de Nueva Inglaterra al valle de Yosemite, a Europa y hasta las montañas de Canadá. Los cuadros proceden de museos que ofrecen sus imágenes libremente.",
   "ending": [
-    "Albert Bierstadt muere en Nueva York el 18 de febrero de 1902.",
-    "Sus grandes cuadros de las montañas del Oeste dan a conocer estos paisajes a mucha gente que nunca los ha visto."
+    "Albert Bierstadt muere en Nueva York en 1902.",
+    "Su gran fama se apaga hacia el final de su vida, cuando el impresionismo gana terreno en Estados Unidos."
   ],
-  "epilogue": "Albert Bierstadt muere en Nueva York el 18 de febrero de 1902. El camino lleva de Nueva Inglaterra, pasando por Yosemite y Europa, hasta Canadá y Alaska.",
+  "epilogue": "Albert Bierstadt muere en Nueva York en 1902. El camino lleva de Nueva Inglaterra, pasando por Yosemite y Europa, hasta Canadá y Alaska.",
   "life": "1830–1902"
 };
   P.stations = Object.assign(P.stations || {}, {
@@ -93,8 +93,8 @@
     "when": "1830–1863",
     "mapLabel": "New Bedford",
     "intro": [
-      "Albert Bierstadt nace en Solingen, Alemania, el 7 de enero de 1830; en 1831 la familia emigra a New Bedford, en Massachusetts.",
-      "De 1853 a 1857 estudia pintura en Düsseldorf, y en 1858 expone en Nueva York un gran paisaje suizo."
+      "Albert Bierstadt nace en Solingen, Alemania, en 1830; con dos años llega con su familia a New Bedford, en Massachusetts.",
+      "Desde 1853 estudia en la Academia de Bellas Artes de Düsseldorf y viaja por Alemania, Suiza e Italia con el pintor Worthington Whittredge."
     ]
   },
   "abs2": {
@@ -102,8 +102,8 @@
     "when": "1859–1866",
     "mapLabel": "Yosemite",
     "intro": [
-      "En 1859 Bierstadt viaja a las Montañas Rocosas con el agrimensor Frederick W. Lander.",
-      "En 1863 pasa siete semanas en el valle de Yosemite con el escritor Fitz Hugh Ludlow y luego pinta en Nueva York grandes cuadros a partir de sus bocetos."
+      "En 1859 Bierstadt viaja a las Montañas Rocosas con la expedición del coronel Frederick W. Lander.",
+      "En 1863 viaja al valle de Yosemite con el escritor Fitz Hugh Ludlow, y a partir de los bocetos de ese viaje pinta sus cuadros más ambiciosos."
     ]
   },
   "abs3": {
@@ -111,7 +111,7 @@
     "when": "1867–1869",
     "mapLabel": "Roma",
     "intro": [
-      "En 1867 Bierstadt viaja a Londres y después recorre Europa durante dos años.",
+      "En 1867 Bierstadt viaja a Europa con su esposa y expone en Londres algunos de sus cuadros más conocidos.",
       "En su estudio de Roma pinta un gran cuadro de Sierra Nevada y lo expone en Berlín y Londres."
     ]
   },

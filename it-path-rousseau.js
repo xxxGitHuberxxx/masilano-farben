@@ -44,10 +44,10 @@
   "subtitle": "Periferie, boschi e giungle immaginate",
   "intro": "Viaggia nella vita di Henri Rousseau: dalla periferia di Parigi, dove lavora come doganiere, fino alle giungle che immagina negli ultimi anni. Le immagini provengono da musei che mettono liberamente a disposizione le loro riproduzioni.",
   "ending": [
-    "Henri Rousseau muore a Parigi il 2 settembre 1910.",
-    "Giovani pittori come Pablo Picasso lo ammirano già in vita, e oggi i suoi quadri sono in musei di tutto il mondo."
+    "Henri Rousseau muore a Parigi nel 1910.",
+    "Giovani artisti come Pablo Picasso lo ammirano già in vita; nel 1908 lo festeggiano con un banchetto nello studio di Picasso."
   ],
-  "epilogue": "Henri Rousseau muore a Parigi il 2 settembre 1910. Il percorso porta dalla periferia della città alle giungle immaginate degli ultimi anni.",
+  "epilogue": "Henri Rousseau muore a Parigi nel 1910. Il percorso porta dalla periferia della città alle giungle immaginate degli ultimi anni.",
   "life": "1844–1910"
 };
   P.stations = Object.assign(P.stations || {}, {
@@ -56,8 +56,8 @@
     "when": "1844–1905",
     "mapLabel": "Parigi",
     "intro": [
-      "Henri Rousseau nasce il 21 maggio 1844 a Laval, nella Francia occidentale, e dal 1871 lavora in un posto di dazio ai margini di Parigi.",
-      "Impara a dipingere da solo, dal 1886 espone al Salon des Indépendants e dal 1893 si dedica solo alla pittura."
+      "Henri Rousseau nasce nel 1844 a Laval, nella Francia occidentale, e dal 1871 lavora in un posto di dazio ai margini di Parigi.",
+      "Impara a dipingere da solo, dal 1886 espone al Salon des Indépendants e, lasciato il dazio nel 1885, si dedica alla pittura."
     ]
   },
   "rss2": {
@@ -66,7 +66,7 @@
     "mapLabel": "Parigi",
     "intro": [
       "Negli ultimi anni Rousseau dipinge grandi quadri di giungla, pur non avendo mai lasciato la Francia.",
-      "Studia le piante nelle serre del Jardin des Plantes di Parigi e in libri illustrati."
+      "Le piante le ha viste al Jardin des Plantes di Parigi, piante da appartamento e specie tropicali."
     ]
   }
 });

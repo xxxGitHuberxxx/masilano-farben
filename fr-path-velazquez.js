@@ -48,10 +48,10 @@
   "subtitle": "Scène de cuisine, roi et cour",
   "intro": "Voyage à travers la vie de Diego Velázquez : des scènes de cuisine de Séville jusqu’aux « Las Meninas », en passant par la cour de Madrid et Rome. Ce parcours est plus court que d’autres, car seuls quelques tableaux de Velázquez sont disponibles en reproductions libres de musées. Les images viennent de musées qui partagent librement leurs reproductions.",
   "ending": [
-    "Diego Velázquez meurt à Madrid le 6 août 1660.",
-    "Pendant près de quarante ans, il peint le roi et sa cour."
+    "Diego Velázquez meurt à Madrid en 1660.",
+    "De 1623 jusqu’à sa mort, il peint le roi et sa cour."
   ],
-  "epilogue": "Diego Velázquez meurt à Madrid le 6 août 1660. Le parcours mène des scènes de cuisine de Séville aux « Las Meninas », en passant par la cour et Rome.",
+  "epilogue": "Diego Velázquez meurt à Madrid en 1660. Le parcours mène des scènes de cuisine de Séville aux « Las Meninas », en passant par la cour et Rome.",
   "life": "1599–1660"
 };
   P.stations = Object.assign(P.stations || {}, {
@@ -60,7 +60,7 @@
     "when": "1599–1622",
     "mapLabel": "Séville",
     "intro": [
-      "Diego Velázquez est baptisé à Séville en juin 1599.",
+      "Diego Velázquez naît à Séville en 1599.",
       "Il se forme auprès du peintre Francisco Pacheco et peint des scènes de cuisine avec des gens simples et des objets du quotidien."
     ]
   },
@@ -78,7 +78,7 @@
     "when": "1629–1648",
     "mapLabel": "Madrid",
     "intro": [
-      "En 1629, Velázquez part pour la première fois en Italie et y étudie les grands peintres.",
+      "En 1629, Velázquez part pour la première fois en Italie et y étudie la peinture italienne.",
       "De retour à Madrid, il peint non seulement le roi, mais aussi des personnes qui travaillent à la cour."
     ]
   },
@@ -88,7 +88,7 @@
     "mapLabel": "Rome",
     "intro": [
       "En 1649, Velázquez part une seconde fois en Italie pour acheter des œuvres d’art pour le roi.",
-      "À Rome, il peint des portraits qui font sensation."
+      "À Rome, il peint plusieurs portraits, dont celui du pape Innocent X."
     ]
   },
   "velazquez1": {
@@ -97,7 +97,7 @@
     "mapLabel": "Madrid",
     "intro": [
       "De retour à Madrid, Velázquez peint les enfants du roi.",
-      "En 1656, il peint « Las Meninas », son tableau le plus célèbre."
+      "En 1656, il peint « Las Meninas », où il se montre lui-même au travail à la cour."
     ]
   }
 });
@@ -122,7 +122,7 @@
       "Le jeune roi se tient debout, tout en noir, avec un col blanc rigide et une chaîne d’or.",
       "Velázquez peint Philippe IV de nombreuses fois, presque toute sa vie."
     ],
-    "fact": "1624. Metropolitan Museum of Art, New York."
+    "fact": "probablement 1624. Metropolitan Museum of Art, New York."
   },
   "vzcalabazas": {
     "text": [

@@ -79,10 +79,10 @@
   "subtitle": "Portraits, field work and flocks",
   "intro": "Travel through the life of Jean-François Millet: from his early portraits in Cherbourg and Paris and the field pictures from Barbizon to the landscapes of his late years. Most of the pictures come from museums that share their images freely.",
   "ending": [
-    "Jean-François Millet dies in Barbizon on 20 January 1875.",
-    "His pictures of country life later inspire many painters, among them Vincent van Gogh, who copies many of Millet’s motifs."
+    "Jean-François Millet dies in Barbizon in 1875.",
+    "His pictures of country life later influence other painters, such as the young Vincent van Gogh."
   ],
-  "epilogue": "Jean-François Millet dies in Barbizon on 20 January 1875. The journey leads from the early portraits to the flocks and haystacks of his late years.",
+  "epilogue": "Jean-François Millet dies in Barbizon in 1875. The journey leads from the early portraits to the flocks and haystacks of his late years.",
   "life": "1814–1875"
 };
   EN.stations = Object.assign(EN.stations || {}, {
@@ -91,8 +91,8 @@
     "when": "1814–1848",
     "mapLabel": "Cherbourg",
     "intro": [
-      "Jean-François Millet is born into a farming family on 4 October 1814 in Gruchy near Gréville on the coast of Normandy.",
-      "He learns to paint in Cherbourg, goes to Paris in 1837 to study with Paul Delaroche and first earns his living with portraits."
+      "Jean-François Millet is born in 1814 in Gruchy in Normandy; his father is a wealthy farmer.",
+      "He learns to paint in Cherbourg, goes to Paris in 1837 to study with Paul Delaroche and earns his living with small pictures and portraits."
     ]
   },
   "millet1": {
@@ -100,17 +100,17 @@
     "when": "1849–1862",
     "mapLabel": "Barbizon",
     "intro": [
-      "In 1849 Millet moves with his family to Barbizon on the edge of the forest of Fontainebleau and stays there for the rest of his life.",
-      "Here he paints peasant women, shepherdesses and field workers calmly and seriously, without prettifying them."
+      "In 1849 Millet settles in Barbizon on the edge of the forest of Fontainebleau; he also dies there.",
+      "Here he paints peasant women, shepherdesses and field workers at their work."
     ]
   },
   "mls3": {
-    "place": "Late Years: Vichy, the Auvergne and Barbizon",
+    "place": "Late Years: the Auvergne and Barbizon",
     "when": "1863–1875",
     "mapLabel": "Vichy",
     "intro": [
-      "In the 1860s Millet becomes better known; with his wife he travels to Vichy for several summers and walks into the hills of the Auvergne.",
-      "In his late pictures the sky, light and landscape grow more important, and in 1868 he receives the cross of the Legion of Honour."
+      "Millet’s last ten years are successful; in 1867 the Exposition Universelle in Paris shows a large selection of his works.",
+      "In 1868 he receives the Legion of Honour and now also paints shepherdesses in the Auvergne and haystacks in autumn."
     ]
   }
 });

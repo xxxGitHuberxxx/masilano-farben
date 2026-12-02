@@ -43,10 +43,10 @@
   "subtitle": "Kitchen scene, king and court",
   "intro": "Travel through the life of Diego Velázquez: from the kitchen scenes in Seville through the royal court in Madrid and Rome to “Las Meninas”. This journey is shorter than others, because only a few of Velázquez’s pictures are available as free museum images. The pictures come from museums that share their images freely.",
   "ending": [
-    "Diego Velázquez dies in Madrid on 6 August 1660.",
-    "For almost forty years he paints the king and his court."
+    "Diego Velázquez dies in Madrid in 1660.",
+    "From 1623 until his death he paints the king and his court."
   ],
-  "epilogue": "Diego Velázquez dies in Madrid on 6 August 1660. The journey leads from the kitchen scenes in Seville through the royal court and Rome to “Las Meninas”.",
+  "epilogue": "Diego Velázquez dies in Madrid in 1660. The journey leads from the kitchen scenes in Seville through the royal court and Rome to “Las Meninas”.",
   "life": "1599–1660"
 };
   EN.stations = Object.assign(EN.stations || {}, {
@@ -55,7 +55,7 @@
     "when": "1599–1622",
     "mapLabel": "Seville",
     "intro": [
-      "Diego Velázquez is baptised in Seville in June 1599.",
+      "Diego Velázquez is born in Seville in 1599.",
       "He trains with the painter Francisco Pacheco and paints kitchen scenes with simple people and everyday things."
     ]
   },
@@ -73,7 +73,7 @@
     "when": "1629–1648",
     "mapLabel": "Madrid",
     "intro": [
-      "In 1629 Velázquez travels to Italy for the first time and studies the great painters there.",
+      "In 1629 Velázquez travels to Italy for the first time and studies Italian painting there.",
       "Back in Madrid he paints not only the king but also people who work at the court."
     ]
   },
@@ -83,7 +83,7 @@
     "mapLabel": "Rome",
     "intro": [
       "In 1649 Velázquez travels to Italy a second time to buy works of art for the king.",
-      "In Rome he paints portraits that cause a great stir."
+      "In Rome he paints several portraits, among them Pope Innocent X."
     ]
   },
   "velazquez1": {
@@ -92,7 +92,7 @@
     "mapLabel": "Madrid",
     "intro": [
       "Back in Madrid, Velázquez paints the king’s children.",
-      "In 1656 he paints “Las Meninas”, his most famous picture."
+      "In 1656 he paints “Las Meninas”, in which he shows himself at work at court."
     ]
   }
 });
@@ -116,7 +116,7 @@
       "The young king stands dressed all in black, with a stiff white collar and a gold chain.",
       "Velázquez paints Philip IV many times, for almost his whole life."
     ],
-    "fact": "1624. Metropolitan Museum of Art, New York."
+    "fact": "probably 1624. Metropolitan Museum of Art, New York."
   },
   "vzcalabazas": {
     "text": [

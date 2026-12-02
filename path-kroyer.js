@@ -21,14 +21,6 @@
     "source": "Statens Museum for Kunst, Kopenhagen, KMS1838: https://open.smk.dk/artwork/image/KMS1838, Public Domain (SMK Open, Public Domain Mark 1.0) (gemeinfrei)"
   },
   {
-    "id": "psherring",
-    "title": "Fischer aus Hornbæk beim Heringsfang",
-    "artist": "P.S. Krøyer",
-    "year": "1877",
-    "museum": "Statens Museum for Kunst, Kopenhagen",
-    "source": "Statens Museum for Kunst, Kopenhagen, DEP976: https://open.smk.dk/artwork/image/DEP976, Public Domain (SMK Open, Public Domain Mark 1.0) (gemeinfrei)"
-  },
-  {
     "id": "pssardine",
     "title": "Eine Sardinenfabrik in Concarneau",
     "artist": "P.S. Krøyer",
@@ -244,14 +236,6 @@
             "Krøyer malt ihn auf eine Holztafel."
           ],
           "fact": "1875. Statens Museum for Kunst, Kopenhagen."
-        },
-        {
-          "pid": "psherring",
-          "text": [
-            "Fischer ziehen in einem Boot auf grauem Meer ihre Netze ein, vorn liegt der silberne Fang.",
-            "Krøyer zeigt die Männer bei der Arbeit, ganz nah und ohne Beschönigung."
-          ],
-          "fact": "1877. Statens Museum for Kunst, Kopenhagen."
         }
       ]
     },

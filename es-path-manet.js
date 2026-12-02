@@ -30,10 +30,6 @@
     "title": "Niño con espada",
     "museum": "Metropolitan Museum of Art, Nueva York"
   },
-  "mnespada": {
-    "title": "Mademoiselle V. con traje de espada",
-    "museum": "Metropolitan Museum of Art, Nueva York"
-  },
   "mnmajo": {
     "title": "Joven con traje de majo",
     "museum": "Metropolitan Museum of Art, Nueva York"
@@ -41,10 +37,6 @@
   "mnoysters": {
     "title": "Ostras",
     "museum": "National Gallery of Art, Washington"
-  },
-  "mnfish": {
-    "title": "Peces (bodegón)",
-    "museum": "Art Institute of Chicago"
   },
   "mnpeonies": {
     "title": "Peonías",
@@ -239,7 +231,7 @@
   "intro": "Viaja por la vida de Édouard Manet: de sus primeros cuadros en París y su pasión por España al ferrocarril, el café, el mar y el jardín. Manet pinta a la gente de su tiempo tal como la ve, con fuertes contrastes y mucho negro. Los cuadros de este camino proceden de museos que ofrecen sus imágenes libremente.",
   "ending": [
     "Édouard Manet muere en París el 30 de abril de 1883.",
-    "Hoy sus cuadros de la vida en la ciudad cuelgan en museos de todo el mundo."
+    "Nunca expone con los impresionistas; quiere triunfar en el Salón oficial."
   ],
   "epilogue": "Édouard Manet muere en París el 30 de abril de 1883. El camino lleva de sus primeros cuadros, pasando por España, el mar y la ciudad, a los pequeños bodegones de sus últimos años.",
   "life": "1832–1883"
@@ -260,16 +252,16 @@
     "mapLabel": "París",
     "intro": [
       "Manet ama la pintura española mucho antes de viajar a España. En su taller viste a sus modelos de españoles y toreros.",
-      "En 1863 se casa con la pianista Suzanne Leenhoff."
+      "En 1863 se casa con la profesora de piano Suzanne Leenhoff."
     ]
   },
   "mns3": {
-    "place": "Ostras, peces y flores",
+    "place": "Ostras, flores y frutas",
     "when": "1862–1866",
     "mapLabel": "París",
     "intro": [
       "Junto a grandes cuadros de figuras, Manet pinta una y otra vez bodegones.",
-      "Pinta ostras, peces, flores y frutas con rapidez y pocas pinceladas enérgicas."
+      "Pinta ostras, flores y frutas con pocas pinceladas enérgicas."
     ]
   },
   "mns4": {
@@ -277,8 +269,8 @@
     "when": "1864",
     "mapLabel": "Boulogne",
     "intro": [
-      "En junio de 1864, dos buques de guerra de la guerra civil estadounidense, el «Kearsarge» y el «Alabama», combaten frente a Cherburgo.",
-      "En verano Manet está en Boulogne-sur-Mer y pinta el mar y los barcos."
+      "En 1864 Manet pinta el mar y los barcos del canal de la Mancha, entre ellos el buque de guerra estadounidense «Kearsarge» frente a Boulogne.",
+      "También pinta veleros en un mar tranquilo bajo un cielo amplio."
     ]
   },
   "mns5": {
@@ -286,7 +278,7 @@
     "when": "1865–1867",
     "mapLabel": "Madrid",
     "intro": [
-      "En el verano de 1865 Manet viaja a Madrid. En el Prado ve los cuadros de Velázquez.",
+      "En 1865 Manet viaja a Madrid. En el Prado ve los cuadros de Velázquez.",
       "De vuelta en París pinta grandes figuras solas ante un fondo vacío."
     ]
   },
@@ -340,8 +332,8 @@
     "when": "1878–1879",
     "mapLabel": "París",
     "intro": [
-      "En 1878 Manet se instala en un nuevo taller en la Rue d’Amsterdam.",
-      "Allí posan para él muchos amigos y conocidos, a menudo para un pastel."
+      "En estos años Manet pinta muchos retratos de amigos y conocidos, por ejemplo del escritor George Moore.",
+      "A menudo trabaja en ellos con pastel."
     ]
   },
   "mns12": {
@@ -349,8 +341,8 @@
     "when": "1879–1882",
     "mapLabel": "París",
     "intro": [
-      "A partir de 1879 Manet está a menudo enfermo; le duele la pierna al caminar.",
-      "Pinta cuadros más pequeños y adorna con acuarelas las cartas a sus amigos."
+      "A partir de 1880 la salud de Manet empeora.",
+      "Ahora pinta a menudo cuadros más pequeños, algunos con acuarela sobre papel."
     ]
   },
   "mns13": {
@@ -358,7 +350,7 @@
     "when": "1880",
     "mapLabel": "Bellevue",
     "intro": [
-      "En el verano de 1880 Manet descansa en Bellevue, cerca de París.",
+      "En 1880 Manet pinta en Bellevue, cerca de París.",
       "Allí pinta el jardín, frutas y verduras."
     ]
   },
@@ -367,8 +359,8 @@
     "when": "1881–1883",
     "mapLabel": "París",
     "intro": [
-      "En 1881 Manet recibe la Legión de Honor. En 1882 expone «Un bar en el Folies-Bergère» en el Salón.",
-      "En sus últimos meses pinta sobre todo pequeños cuadros de flores y frutas."
+      "En 1881 Manet recibe una medalla de segunda clase en el Salón, y en 1882 expone allí «Un bar del Folies-Bergère».",
+      "En sus últimos meses pinta también pequeños cuadros de flores y frutas."
     ]
   }
 });
@@ -409,13 +401,6 @@
     ],
     "fact": "1861. Metropolitan Museum of Art, Nueva York."
   },
-  "mnespada": {
-    "text": [
-      "Una joven con traje de torero agita un paño rosa.",
-      "La modelo es Victorine Meurent, a quien Manet pinta a menudo. Al fondo se ve una escena de la plaza de toros."
-    ],
-    "fact": "1862. Metropolitan Museum of Art, Nueva York."
-  },
   "mnmajo": {
     "text": [
       "Un joven con traje español está de pie ante un fondo vacío, con un paño rojo sobre el brazo.",
@@ -429,13 +414,6 @@
       "Las conchas claras brillan sobre el fondo oscuro."
     ],
     "fact": "1862. National Gallery of Art, Washington."
-  },
-  "mnfish": {
-    "text": [
-      "Sobre un mantel blanco hay peces, ostras y un limón; detrás, un caldero de cobre.",
-      "Manet pinta la piel brillante de los peces con unas pocas pinceladas rápidas."
-    ],
-    "fact": "1864. Art Institute of Chicago."
   },
   "mnpeonies": {
     "text": [

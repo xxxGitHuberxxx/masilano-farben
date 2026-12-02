@@ -112,10 +112,6 @@
     "title": "Brisants à Prouts Neck",
     "museum": "Art Institute of Chicago"
   },
-  "hoherring": {
-    "title": "Le Filet à harengs",
-    "museum": "Art Institute of Chicago"
-  },
   "hocampfire": {
     "title": "Feu de camp, Adirondacks",
     "museum": "Art Institute of Chicago"
@@ -173,7 +169,7 @@
   "intro": "Voyage à travers la vie de Winslow Homer : de ses premiers tableaux à New York à un village de pêcheurs en Angleterre, à la côte rocheuse du Maine et aux îles des Caraïbes. Les images viennent de musées qui partagent librement leurs reproductions.",
   "ending": [
     "Winslow Homer meurt dans son atelier de Prouts Neck le 29 septembre 1910.",
-    "Il est aujourd’hui considéré comme l’un des plus grands peintres américains, et ses tableaux de la mer sont exposés dans de nombreux grands musées."
+    "Il peint à l’aquarelle, qu’il pratique sérieusement pour la première fois à Gloucester en 1873, jusqu’à la fin de sa vie."
   ],
   "epilogue": "Winslow Homer meurt à Prouts Neck le 29 septembre 1910. Le parcours mène de New York, par Cullercoats en Angleterre, jusqu’à la côte du Maine et aux Caraïbes.",
   "life": "1836–1910"
@@ -184,8 +180,8 @@
     "when": "1836–1867",
     "mapLabel": "New York",
     "intro": [
-      "Winslow Homer naît à Boston le 24 février 1836 et y apprend, chez un lithographe, à dessiner des images pour l’impression.",
-      "À partir de 1857, il dessine pour des revues comme Harper’s Weekly, s’installe à New York en 1859 et part fin 1866 pour la France, où il reste environ un an."
+      "Winslow Homer naît à Boston en 1836 et y apprend, chez un lithographe, à dessiner des images pour l’impression.",
+      "À partir de 1857, il dessine pour des revues comme Harper’s Weekly, s’installe à New York en 1859 et part fin 1866 pour la France."
     ]
   },
   "hms2": {
@@ -418,13 +414,6 @@
     ],
     "fact": "1883. Art Institute of Chicago."
   },
-  "hoherring": {
-    "text": [
-      "Dans une petite barque, un pêcheur remonte de la mer un filet plein de harengs brillants.",
-      "Son compagnon, peut-être un garçon, décharge la prise."
-    ],
-    "fact": "1885. Art Institute of Chicago."
-  },
   "hocampfire": {
     "text": [
       "Le guide Rufus Wallace est assis près du feu, entre les racines d’une pruche abattue par le vent.",
@@ -458,7 +447,7 @@
       "Pendant une tempête venue du nord-est, une vague puissante frappe les rochers et projette une écume blanche.",
       "Quelques années plus tard, Homer retravaille encore le tableau."
     ],
-    "fact": "1895. Metropolitan Museum of Art, New York."
+    "fact": "1895, retravaillé jusqu’en 1901. Metropolitan Museum of Art, New York."
   },
   "hohut": {
     "text": [

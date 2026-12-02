@@ -44,10 +44,10 @@
   "subtitle": "Faubourgs, forêts et jungles rêvées",
   "intro": "Voyage à travers la vie de Henri Rousseau : des faubourgs de Paris, où il travaille à l’octroi, jusqu’aux jungles qu’il imagine dans ses dernières années. Les images viennent de musées qui partagent librement leurs reproductions.",
   "ending": [
-    "Henri Rousseau meurt à Paris le 2 septembre 1910.",
-    "De jeunes peintres comme Pablo Picasso l’admirent déjà de son vivant, et ses tableaux sont aujourd’hui exposés dans des musées du monde entier."
+    "Henri Rousseau meurt à Paris en 1910.",
+    "De jeunes artistes comme Pablo Picasso l’admirent déjà de son vivant ; en 1908, ils l’honorent par un banquet dans l’atelier de Picasso."
   ],
-  "epilogue": "Henri Rousseau meurt à Paris le 2 septembre 1910. Le parcours mène des faubourgs de la ville aux jungles rêvées de ses dernières années.",
+  "epilogue": "Henri Rousseau meurt à Paris en 1910. Le parcours mène des faubourgs de la ville aux jungles rêvées de ses dernières années.",
   "life": "1844–1910"
 };
   P.stations = Object.assign(P.stations || {}, {
@@ -56,8 +56,8 @@
     "when": "1844–1905",
     "mapLabel": "Paris",
     "intro": [
-      "Henri Rousseau naît le 21 mai 1844 à Laval, dans l’ouest de la France, et travaille à partir de 1871 dans un poste de l’octroi aux portes de Paris.",
-      "Il apprend seul à peindre, expose à partir de 1886 au Salon des indépendants et, dès 1893, ne fait plus que peindre."
+      "Henri Rousseau naît en 1844 à Laval, dans l’ouest de la France, et travaille à partir de 1871 dans un poste de l’octroi aux portes de Paris.",
+      "Il apprend seul à peindre, expose à partir de 1886 au Salon des indépendants et, après avoir quitté l’octroi en 1885, se consacre à la peinture."
     ]
   },
   "rss2": {
@@ -66,7 +66,7 @@
     "mapLabel": "Paris",
     "intro": [
       "Dans ses dernières années, Rousseau peint de grandes jungles, alors qu’il n’a jamais quitté la France.",
-      "Il étudie les plantes dans les serres du Jardin des plantes à Paris et dans des livres illustrés."
+      "Les plantes, il les a vues au Jardin des plantes à Paris, plantes d’intérieur comme espèces tropicales."
     ]
   }
 });

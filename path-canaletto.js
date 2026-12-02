@@ -8,7 +8,7 @@
     "id": "caspiazza",
     "title": "Der Markusplatz",
     "artist": "Giovanni Antonio Canal (Canaletto)",
-    "year": "um 1727–1729",
+    "year": "Ende der 1720er Jahre",
     "museum": "Metropolitan Museum of Art, New York",
     "source": "Metropolitan Museum of Art, 1988.162: https://www.metmuseum.org/art/collection/search/435839, CC0 (gemeinfrei)"
   },
@@ -144,10 +144,10 @@
   "cover": "camolo",
   "intro": "Reise mit Canaletto durch sein Leben: von den Plätzen und Kanälen Venedigs über Padua bis an die Themse in London. Die meisten Bilder stammen aus Museen, die ihre Aufnahmen frei zur Verfügung stellen.",
   "ending": [
-    "Canaletto stirbt am 19. April 1768 in Venedig.",
-    "Seine Ansichten prägen bis heute das Bild, das man sich vom Venedig und vom London des 18. Jahrhunderts macht."
+    "Canaletto stirbt 1768 in Venedig.",
+    "Berühmt ist er für seine genauen Ansichten Venedigs, die «Veduten»."
   ],
-  "epilogue": "Canaletto stirbt am 19. April 1768 in Venedig. Der Weg führt von den Plätzen Venedigs bis an die Themse und zurück.",
+  "epilogue": "Canaletto stirbt 1768 in Venedig. Der Weg führt von den Plätzen Venedigs bis an die Themse und zurück.",
   "map": {
     "viewBox": "0 0 240 160",
     "lands": [
@@ -166,8 +166,8 @@
       },
       "mapLabel": "Venedig",
       "intro": [
-        "Giovanni Antonio Canal wird am 18. Oktober 1697 in Venedig geboren; sein Vater malt Kulissen für das Theater, und der Sohn hilft ihm zuerst dabei.",
-        "Um 1720 beginnt er, Ansichten seiner Stadt zu malen, die er Reisenden aus ganz Europa verkauft."
+        "Giovanni Antonio Canal wird 1697 in Venedig geboren; sein Vater malt Kulissen für das Theater.",
+        "Er malt Ansichten seiner Stadt, zuerst für Auftraggeber in Venedig, dann auch für Reisende."
       ],
       "works": [
         {
@@ -176,7 +176,7 @@
             "Der weite Markusplatz öffnet sich bis zur Basilika, rechts ragt der hohe Glockenturm in den Himmel.",
             "Auf dem Platz gehen Spaziergänger, unter den Arkaden hängen Sonnensegel."
           ],
-          "fact": "um 1727–1729. Metropolitan Museum of Art, New York."
+          "fact": "Ende der 1720er Jahre. Metropolitan Museum of Art, New York."
         },
         {
           "pid": "canaletto",
@@ -222,8 +222,8 @@
       },
       "mapLabel": "Padua",
       "intro": [
-        "Um 1740 kommen weniger Reisende nach Venedig; Canaletto zeichnet und malt nun auch auf dem Festland, etwa in Padua.",
-        "In diesen Jahren entstehen auch seine Radierungen und grosse Ansichten des Markusplatzes."
+        "Um 1741 malt Canaletto auch auf dem Festland, etwa in Padua.",
+        "In Venedig malt er wieder den Markusplatz und die Einfahrt in den Canal Grande."
       ],
       "works": [
         {
@@ -262,8 +262,8 @@
       },
       "mapLabel": "London",
       "intro": [
-        "1746 reist Canaletto nach London, wo viele seiner Käufer leben, und bleibt mit einer kurzen Unterbrechung fast zehn Jahre in England.",
-        "Er malt die Themse, die neue Westminster Bridge und Landsitze; um 1755 kehrt er nach Venedig zurück."
+        "Canaletto ist bei englischen Sammlern sehr beliebt; zwischen 1746 und 1756 ist er immer wieder in England.",
+        "Er malt die Themse, Brücken, Kirchen und Landsitze wie Warwick Castle, dazu erfundene Landschaften."
       ],
       "works": [
         {

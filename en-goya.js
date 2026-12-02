@@ -103,10 +103,10 @@
   "subtitle": "Designs, children and portraits from Spain",
   "intro": "Travel through the life of Francisco de Goya: from cheerful tapestry designs and portraits for the nobility and the court to the war years in Madrid. This journey is shorter than others, because only a few of Goya’s pictures are available as free museum images. The pictures come from museums that share their images freely.",
   "ending": [
-    "Francisco de Goya dies in Bordeaux on 16 April 1828.",
+    "Francisco de Goya dies in Bordeaux in 1828.",
     "His portraits show the people of his time, from children to generals."
   ],
-  "epilogue": "Francisco de Goya dies in Bordeaux on 16 April 1828. The journey leads from the tapestry designs through the portraits for the nobility and the court to his late years.",
+  "epilogue": "Francisco de Goya dies in Bordeaux in 1828. The journey leads from the tapestry designs through the portraits for the nobility and the court to his late years.",
   "life": "1746–1828"
 };
   EN.stations = Object.assign(EN.stations || {}, {
@@ -115,7 +115,7 @@
     "when": "1746–1787",
     "mapLabel": "Madrid",
     "intro": [
-      "Francisco de Goya is born on 30 March 1746 in Fuendetodos near Saragossa.",
+      "Francisco de Goya is born in 1746 in Fuendetodos near Saragossa.",
       "From 1775 he paints designs in Madrid for the royal tapestry factory: cheerful scenes from everyday life."
     ]
   },
@@ -133,7 +133,7 @@
     "when": "1789–1799",
     "mapLabel": "Cádiz",
     "intro": [
-      "In 1789 Goya becomes court painter. In 1792 he falls seriously ill and recovers in Cádiz in the house of his friend Sebastián Martínez.",
+      "In 1792 Goya falls seriously ill.",
       "After the illness he is deaf."
     ]
   },
@@ -142,7 +142,7 @@
     "when": "1800–1805",
     "mapLabel": "Madrid",
     "intro": [
-      "In 1799 Goya becomes first court painter. He is now the most sought-after portrait painter in Spain.",
+      "In 1799 Goya becomes first court painter.",
       "He paints officials, officers, merchants and their wives."
     ]
   },
@@ -151,8 +151,8 @@
     "when": "1806–1812",
     "mapLabel": "Madrid",
     "intro": [
-      "In 1808 French troops invade Spain. The war lasts until 1814.",
-      "Goya stays in Madrid and goes on painting portraits, including children."
+      "Goya witnesses the atrocities of the Peninsular War and later records them in pictures.",
+      "In these years he goes on painting portraits, including children."
     ]
   },
   "gys6": {
@@ -160,7 +160,7 @@
     "when": "1814–1828",
     "mapLabel": "Madrid · Bordeaux",
     "intro": [
-      "In 1819 Goya buys a country house near Madrid, the “Quinta del Sordo”.",
+      "Goya decorates the walls of his own house with the so-called “black” paintings.",
       "In 1824 he moves to Bordeaux in France."
     ]
   }
@@ -281,7 +281,7 @@
   "gymaiquez": {
     "text": [
       "The actor Isidoro Máiquez looks at us with an alert gaze.",
-      "He is one of the most famous actors in Spain."
+      "In 1802 he has immediate success with Shakespeare’s “Othello”."
     ],
     "fact": "c. 1807. Art Institute of Chicago."
   },

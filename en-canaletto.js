@@ -75,10 +75,10 @@
   "subtitle": "Squares, canals and the Thames",
   "intro": "Travel through the life of Canaletto: from the squares and canals of Venice and Padua to the Thames in London. Most of the pictures come from museums that share their images freely.",
   "ending": [
-    "Canaletto dies in Venice on 19 April 1768.",
-    "His views still shape the picture people have of eighteenth-century Venice and London."
+    "Canaletto dies in Venice in 1768.",
+    "He is famed for his precise views of Venice, the “vedute”."
   ],
-  "epilogue": "Canaletto dies in Venice on 19 April 1768. The journey leads from the squares of Venice to the Thames and back.",
+  "epilogue": "Canaletto dies in Venice in 1768. The journey leads from the squares of Venice to the Thames and back.",
   "life": "1697–1768"
 };
   EN.stations = Object.assign(EN.stations || {}, {
@@ -87,8 +87,8 @@
     "when": "1697–1739",
     "mapLabel": "Venice",
     "intro": [
-      "Giovanni Antonio Canal is born in Venice on 18 October 1697; his father paints scenery for the theatre, and at first the son helps him.",
-      "Around 1720 he begins to paint views of his city, which he sells to travellers from all over Europe."
+      "Giovanni Antonio Canal is born in Venice in 1697; his father paints scenery for the theatre.",
+      "He paints views of his city, first for patrons in Venice, then also for travellers."
     ]
   },
   "cas2": {
@@ -96,8 +96,8 @@
     "when": "1740–1745",
     "mapLabel": "Padua",
     "intro": [
-      "Around 1740 fewer travellers come to Venice; Canaletto now also draws and paints on the mainland, for example in Padua.",
-      "In these years he also makes his etchings and large views of Saint Mark’s Square."
+      "Around 1741 Canaletto also paints on the mainland, for example in Padua.",
+      "In Venice he paints St Mark’s Square and the entrance to the Grand Canal again."
     ]
   },
   "cas3": {
@@ -105,8 +105,8 @@
     "when": "1746–1768",
     "mapLabel": "London",
     "intro": [
-      "In 1746 Canaletto travels to London, where many of his buyers live, and with one short break stays in England for almost ten years.",
-      "He paints the Thames, the new Westminster Bridge and country houses; around 1755 he returns to Venice."
+      "Canaletto is much favoured by English collectors; between 1746 and 1756 he is in England again and again.",
+      "He paints the Thames, bridges, churches and country houses such as Warwick Castle, as well as imaginary landscapes."
     ]
   }
 });
@@ -116,7 +116,7 @@
       "The wide Piazza San Marco opens up towards the basilica, with the tall bell tower rising into the sky on the right.",
       "People stroll across the square, and awnings hang under the arcades."
     ],
-    "fact": "c. 1727–1729. Metropolitan Museum of Art, New York."
+    "fact": "late 1720s. Metropolitan Museum of Art, New York."
   },
   "canaletto": {
     "text": [

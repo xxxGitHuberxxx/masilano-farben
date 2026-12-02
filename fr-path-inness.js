@@ -64,10 +64,6 @@
     "title": "Colline à Étretat",
     "museum": "National Gallery of Art, Washington"
   },
-  "infleecy": {
-    "title": "Nuages floconneux",
-    "museum": "Musée d’art de Cleveland"
-  },
   "insisters": {
     "title": "Les sœurs",
     "museum": "Art Institute of Chicago"
@@ -248,13 +244,6 @@
       "Étretat se trouve sur la côte normande ; en 1879, le tableau est vendu aux enchères à New York sous le titre « Etretat, Coast of France »."
     ],
     "fact": "1876. National Gallery of Art, Washington."
-  },
-  "infleecy": {
-    "text": [
-      "Un chemin de campagne s’enfonce au loin entre des pierres et des arbres ; au-dessus passent des nuages blancs et gris.",
-      "Inness signe le tableau sobrement : « G. Inness / 81 »."
-    ],
-    "fact": "1881. Musée d’art de Cleveland."
   },
   "insisters": {
     "text": [

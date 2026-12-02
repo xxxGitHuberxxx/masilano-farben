@@ -71,8 +71,8 @@
   "subtitle": "Women, children and the theatre",
   "intro": "Travel through the life of Mary Cassatt: from Seville and the boxes of the Paris theatres and the Impressionist exhibitions to her pictures of mothers and children. The pictures come from museums that share their images freely.",
   "ending": [
-    "Mary Cassatt dies on 14 June 1926 at her country house of Beaufresne near Paris.",
-    "She helps American collectors buy Impressionist pictures that today hang in many museums in the USA."
+    "Mary Cassatt dies on 14 June 1926 at her country house of Beaufresne.",
+    "She helps American friends such as the Havemeyers build their art collections; much of it is now in the Metropolitan Museum."
   ],
   "epilogue": "Mary Cassatt dies at Beaufresne on 14 June 1926. The journey leads from Seville and the Paris theatres to the pictures of mothers and children.",
   "life": "1844–1926"
@@ -92,8 +92,8 @@
     "when": "1881–1889",
     "mapLabel": "Paris",
     "intro": [
-      "Cassatt lives in Paris with her parents and her sister Lydia and paints women and children from her circle.",
-      "She often works in pastel because it lets her draw quickly and in strong colours."
+      "Since 1877 her parents and her sister Lydia have lived with her in Paris, and she paints women and children from her circle.",
+      "She often works in pastel; small children who will not keep still are a special challenge for her."
     ]
   },
   "cassatt1": {
@@ -101,8 +101,8 @@
     "when": "1890–1926",
     "mapLabel": "Beaufresne",
     "intro": [
-      "After a large exhibition of Japanese prints in Paris in 1890, Cassatt’s pictures become clearer and flatter.",
-      "In 1894 she buys the country house of Beaufresne north of Paris; around 1914 she has to give up painting because of her eyes."
+      "In 1890 Cassatt visits a large exhibition of Japanese prints in Paris with Degas and takes some of what she sees into her own pictures.",
+      "Later she buys the country house of Beaufresne north of Paris; in 1914 she has to give up painting because of her eyes."
     ]
   }
 });

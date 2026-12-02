@@ -64,10 +64,6 @@
     "title": "Collina a Étretat",
     "museum": "National Gallery of Art, Washington"
   },
-  "infleecy": {
-    "title": "Nuvole a pecorelle",
-    "museum": "Cleveland Museum of Art"
-  },
   "insisters": {
     "title": "Le sorelle",
     "museum": "Art Institute of Chicago"
@@ -248,13 +244,6 @@
       "Étretat si trova sulla costa della Normandia; nel 1879 il quadro viene venduto all’asta a New York come «Etretat, Coast of France»."
     ],
     "fact": "1876. National Gallery of Art, Washington."
-  },
-  "infleecy": {
-    "text": [
-      "Un sentiero di campagna si perde in lontananza tra pietre e alberi; sopra passano nuvole bianche e grigie.",
-      "Inness firma il quadro in modo conciso: «G. Inness / 81»."
-    ],
-    "fact": "1881. Cleveland Museum of Art."
   },
   "insisters": {
     "text": [

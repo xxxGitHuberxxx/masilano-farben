@@ -112,10 +112,6 @@
     "title": "Rompientes en Prouts Neck",
     "museum": "Art Institute of Chicago"
   },
-  "hoherring": {
-    "title": "La red de arenques",
-    "museum": "Art Institute of Chicago"
-  },
   "hocampfire": {
     "title": "Fogata, Adirondacks",
     "museum": "Art Institute of Chicago"
@@ -173,7 +169,7 @@
   "intro": "Viaja por la vida de Winslow Homer: de sus primeros cuadros en Nueva York a un pueblo de pescadores en Inglaterra, la costa rocosa de Maine y las islas del Caribe. Los cuadros proceden de museos que ofrecen sus imágenes libremente.",
   "ending": [
     "Winslow Homer muere en su estudio de Prouts Neck el 29 de septiembre de 1910.",
-    "Hoy se le considera uno de los pintores más importantes de Estados Unidos, y sus cuadros del mar cuelgan en muchos grandes museos."
+    "Sigue pintando con acuarela, que empieza a usar en serio en Gloucester en 1873, hasta el final de su vida."
   ],
   "epilogue": "Winslow Homer muere en Prouts Neck el 29 de septiembre de 1910. El camino lleva de Nueva York, pasando por Cullercoats en Inglaterra, a la costa de Maine y al Caribe.",
   "life": "1836–1910"
@@ -184,8 +180,8 @@
     "when": "1836–1867",
     "mapLabel": "Nueva York",
     "intro": [
-      "Winslow Homer nace en Boston el 24 de febrero de 1836 y allí aprende con un litógrafo a dibujar imágenes para la imprenta.",
-      "Desde 1857 dibuja para revistas como Harper’s Weekly, en 1859 se traslada a Nueva York y a finales de 1866 viaja a Francia durante cerca de un año."
+      "Winslow Homer nace en Boston en 1836 y allí aprende con un litógrafo a dibujar imágenes para la imprenta.",
+      "Desde 1857 dibuja para revistas como Harper’s Weekly, en 1859 se traslada a Nueva York y a finales de 1866 viaja a Francia."
     ]
   },
   "hms2": {
@@ -418,13 +414,6 @@
     ],
     "fact": "1883. Art Institute of Chicago."
   },
-  "hoherring": {
-    "text": [
-      "En una pequeña barca, un pescador saca del mar una red llena de arenques brillantes.",
-      "Su compañero, quizá un muchacho, descarga la pesca."
-    ],
-    "fact": "1885. Art Institute of Chicago."
-  },
   "hocampfire": {
     "text": [
       "El guía Rufus Wallace está sentado junto a la fogata entre las raíces de un tsuga caído.",
@@ -458,7 +447,7 @@
       "En un temporal del nordeste una ola enorme golpea las rocas y levanta espuma blanca.",
       "Unos años después Homer vuelve a trabajar en el cuadro."
     ],
-    "fact": "1895. Metropolitan Museum of Art, Nueva York."
+    "fact": "1895, retocado hasta 1901. Metropolitan Museum of Art, Nueva York."
   },
   "hohut": {
     "text": [

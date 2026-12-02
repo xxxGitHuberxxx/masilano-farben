@@ -30,10 +30,6 @@
     "title": "L’Enfant à l’épée",
     "museum": "Metropolitan Museum of Art, New York"
   },
-  "mnespada": {
-    "title": "Mademoiselle V. en costume d’espada",
-    "museum": "Metropolitan Museum of Art, New York"
-  },
   "mnmajo": {
     "title": "Jeune homme en costume de majo",
     "museum": "Metropolitan Museum of Art, New York"
@@ -41,10 +37,6 @@
   "mnoysters": {
     "title": "Huîtres",
     "museum": "National Gallery of Art, Washington"
-  },
-  "mnfish": {
-    "title": "Poissons (nature morte)",
-    "museum": "Art Institute of Chicago"
   },
   "mnpeonies": {
     "title": "Pivoines",
@@ -239,7 +231,7 @@
   "intro": "Voyage à travers la vie d’Édouard Manet : de ses premiers tableaux à Paris et de sa passion pour l’Espagne jusqu’au chemin de fer, au café, à la mer et au jardin. Manet peint les gens de son temps tels qu’il les voit, avec de forts contrastes et beaucoup de noir. Les images de ce parcours viennent de musées qui partagent librement leurs reproductions.",
   "ending": [
     "Édouard Manet meurt à Paris le 30 avril 1883.",
-    "Aujourd’hui, ses tableaux de la vie urbaine sont exposés dans des musées du monde entier."
+    "Il n’expose jamais avec les impressionnistes ; il veut s’imposer au Salon officiel."
   ],
   "epilogue": "Édouard Manet meurt à Paris le 30 avril 1883. Le parcours mène de ses premiers tableaux, en passant par l’Espagne, la mer et la ville, aux petites natures mortes de ses dernières années.",
   "life": "1832–1883"
@@ -260,16 +252,16 @@
     "mapLabel": "Paris",
     "intro": [
       "Manet aime la peinture espagnole bien avant de se rendre lui-même en Espagne. Dans son atelier, il habille ses modèles en Espagnols et en toreros.",
-      "En 1863, il épouse la pianiste Suzanne Leenhoff."
+      "En 1863, il épouse la professeure de piano Suzanne Leenhoff."
     ]
   },
   "mns3": {
-    "place": "Huîtres, poissons et fleurs",
+    "place": "Huîtres, fleurs et fruits",
     "when": "1862–1866",
     "mapLabel": "Paris",
     "intro": [
       "À côté de grands tableaux de figures, Manet peint sans cesse des natures mortes.",
-      "Il peint huîtres, poissons, fleurs et fruits rapidement, en quelques touches vigoureuses."
+      "Il peint huîtres, fleurs et fruits en quelques touches vigoureuses."
     ]
   },
   "mns4": {
@@ -277,8 +269,8 @@
     "when": "1864",
     "mapLabel": "Boulogne",
     "intro": [
-      "En juin 1864, deux navires de guerre de la guerre de Sécession, le « Kearsarge » et l’« Alabama », s’affrontent au large de Cherbourg.",
-      "L’été, Manet est à Boulogne-sur-Mer et peint la mer et les bateaux."
+      "En 1864, Manet peint la mer et les navires de la Manche, parmi lesquels le navire de guerre américain « Kearsarge » au large de Boulogne.",
+      "Il peint aussi des voiliers sur une mer calme, sous un ciel immense."
     ]
   },
   "mns5": {
@@ -286,7 +278,7 @@
     "when": "1865–1867",
     "mapLabel": "Madrid",
     "intro": [
-      "À l’été 1865, Manet se rend à Madrid. Au Prado, il découvre les tableaux de Velázquez.",
+      "En 1865, Manet se rend à Madrid. Au Prado, il découvre les tableaux de Velázquez.",
       "De retour à Paris, il peint de grandes figures isolées sur un fond vide."
     ]
   },
@@ -340,8 +332,8 @@
     "when": "1878–1879",
     "mapLabel": "Paris",
     "intro": [
-      "En 1878, Manet s’installe dans un nouvel atelier rue d’Amsterdam.",
-      "De nombreux amis et connaissances y posent pour lui, souvent pour un pastel."
+      "Ces années-là, Manet peint de nombreux portraits d’amis et de connaissances, par exemple de l’écrivain George Moore.",
+      "Il les exécute souvent au pastel."
     ]
   },
   "mns12": {
@@ -349,8 +341,8 @@
     "when": "1879–1882",
     "mapLabel": "Paris",
     "intro": [
-      "À partir de 1879, Manet est souvent malade ; sa jambe le fait souffrir quand il marche.",
-      "Il peint des tableaux plus petits et décore à l’aquarelle ses lettres à ses amis."
+      "À partir de 1880, la santé de Manet se dégrade.",
+      "Il peint désormais souvent de plus petits tableaux, certains à l’aquarelle sur papier."
     ]
   },
   "mns13": {
@@ -358,7 +350,7 @@
     "when": "1880",
     "mapLabel": "Bellevue",
     "intro": [
-      "À l’été 1880, Manet se repose à Bellevue, près de Paris.",
+      "En 1880, Manet peint à Bellevue, près de Paris.",
       "Il y peint le jardin, des fruits et des légumes."
     ]
   },
@@ -367,8 +359,8 @@
     "when": "1881–1883",
     "mapLabel": "Paris",
     "intro": [
-      "En 1881, Manet reçoit la Légion d’honneur. En 1882, il expose « Un bar aux Folies-Bergère » au Salon.",
-      "Dans ses derniers mois, il peint surtout de petits tableaux de fleurs et de fruits."
+      "En 1881, Manet reçoit une médaille de deuxième classe au Salon, et en 1882 il y expose « Un bar aux Folies-Bergère ».",
+      "Dans ses derniers mois, il peint aussi de petits tableaux de fleurs et de fruits."
     ]
   }
 });
@@ -409,13 +401,6 @@
     ],
     "fact": "1861. Metropolitan Museum of Art, New York."
   },
-  "mnespada": {
-    "text": [
-      "Une jeune femme en costume de torero agite une étoffe rose.",
-      "Le modèle est Victorine Meurent, que Manet peint souvent. Au fond, on voit une scène d’arène."
-    ],
-    "fact": "1862. Metropolitan Museum of Art, New York."
-  },
   "mnmajo": {
     "text": [
       "Un jeune homme en costume espagnol se tient devant un fond uni, une étoffe rouge sur le bras.",
@@ -429,13 +414,6 @@
       "Les coquilles claires brillent sur le fond sombre."
     ],
     "fact": "1862. National Gallery of Art, Washington."
-  },
-  "mnfish": {
-    "text": [
-      "Sur une nappe blanche reposent des poissons, des huîtres et un citron, avec un chaudron de cuivre derrière.",
-      "Manet peint la peau brillante des poissons en quelques touches rapides."
-    ],
-    "fact": "1864. Art Institute of Chicago."
   },
   "mnpeonies": {
     "text": [

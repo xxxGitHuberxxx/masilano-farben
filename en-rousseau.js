@@ -39,10 +39,10 @@
   "subtitle": "Suburbs, woods and imagined jungles",
   "intro": "Travel through the life of Henri Rousseau: from the outskirts of Paris, where he works as a customs officer, to the jungles he imagines in his last years. The pictures come from museums that share their images freely.",
   "ending": [
-    "Henri Rousseau dies in Paris on 2 September 1910.",
-    "Young painters such as Pablo Picasso already admire him in his lifetime, and today his pictures hang in museums all over the world."
+    "Henri Rousseau dies in Paris in 1910.",
+    "Young artists such as Pablo Picasso already admire him in his lifetime; in 1908 they honour him with a banquet in Picasso’s studio."
   ],
-  "epilogue": "Henri Rousseau dies in Paris on 2 September 1910. The journey leads from the outskirts of the city to the imagined jungles of his last years.",
+  "epilogue": "Henri Rousseau dies in Paris in 1910. The journey leads from the outskirts of the city to the imagined jungles of his last years.",
   "life": "1844–1910"
 };
   EN.stations = Object.assign(EN.stations || {}, {
@@ -51,8 +51,8 @@
     "when": "1844–1905",
     "mapLabel": "Paris",
     "intro": [
-      "Henri Rousseau is born on 21 May 1844 in Laval in western France, and from 1871 he works at a customs post on the edge of Paris.",
-      "He teaches himself to paint, exhibits at the Salon des Indépendants from 1886, and from 1893 does nothing but paint."
+      "Henri Rousseau is born in 1844 in Laval in western France, and from 1871 he works at a customs post on the edge of Paris.",
+      "He teaches himself to paint, exhibits at the Salon des Indépendants from 1886, and after leaving the customs service in 1885 devotes himself to painting."
     ]
   },
   "rss2": {
@@ -61,7 +61,7 @@
     "mapLabel": "Paris",
     "intro": [
       "In his last years Rousseau paints large jungle pictures, although he has never left France.",
-      "He studies the plants in the hothouses of the Jardin des Plantes in Paris and in illustrated books."
+      "He has seen the plants at the Jardin des Plantes in Paris, house plants as well as tropical species."
     ]
   }
 });

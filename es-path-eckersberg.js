@@ -295,7 +295,7 @@
       "La vista va desde el Trastevere, sobre el Tíber, hasta el redondo Castel Sant’Angelo.",
       "Las casas bordean la orilla y hay barcas en el agua."
     ],
-    "fact": "hacia 1815. Statens Museum for Kunst, Copenhague."
+    "fact": "1815. Statens Museum for Kunst, Copenhague."
   },
   "ewcolosseum": {
     "text": [

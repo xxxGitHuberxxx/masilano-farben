@@ -187,7 +187,7 @@
     "mapLabel": "Yellowstone",
     "intro": [
       "En 1871 Moran viaja con la expedición del geólogo Ferdinand Hayden a la región de Yellowstone.",
-      "Sus bocetos y las fotografías de William Henry Jackson contribuyen a que el Congreso convierta Yellowstone en 1872 en el primer parque nacional."
+      "En 1872 Yellowstone se convierte en el primer parque nacional, y el Congreso compra el gran cuadro de Moran del cañón del Yellowstone."
     ]
   },
   "tms3": {
@@ -213,7 +213,7 @@
     "when": "1882–1891",
     "mapLabel": "East Hampton",
     "intro": [
-      "En 1883 Moran viaja a Cuba y México, y desde 1884 tiene una casa con estudio en East Hampton, en Long Island.",
+      "En 1883 Moran viaja a Cuba y México; más tarde tiene una casa con estudio en East Hampton, en Long Island.",
       "En 1886 va por primera vez a Venecia, que después pinta una y otra vez."
     ]
   },
@@ -222,7 +222,7 @@
     "when": "1892–1901",
     "mapLabel": "Yellowstone",
     "intro": [
-      "En 1892 Moran vuelve a Yellowstone con el fotógrafo William Henry Jackson y dibuja de nuevo el cañón del Yellowstone.",
+      "En 1892 Moran vuelve a Yellowstone y dibuja de nuevo el cañón del Yellowstone.",
       "Ese mismo año pinta también en Colorado y Utah."
     ]
   },
@@ -231,7 +231,7 @@
     "when": "1900–1926",
     "mapLabel": "Arizona",
     "intro": [
-      "Incluso de mayor Moran sigue viajando, sobre todo al Gran Cañón, en Arizona.",
+      "Incluso de mayor Moran sigue viajando, entre otros lugares al Gran Cañón, en Arizona, y a México.",
       "Pinta hasta una edad avanzada y muere en 1926 en Santa Bárbara, California."
     ]
   }

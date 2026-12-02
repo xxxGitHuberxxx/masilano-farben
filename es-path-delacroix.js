@@ -116,10 +116,6 @@
   "dcboats": {
     "title": "Dos barcos en el puerto de Dieppe",
     "museum": "Museo de Arte de Cleveland"
-  },
-  "dcturkish": {
-    "title": "Figura con traje turco",
-    "museum": "Museo de Arte de Cleveland"
   }
 });
   P.paths = P.paths || {};
@@ -130,7 +126,7 @@
   "intro": "Viaja por la vida de Eugène Delacroix: de sus primeros dibujos en París y el viaje a Marruecos y España a los jardines de Nohant y el mar de Dieppe. Los cuadros proceden de museos que ofrecen sus imágenes libremente.",
   "ending": [
     "Eugène Delacroix muere en París el 13 de agosto de 1863.",
-    "Sus colores luminosos entusiasman más tarde a muchos pintores, de los impresionistas a Van Gogh."
+    "Escribe mucho sobre arte, en su diario y en revistas."
   ],
   "epilogue": "Eugène Delacroix muere en París el 13 de agosto de 1863. El camino lleva de París, pasando por Marruecos y España, a Nohant y al mar.",
   "life": "1798–1863"
@@ -142,7 +138,7 @@
     "mapLabel": "París",
     "intro": [
       "Eugène Delacroix nace el 26 de abril de 1798 en Charenton-Saint-Maurice, cerca de París.",
-      "Desde 1815 aprende con el pintor Pierre-Narcisse Guérin y dibuja personas, caballos y escenas cotidianas."
+      "Se forma con el pintor Pierre-Narcisse Guérin y dibuja personas, caballos y escenas de la vida cotidiana."
     ]
   },
   "delacroix1": {
@@ -150,8 +146,8 @@
     "when": "1825–1831",
     "mapLabel": "París",
     "intro": [
-      "En 1825 Delacroix viaja a Inglaterra y admira los paisajes de John Constable.",
-      "Pinta escenas de libros y obras de teatro y se convierte en el pintor más importante del Romanticismo francés."
+      "En 1825 Delacroix viaja a Inglaterra; admira la pintura inglesa.",
+      "Pinta escenas de libros, por ejemplo de Shakespeare, Byron y Walter Scott, y en 1830 un cuadro sobre la revolución de París."
     ]
   },
   "dcs3": {
@@ -159,8 +155,8 @@
     "when": "1832",
     "mapLabel": "Tánger",
     "intro": [
-      "En 1832 Delacroix acompaña a una embajada francesa a Marruecos y visita Andalucía a la vuelta.",
-      "En pequeños cuadernos recoge personas, vestidos, caballos y casas en acuarelas rápidas."
+      "En 1832 Delacroix viaja a Marruecos y al sur de España.",
+      "Recoge personas, vestidos, caballos y casas en acuarelas rápidas."
     ]
   },
   "dcs4": {
@@ -169,7 +165,7 @@
     "mapLabel": "París",
     "intro": [
       "De vuelta en París, Delacroix pinta grandes murales para palacios e iglesias.",
-      "Además hace retratos de parientes y amigos y cuadros basados en sus recuerdos del norte de África."
+      "Junto a ellos surgen retratos y cuadros con motivos del norte de África."
     ]
   },
   "dcs5": {
@@ -177,7 +173,7 @@
     "when": "1842–1849",
     "mapLabel": "Nohant",
     "intro": [
-      "Desde 1842 Delacroix es a menudo huésped de la escritora George Sand en Nohant, donde vive también el compositor Frédéric Chopin.",
+      "En la década de 1840 Delacroix pasa varios veranos como invitado de la escritora George Sand en Nohant, donde también trabaja el compositor Frédéric Chopin.",
       "En el campo pinta jardines, bosques y grandes cuadros de flores."
     ]
   },
@@ -186,7 +182,7 @@
     "when": "1850–1863",
     "mapLabel": "Dieppe",
     "intro": [
-      "En los años 1850 Delacroix pasa varios veranos en Dieppe, junto al canal de la Mancha, y pinta allí el mar y el cielo.",
+      "En la década de 1850 Delacroix pinta el cielo y el mar, también en Dieppe, junto al canal de la Mancha.",
       "En 1857 entra en la Academia de Bellas Artes."
     ]
   }
@@ -196,14 +192,14 @@
   "dctroupe": {
     "text": [
       "Una compañía de actores recorre el camino con un carro muy cargado.",
-      "El joven Delacroix dibuja las figuras con humor y colores delicados."
+      "El joven Delacroix dibuja las figuras con pluma y delicada acuarela."
     ],
     "fact": "1818. Metropolitan Museum of Art, Nueva York."
   },
   "dchorse": {
     "text": [
       "Un caballo castaño rojizo está atado a un poste en una amplia llanura.",
-      "Los caballos son uno de los temas preferidos de Delacroix durante toda su vida."
+      "Delacroix pinta el caballo hacia 1820 al óleo sobre lienzo."
     ],
     "fact": "hacia 1820. National Gallery of Art, Washington."
   },
@@ -251,7 +247,7 @@
   },
   "dcsaada": {
     "text": [
-      "Saada está sentada con un espléndido vestido verde y dorado, y detrás está su hija Préciada.",
+      "Saada está sentada con un vestido verde y dorado, y detrás está su hija Préciada.",
       "Abraham Ben-Chimol es el intérprete de la embajada francesa en Tánger."
     ],
     "fact": "1832. Metropolitan Museum of Art, Nueva York."
@@ -381,13 +377,6 @@
       "Delacroix los dibuja a lápiz, con trazos ligeros y unos toques de color."
     ],
     "fact": "1854. Museo de Arte de Cleveland."
-  },
-  "dcturkish": {
-    "text": [
-      "Una figura con chaqueta amarilla y amplias ropas rojas y negras se ve en parte de espaldas.",
-      "La cabeza solo está esbozada, porque el cuadro es un rápido boceto al óleo."
-    ],
-    "fact": "hacia 1856–1863. Museo de Arte de Cleveland."
   }
 };
   for (var k in add) if (Object.prototype.hasOwnProperty.call(add, k)) pt[k] = add[k];

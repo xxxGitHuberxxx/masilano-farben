@@ -162,7 +162,7 @@
   "intro": "Voyage à travers la vie de James McNeill Whistler : des bateaux sur la Tamise, de la mer à Trouville et des canaux de Venise jusqu’aux derniers portraits à Paris et à Londres. Les images viennent de musées qui partagent librement leurs reproductions.",
   "ending": [
     "James McNeill Whistler meurt à Londres le 17 juillet 1903.",
-    "Ses tableaux calmes, en peu de tons, sont presque comme de la musique."
+    "Il est l’un des premiers à se passionner pour l’art japonais, alors tout juste découvert."
   ],
   "epilogue": "James McNeill Whistler meurt à Londres le 17 juillet 1903. Le parcours mène de la Tamise aux derniers portraits, en passant par la mer et Venise.",
   "life": "1834–1903"
@@ -174,7 +174,7 @@
     "mapLabel": "Londres",
     "intro": [
       "James McNeill Whistler naît le 11 juillet 1834 à Lowell, aux États-Unis, et passe quelques années de son enfance à Saint-Pétersbourg.",
-      "En 1855, il part à Paris pour devenir peintre ; à partir de 1859, il vit surtout à Londres, au bord de la Tamise."
+      "En 1855, il part à Paris et y étudie auprès de Charles Gleyre ; ensuite, il vit surtout à Londres, au bord de la Tamise."
     ]
   },
   "wls2": {
@@ -192,7 +192,7 @@
     "mapLabel": "Londres",
     "intro": [
       "Whistler donne à ses tableaux des titres de morceaux de musique : nocturne, symphonie, arrangement.",
-      "En 1871, il peint sa mère Anna, l’un de ses tableaux les plus connus."
+      "En 1871, il peint sa mère Anna de profil."
     ]
   },
   "wls4": {
@@ -209,7 +209,7 @@
     "when": "1880–1887",
     "mapLabel": "Londres",
     "intro": [
-      "De retour à Londres, Whistler peint des portraits et de nombreuses petites aquarelles.",
+      "En 1880, Whistler rentre à Londres et peint des portraits et de petits tableaux, certains à l’aquarelle.",
       "Il peint des boutiques, des plages et des marchés, aussi à Dieppe, en France."
     ]
   },
@@ -258,7 +258,7 @@
       "Une jeune femme aux cheveux roux, en robe blanche, se tient devant un rideau blanc.",
       "À ses pieds s’étend une peau de bête, et elle tient une fleur à la main."
     ],
-    "fact": "1861–1863. National Gallery of Art, Washington."
+    "fact": "1861–1863 et 1872. National Gallery of Art, Washington."
   },
   "wltrouville": {
     "text": [
@@ -314,7 +314,7 @@
       "L’acteur Henry Irving se tient dans le rôle du roi Philippe II d’Espagne.",
       "Ses vêtements noirs se détachent à peine du fond sombre."
     ],
-    "fact": "1876. Metropolitan Museum of Art, New York."
+    "fact": "1876, retravaillé en 1885. Metropolitan Museum of Art, New York."
   },
   "wlgoldgirl": {
     "text": [
@@ -391,7 +391,7 @@
       "De nombreuses petites figures sont assises ou debout sur une plage claire.",
       "Whistler les peint en quelques coups de pinceau rapides."
     ],
-    "fact": "1885. National Gallery of Art, Washington."
+    "fact": "probablement 1885. National Gallery of Art, Washington."
   },
   "wldieppe": {
     "text": [

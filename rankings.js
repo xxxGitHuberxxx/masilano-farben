@@ -22,6 +22,13 @@
     renoir:'Pierre-Auguste Renoir', pissarro:'Camille Pissarro', turner:'J. M. W. Turner',
     rembrandt:'Rembrandt', sisley:'Alfred Sisley', friedrich:'Caspar David Friedrich'
   };
+  var BETA_TX = {
+    de: { lead: 'In dieser Testphase ist die Rangliste geschlossen. Es werden keine Ranglisten-Daten gesendet. Sie öffnet erst, wenn der neue Ranglisten-Dienst und die neue Datenschutzerklärung freigegeben sind; mitmachen ist dann freiwillig und ab 16 Jahren möglich.', had: 'Du hast früher schon an der Rangliste teilgenommen. Du kannst dich hier austragen.' },
+    en: { lead: 'The leaderboard is closed during this test. No leaderboard data is sent. It will only open once the new leaderboard service and the new privacy policy are approved; joining will then be voluntary and possible from age 16.', had: 'You joined the leaderboard earlier. You can remove yourself here.' },
+    es: { lead: 'La clasificación está cerrada durante esta prueba. No se envían datos de clasificación. Se abrirá cuando se aprueben el nuevo servicio y la nueva política de privacidad; participar será voluntario y posible a partir de los 16 años.', had: 'Ya participaste antes en la clasificación. Puedes darte de baja aquí.' },
+    fr: { lead: 'Le classement est fermé pendant ce test. Aucune donnée de classement n’est envoyée. Il ouvrira une fois le nouveau service et la nouvelle politique de confidentialité approuvés ; la participation sera alors volontaire et possible dès 16 ans.', had: 'Tu as déjà participé au classement. Tu peux t’en retirer ici.' },
+    it: { lead: 'La classifica è chiusa durante questo test. Non vengono inviati dati di classifica. Aprirà quando il nuovo servizio e la nuova informativa sulla privacy saranno approvati; partecipare sarà volontario e possibile dai 16 anni.', had: 'Hai già partecipato alla classifica. Puoi ritirarti qui.' }
+  };
   var TX = {
     de: {
       welcome:'Willkommen im Atelier der Meister', nameDice:'Würfeln',
@@ -36,7 +43,7 @@
       sugg:['Monet-Fan','Van-Gogh-Fan','Klimt-Fan','Hokusai-Fan','Hodler-Fan','Anker-Fan','Pinselheld','Farbenfee','Seerosenfreund','Sternennacht'],
       room:'Ehrenhalle', title:'Ranglisten', motto:'Welt, Land und Maler',
       lead:'Wer die meisten Meisterwerke vollendet, führt die Tafel. Ab deinem ersten vollendeten Bild bist du mit deinem Spitznamen dabei, ausblenden geht jederzeit.',
-      leadOpt:'Wer die meisten Meisterwerke vollendet, führt die Tafel. Mitmachen ist freiwillig und ab 16 Jahren möglich; du kannst dich jederzeit wieder austragen.', optinNotice:'Die Ranglisten sind jetzt freiwillig. Dein bisheriger automatischer Eintrag wurde gelöscht. Wenn du möchtest, kannst du wieder mitmachen.', consentFine:'Öffentlich sichtbar sind nur der erwürfelte Spitzname, das Land und die Zahl der Bilder.', privacyLink:'Datenschutzerklärung',
+      leadOpt:'Wer die meisten Meisterwerke vollendet, führt die Tafel. Mitmachen ist freiwillig und ab 16 Jahren möglich; du kannst dich jederzeit wieder austragen.', optinNotice:'Die Ranglisten sind jetzt freiwillig. Dein bisheriger automatischer Eintrag wurde gelöscht. Wenn du möchtest, kannst du wieder mitmachen.', consentFine:'Öffentlich sichtbar sind nur der erwürfelte Spitzname, der gewählte Titel, das Land und die Zahl der Bilder.', codeGone:'Dein Ranglisten-Code ist nicht mehr gültig (Konto gelöscht). Du kannst jederzeit neu mitmachen.', privacyLink:'Datenschutzerklärung',
       entryK:'Ranglisten', entryM:'Welt, Land und Maler', toHall:'Zu den Ranglisten',
       soon:'Bald', soonLead:'Die Ranglisten öffnen sich, sobald der Saal eingerichtet ist. Dann kannst du unter einem Spitznamen mit den Meistern um die Wette malen.',
       welt:'Welt', land:'Land', maler:'Maler',
@@ -51,7 +58,7 @@
       start:'Beitreten', cancel:'Abbrechen',
       haveCode:'Ich habe schon einen Wiederherstellungscode',
       codeLabel:'Wiederherstellungscode', codePh:'MASI-XXXX-XXXX-XXXX-XXXX', restore:'Konto zurückholen',
-      codeTitle:'Dein persönlicher Code',
+      refLabel:'Konto-Referenz für Anfragen an uns (zum Beispiel Löschung ohne App): {ref}. Schick uns nie den vollständigen Code.', codeTitle:'Dein persönlicher Code',
       codeLead:'Schreibe dir diesen Code auf oder mache ein Bild davon. Ohne ihn kannst du dein Konto auf einem neuen Gerät nicht zurückholen. Wir fragen keine E-Mail-Adresse.',
       codeSaved:'Code habe ich gesichert',
       remove:'Mich von der Rangliste nehmen',
@@ -78,7 +85,7 @@
       sugg:['Monet Fan','Van Gogh Fan','Klimt Fan','Hokusai Fan','Hodler Fan','Brush Hero','Colour Muse','Lily Lover','Starry Night','Turner Fan'],
       room:'Hall of Honour', title:'Leaderboards', motto:'World, country and painter',
       lead:'Whoever completes the most masterpieces leads the board. From your first finished picture you take part under your nickname; you can hide yourself at any time.',
-      leadOpt:'Whoever completes the most masterpieces leads the board. Taking part is voluntary and possible from age 16; you can leave at any time.', optinNotice:'The leaderboards are now voluntary. Your earlier automatic entry has been deleted. You can join again if you like.', consentFine:'Only the rolled nickname, the country and the number of pictures are shown publicly.', privacyLink:'Privacy policy',
+      leadOpt:'Whoever completes the most masterpieces leads the board. Taking part is voluntary and possible from age 16; you can leave at any time.', optinNotice:'The leaderboards are now voluntary. Your earlier automatic entry has been deleted. You can join again if you like.', consentFine:'Only the rolled nickname, the chosen title, the country and the number of pictures are shown publicly.', codeGone:'Your leaderboard code is no longer valid (account deleted). You can join again at any time.', privacyLink:'Privacy policy',
       entryK:'Leaderboards', entryM:'World, country and painter', toHall:'To the leaderboards',
       soon:'Soon', soonLead:'The leaderboards will open once the hall is ready. Then you can paint under a nickname and take your place among the masters.',
       welt:'World', land:'Country', maler:'Painter',
@@ -93,7 +100,7 @@
       start:'Join', cancel:'Cancel',
       haveCode:'I already have a recovery code',
       codeLabel:'Recovery code', codePh:'MASI-XXXX-XXXX-XXXX-XXXX', restore:'Restore account',
-      codeTitle:'Your personal code',
+      refLabel:'Account reference for requests to us (for example deletion without the app): {ref}. Never send us the full code.', codeTitle:'Your personal code',
       codeLead:'Write this code down or take a picture of it. Without it you cannot restore your account on a new device. We do not ask for an email address.',
       codeSaved:'I have saved the code',
       remove:'Remove me from the leaderboard',
@@ -120,7 +127,7 @@
       sugg:['Fan de Monet','Fan de Van Gogh','Fan de Klimt','Fan de Hokusai','Fan de Hodler','Pincel de oro','Musa del color','Nenúfar','Noche estrellada','Fan de Turner'],
       room:'Sala de honor', title:'Clasificaciones', motto:'Mundo, país y pintor',
       lead:'Quien completa más obras maestras encabeza la tabla. Desde tu primer cuadro terminado participas con tu apodo; puedes ocultarte cuando quieras.',
-      leadOpt:'Quien completa más obras maestras encabeza la tabla. Participar es voluntario y posible a partir de los 16 años; puedes darte de baja en cualquier momento.', optinNotice:'Las clasificaciones ahora son voluntarias. Tu entrada automática anterior se ha eliminado. Si quieres, puedes volver a participar.', consentFine:'Solo se muestran públicamente el apodo sorteado, el país y el número de cuadros.', privacyLink:'Política de privacidad',
+      leadOpt:'Quien completa más obras maestras encabeza la tabla. Participar es voluntario y posible a partir de los 16 años; puedes darte de baja en cualquier momento.', optinNotice:'Las clasificaciones ahora son voluntarias. Tu entrada automática anterior se ha eliminado. Si quieres, puedes volver a participar.', consentFine:'Solo se muestran públicamente el apodo sorteado, el título elegido, el país y el número de cuadros.', codeGone:'Tu código de la clasificación ya no es válido (cuenta eliminada). Puedes volver a participar cuando quieras.', privacyLink:'Política de privacidad',
       entryK:'Clasificaciones', entryM:'Mundo, país y pintor', toHall:'A las clasificaciones',
       soon:'Pronto', soonLead:'Las clasificaciones se abrirán cuando la sala esté lista. Entonces podrás pintar con un apodo y ocupar tu lugar entre los maestros.',
       welt:'Mundo', land:'País', maler:'Pintor',
@@ -135,7 +142,7 @@
       start:'Unirme', cancel:'Cancelar',
       haveCode:'Ya tengo un código de recuperación',
       codeLabel:'Código de recuperación', codePh:'MASI-XXXX-XXXX-XXXX-XXXX', restore:'Recuperar cuenta',
-      codeTitle:'Tu código personal',
+      refLabel:'Referencia de la cuenta para solicitudes (por ejemplo, borrar sin la app): {ref}. Nunca nos envíes el código completo.', codeTitle:'Tu código personal',
       codeLead:'Anota este código o haz una foto. Sin él no podrás recuperar tu cuenta en otro dispositivo. No pedimos una dirección de correo.',
       codeSaved:'Ya he guardado el código',
       remove:'Quitarme de la clasificación',
@@ -162,7 +169,7 @@
       sugg:['Fan de Monet','Fan de Van Gogh','Fan de Klimt','Fan de Hokusai','Fan de Hodler','Pinceau d’or','Muse des couleurs','Nymphéa','Nuit étoilée','Fan de Turner'],
       room:'Salle d’honneur', title:'Classements', motto:'Monde, pays et peintre',
       lead:'Celui ou celle qui termine le plus de chefs-d’œuvre mène le tableau. Dès ton premier tableau terminé, tu participes avec ton pseudo ; tu peux te masquer à tout moment.',
-      leadOpt:'Celui ou celle qui termine le plus de chefs-d’œuvre mène le classement. La participation est volontaire et possible dès 16 ans ; tu peux te retirer à tout moment.', optinNotice:'Les classements sont désormais volontaires. Ton ancienne inscription automatique a été supprimée. Si tu le souhaites, tu peux participer à nouveau.', consentFine:'Seuls le pseudonyme tiré au sort, le pays et le nombre de tableaux sont visibles publiquement.', privacyLink:'Politique de confidentialité',
+      leadOpt:'Celui ou celle qui termine le plus de chefs-d’œuvre mène le classement. La participation est volontaire et possible dès 16 ans ; tu peux te retirer à tout moment.', optinNotice:'Les classements sont désormais volontaires. Ton ancienne inscription automatique a été supprimée. Si tu le souhaites, tu peux participer à nouveau.', consentFine:'Seuls le pseudonyme tiré au sort, le titre choisi, le pays et le nombre de tableaux sont visibles publiquement.', codeGone:'Ton code de classement n’est plus valable (compte supprimé). Tu peux participer à nouveau à tout moment.', privacyLink:'Politique de confidentialité',
       entryK:'Classements', entryM:'Monde, pays et peintre', toHall:'Vers les classements',
       soon:'Bientôt', soonLead:'Les classements s’ouvriront lorsque la salle sera prête. Tu pourras alors peindre sous un surnom et prendre ta place parmi les maîtres.',
       welt:'Monde', land:'Pays', maler:'Peintre',
@@ -177,7 +184,7 @@
       start:'Rejoindre', cancel:'Annuler',
       haveCode:'J’ai déjà un code de récupération',
       codeLabel:'Code de récupération', codePh:'MASI-XXXX-XXXX-XXXX-XXXX', restore:'Récupérer le compte',
-      codeTitle:'Ton code personnel',
+      refLabel:'Référence du compte pour tes demandes (par exemple suppression sans l’app) : {ref}. Ne nous envoie jamais le code complet.', codeTitle:'Ton code personnel',
       codeLead:'Note ce code ou prends-en une photo. Sans lui, tu ne pourras pas récupérer ton compte sur un nouvel appareil. Nous ne demandons pas d’adresse e-mail.',
       codeSaved:'J’ai conservé le code',
       remove:'Me retirer du classement',
@@ -204,7 +211,7 @@
       sugg:['Fan di Monet','Fan di Van Gogh','Fan di Klimt','Fan di Hokusai','Fan di Hodler','Pennello d’oro','Musa dei colori','Ninfea','Notte stellata','Fan di Turner'],
       room:'Sala d’onore', title:'Classifiche', motto:'Mondo, paese e pittore',
       lead:'Chi porta a termine più capolavori guida la tavola. Dal tuo primo quadro completato partecipi con il tuo soprannome; puoi nasconderti quando vuoi.',
-      leadOpt:'Chi porta a termine più capolavori guida la tavola. Partecipare è volontario e possibile dai 16 anni; puoi ritirarti in qualsiasi momento.', optinNotice:'Le classifiche ora sono volontarie. La tua precedente iscrizione automatica è stata cancellata. Se vuoi, puoi partecipare di nuovo.', consentFine:'Pubblicamente si vedono solo il soprannome estratto, il paese e il numero di quadri.', privacyLink:'Informativa sulla privacy',
+      leadOpt:'Chi porta a termine più capolavori guida la tavola. Partecipare è volontario e possibile dai 16 anni; puoi ritirarti in qualsiasi momento.', optinNotice:'Le classifiche ora sono volontarie. La tua precedente iscrizione automatica è stata cancellata. Se vuoi, puoi partecipare di nuovo.', consentFine:'Pubblicamente si vedono solo il soprannome estratto, il titolo scelto, il paese e il numero di quadri.', codeGone:'Il tuo codice della classifica non è più valido (account eliminato). Puoi partecipare di nuovo quando vuoi.', privacyLink:'Informativa sulla privacy',
       entryK:'Classifiche', entryM:'Mondo, paese e pittore', toHall:'Alle classifiche',
       soon:'Presto', soonLead:'Le classifiche si apriranno quando la sala sarà pronta. Potrai allora dipingere con un soprannome e prendere il tuo posto tra i maestri.',
       welt:'Mondo', land:'Paese', maler:'Pittore',
@@ -219,7 +226,7 @@
       start:'Entra', cancel:'Annulla',
       haveCode:'Ho già un codice di recupero',
       codeLabel:'Codice di recupero', codePh:'MASI-XXXX-XXXX-XXXX-XXXX', restore:'Recupera l’account',
-      codeTitle:'Il tuo codice personale',
+      refLabel:'Riferimento dell’account per le richieste (ad esempio cancellazione senza app): {ref}. Non inviarci mai il codice completo.', codeTitle:'Il tuo codice personale',
       codeLead:'Annota questo codice o scattagli una foto. Senza di esso non potrai recuperare l’account su un nuovo dispositivo. Non chiediamo un indirizzo e-mail.',
       codeSaved:'Ho salvato il codice',
       remove:'Togliermi dalla classifica',
@@ -242,6 +249,18 @@
   function T(){ return TX[lang()] || TX.de; }
   function fill(s, v){ return String(s || '').replace(/\{(\w+)\}/g, function (_, k){ return (v && v[k] != null) ? v[k] : ''; }); }
   function esc(s){ return String(s == null ? '' : s).replace(/[&<>"']/g, function (c){ return ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]; }); }
+  // v2: account reference = first 12 hex digits of SHA-256(code), the same value the server stores
+  // as the start of token_hash. It identifies the entry for a request by e-mail, but cannot be
+  // used to restore or take over the account (the code cannot be derived from it).
+  function accountRef(token){
+    try {
+      if (!token || !window.crypto || !crypto.subtle) return Promise.resolve('');
+      return crypto.subtle.digest('SHA-256', new TextEncoder().encode(token)).then(function (b){
+        var h = Array.prototype.map.call(new Uint8Array(b), function (x){ return ('0' + x.toString(16)).slice(-2); }).join('').toUpperCase();
+        return 'R-' + h.slice(0, 4) + '-' + h.slice(4, 8) + '-' + h.slice(8, 12);
+      }).catch(function (){ return ''; });
+    } catch (e) { return Promise.resolve(''); }
+  }
   function apiBase(){
     // v10.42r (S1): no ?lbapi= or localStorage override any more. Only local test pages
     // (localhost / 127.0.0.1) may point the client at a local Worker via window.MASILANO_LB_API.
@@ -261,7 +280,18 @@
     } catch (e) {}
     return false;
   }
-  function enabled(){ return mockOn() || !!apiBase(); }
+  // L-BETA-01: Beta-Schalter. 'paused' = Rangliste geschlossen: keine Anmeldung, keine Abschluss-Meldung,
+  // keine Tafel-Abfrage. Nur lokale Testseiten (localhost + MASILANO_LB_API) duerfen den lokalen Worker nutzen.
+  function betaPaused(){
+    var b = window.MASILANO_BETA;
+    if (!b || b.ranking !== 'paused') return false;
+    try {
+      var h = location.hostname;
+      if ((h === 'localhost' || h === '127.0.0.1') && typeof window.MASILANO_LB_API === 'string' && window.MASILANO_LB_API) return false;
+    } catch (e) {}
+    return true;
+  }
+  function enabled(){ if (betaPaused()) return false; return mockOn() || !!apiBase(); }
 
   function ls(k, v){ try { if (v === undefined) return localStorage.getItem(k); if (v === null) localStorage.removeItem(k); else localStorage.setItem(k, v); } catch (e) {} return null; }
   var pendingParts = null;
@@ -628,7 +658,20 @@
   function call(path, opts){
     var url = apiBase() + path;
     return fetch(url, opts).then(function (res){
-      return res.json().then(function (body){ return { status: res.status, body: body }; });
+      return res.json().then(function (body){
+        // L-RANK-01 (F9): the server no longer knows this code (deleted by the person on another
+        // device or by the retention job). Drop the local code and tell the person once.
+        if (res.status === 401 && body && body.error === 'bad_token' && path !== '/me/restore' &&
+            opts && opts.headers && opts.headers.Authorization) {
+          var c = loadCred();
+          if (c && c.token && opts.headers.Authorization === 'Bearer ' + c.token) {
+            saveCred(null); ls(BACKFILL_KEY, null);
+            try { if (host && host.mtoast) host.mtoast(T().codeGone); } catch (e) {}
+            try { refresh(); } catch (e) {}
+          }
+        }
+        return { status: res.status, body: body };
+      });
     });
   }
 
@@ -726,7 +769,8 @@
     var cred = loadCred();
     var html = '<ol class="rl-list">';
     rows.forEach(function (r){
-      var mine = cred && r.pid && r.pid === cred.player_id;
+      // v2: the server marks the own row with is_me (only for requests with the code); no public ids.
+      var mine = !!cred && (r.is_me === true || (!!r.pid && r.pid === cred.player_id));
       var n = (state.scope === 'painter') ? r.count : r.total;
       var shown = formatParts(r) || '';
       var titleTx = titleLabel(r.title_id);
@@ -783,9 +827,13 @@
     var titleEl = document.getElementById('lbTopTitle');
     if (titleEl) titleEl.textContent = P.title;
     if (!enabled()) {
+      var bp = betaPaused(), bc = bp ? loadCred() : null;
       el.innerHTML = '<header class="zf-head"><p class="roomlab">' + esc(P.room) + '</p><h1 class="zf-title">' + esc(P.title) + '</h1>' +
         '<div class="orn" aria-hidden="true"></div><p class="zf-motto">' + esc(P.soon) + '</p>' +
-        '<div class="rl-tablet"><p>' + esc(P.soonLead) + '</p></div></header>';
+        '<div class="rl-tablet"><p>' + esc(bp ? (BETA_TX[lang()] || BETA_TX.de).lead : P.soonLead) + '</p></div></header>' +
+        (bp && bc && bc.token ? '<div class="rl-acct"><p>' + esc((BETA_TX[lang()] || BETA_TX.de).had) + '</p><button type="button" class="btn ghost rl-remove" data-rl="remove">' + esc(P.remove) + '</button></div>' : '');
+      var rb = el.querySelector('[data-rl="remove"]');
+      if (rb) rb.onclick = function (){ openJoin('remove'); };
       return;
     }
     el.innerHTML = '<header class="zf-head"><p class="roomlab">' + esc(P.room) + '</p><h1 class="zf-title">' + esc(P.title) + '</h1>' +
@@ -836,7 +884,9 @@
     }
     if (mode === 'code-show') {
       var cred = loadCred() || {};
+      setTimeout(function (){ accountRef(cred.token).then(function (ref){ var el = document.getElementById('lbRef'); if (el && ref) el.textContent = fill(P.refLabel, { ref: ref }); }); }, 0);
       return '<p>' + esc(P.codeLead) + '</p><p class="zf-code rl-code">' + esc(cred.token || '') + '</p>' +
+        '<p class="zf-fine" id="lbRef"></p>' +
         '<div class="btns"><button type="button" class="btn goldcta" data-act="close">' + esc(P.codeSaved) + '</button></div>';
     }
     if (mode === 'remove') {
@@ -956,7 +1006,7 @@
     call('/me/restore', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ token: token }) })
       .then(function (r){
         if (!r.body || !r.body.ok) { showErr(P.badCode); return; }
-        var restored = credWithParts({ token: token, player_id: r.body.player_id, country: r.body.country, consent: true }, r.body, r.body.country);
+        var restored = credWithParts({ token: token, player_id: r.body.player_id, country: r.body.country, consent: r.body.needs_consent !== true }, r.body, r.body.country);
         saveCred(restored); saveParts(restored);
         closeJoin(); loadBoard();
       }).catch(function (){ showErr(P.error); });
@@ -968,7 +1018,10 @@
     if (mockOn()) { saveCred(null); closeJoin(); loadBoard(); if (host && host.mtoast) host.mtoast(P.removed); return; }
     if (!cred || !cred.token) { saveCred(null); closeJoin(); loadBoard(); return; }
     call('/me/delete', { method: 'POST', headers: headers(), body: JSON.stringify({}) })
-      .then(function (){
+      .then(function (r){
+        // L-RANK-01: only forget the code when the server confirmed the deletion (or no longer
+        // knows the code). On 429/500 keep it, so the person can retry and is not misled.
+        if (!(r && r.body && (r.body.ok || r.body.error === 'bad_token'))) { showErr(P.error); return; }
         saveCred(null); closeJoin(); loadBoard();
         if (host && host.mtoast) host.mtoast(P.removed);
       }).catch(function (){ showErr(P.error); });
@@ -1003,7 +1056,8 @@
     function fin(){ saveCred(null); ls(HIDE_KEY, '1'); ls(BACKFILL_KEY, null); closeJoin(); renderHall(); loadBoard(); if (host && host.mtoast) host.mtoast(P.hiddenTx); }
     if (!cred || !cred.token || mockOn()) return fin();
     call('/me/delete', { method: 'POST', headers: headers(), body: JSON.stringify({}) })
-      .then(fin).catch(function (){ showErr(P.error); });
+      .then(function (r){ if (r && r.body && (r.body.ok || r.body.error === 'bad_token')) fin(); else showErr(P.error); })
+      .catch(function (){ showErr(P.error); });
   }
 
   function reportComplete(pid){
@@ -1060,7 +1114,7 @@
     return api;
   }
 
-  var api = { migrateAuto: migrateAuto, init: init, refresh: refresh, showPage: showPage, markStart: markStart, reportComplete: reportComplete, enabled: enabled, openJoin: openJoin, loadBoard: loadBoard, painterOf: painterOf, ensureEnrolled: ensureEnrolled, formatParts: formatParts, rollParts: rollParts, readParts: readParts, pendingParts: function (){ return pendingParts; }, guessCountry: guessCountry, maybePrompt: maybePrompt, needsPrompt: needsPrompt, isCountry: isCountry, countryName: countryName, syncTitle: syncTitle, chosenTitleId: chosenTitleId };
+  var api = { accountRef: accountRef, migrateAuto: migrateAuto, init: init, refresh: refresh, showPage: showPage, markStart: markStart, reportComplete: reportComplete, enabled: enabled, openJoin: openJoin, loadBoard: loadBoard, painterOf: painterOf, ensureEnrolled: ensureEnrolled, formatParts: formatParts, rollParts: rollParts, readParts: readParts, pendingParts: function (){ return pendingParts; }, guessCountry: guessCountry, maybePrompt: maybePrompt, needsPrompt: needsPrompt, isCountry: isCountry, countryName: countryName, syncTitle: syncTitle, chosenTitleId: chosenTitleId };
   window.MASILANO_LB = api;
   if (AUTO && document.body) maybePrompt();
   else if (AUTO) document.addEventListener('DOMContentLoaded', function (){ maybePrompt(); });

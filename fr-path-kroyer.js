@@ -14,10 +14,6 @@
     "title": "Portrait d’un pêcheur de Hornbæk",
     "museum": "Statens Museum for Kunst, Copenhague"
   },
-  "psherring": {
-    "title": "Pêcheurs de Hornbæk à la pêche au hareng",
-    "museum": "Statens Museum for Kunst, Copenhague"
-  },
   "pssardine": {
     "title": "Une conserverie de sardines à Concarneau",
     "museum": "Statens Museum for Kunst, Copenhague"
@@ -174,13 +170,6 @@
       "Krøyer le peint sur un panneau de bois."
     ],
     "fact": "1875. Statens Museum for Kunst, Copenhague."
-  },
-  "psherring": {
-    "text": [
-      "Des pêcheurs remontent leurs filets dans une barque sur une mer grise, la prise argentée au premier plan.",
-      "Krøyer montre les hommes au travail, de très près et sans embellir."
-    ],
-    "fact": "1877. Statens Museum for Kunst, Copenhague."
   },
   "pssardine": {
     "text": [

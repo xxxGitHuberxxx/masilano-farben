@@ -74,8 +74,8 @@
   "subtitle": "Femmes, enfants et théâtre",
   "intro": "Voyage à travers la vie de Mary Cassatt : de Séville, des loges des théâtres parisiens et des expositions impressionnistes jusqu’à ses tableaux de mères et d’enfants. Les images viennent de musées qui partagent librement leurs reproductions.",
   "ending": [
-    "Mary Cassatt meurt le 14 juin 1926 dans sa propriété de Beaufresne, près de Paris.",
-    "Elle aide des collectionneurs américains à acheter des tableaux impressionnistes, aujourd’hui exposés dans de nombreux musées des États-Unis."
+    "Mary Cassatt meurt le 14 juin 1926 dans sa propriété de Beaufresne.",
+    "Elle aide des amis américains comme les Havemeyer à constituer leurs collections d’art ; une grande partie se trouve aujourd’hui au Metropolitan Museum."
   ],
   "epilogue": "Mary Cassatt meurt à Beaufresne le 14 juin 1926. Le parcours mène de Séville et des théâtres parisiens aux tableaux de mères et d’enfants.",
   "life": "1844–1926"
@@ -95,8 +95,8 @@
     "when": "1881–1889",
     "mapLabel": "Paris",
     "intro": [
-      "Cassatt vit à Paris avec ses parents et sa sœur Lydia et peint des femmes et des enfants de son entourage.",
-      "Elle travaille souvent au pastel, qui lui permet de dessiner vite et avec des couleurs franches."
+      "Depuis 1877, ses parents et sa sœur Lydia vivent avec elle à Paris, et elle peint des femmes et des enfants de son entourage.",
+      "Elle travaille souvent au pastel ; les petits enfants, qui ne tiennent pas en place, sont pour elle un défi particulier."
     ]
   },
   "cassatt1": {
@@ -104,8 +104,8 @@
     "when": "1890–1926",
     "mapLabel": "Beaufresne",
     "intro": [
-      "Après une grande exposition d’estampes japonaises à Paris en 1890, les tableaux de Cassatt deviennent plus nets et plus plats.",
-      "En 1894, elle achète la propriété de Beaufresne, au nord de Paris ; vers 1914, elle doit renoncer à peindre à cause de ses yeux."
+      "En 1890, Cassatt visite avec Degas une grande exposition d’estampes japonaises à Paris et en reprend certains éléments dans ses tableaux.",
+      "Plus tard, elle achète la propriété de Beaufresne, au nord de Paris ; en 1914, elle doit renoncer à peindre à cause de ses yeux."
     ]
   }
 });

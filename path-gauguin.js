@@ -173,14 +173,6 @@
     "source": "Metropolitan Museum of Art, 1997.391.2: https://www.metmuseum.org/art/collection/search/437999, CC0 (gemeinfrei)"
   },
   {
-    "id": "ggpolynes",
-    "title": "Polynesische Frau mit Kindern",
-    "artist": "Paul Gauguin",
-    "year": "1901",
-    "museum": "Art Institute of Chicago",
-    "source": "Art Institute of Chicago, 1927.460: https://www.artic.edu/artworks/34461, CC0 (gemeinfrei)"
-  },
-  {
     "id": "ggtwowomen",
     "title": "Zwei Frauen",
     "artist": "Paul Gauguin",
@@ -208,10 +200,10 @@
   "cover": "ggdancing",
   "intro": "Reise mit Paul Gauguin durch sein Leben: vom Sonntagsmaler in Paris über die Bretagne und Arles bis nach Tahiti. Die Bilder stammen aus Museen, die ihre Aufnahmen frei zur Verfügung stellen.",
   "ending": [
-    "Paul Gauguin stirbt am 8. Mai 1903 auf der Insel Hiva Oa.",
-    "Seine kräftigen, flächigen Farben prägen viele Maler nach ihm."
+    "Paul Gauguin stirbt 1903 in Atuona auf der Insel Hiva Oa.",
+    "Weil er sich von den natürlichen Farben löst, wird er für viele spätere Künstler zum Vorbild."
   ],
-  "epilogue": "Paul Gauguin stirbt am 8. Mai 1903 auf der Insel Hiva Oa. Der Weg führt von den Stillleben in Paris über die Bretagne und Arles bis in die Südsee.",
+  "epilogue": "Paul Gauguin stirbt 1903 auf der Insel Hiva Oa. Der Weg führt von den Stillleben in Paris über die Bretagne und Arles bis in die Südsee.",
   "map": {
     "viewBox": "0 0 240 160",
     "lands": [
@@ -231,8 +223,8 @@
       },
       "mapLabel": "Paris",
       "intro": [
-        "Paul Gauguin wird am 7. Juni 1848 in Paris geboren und verbringt einige Kinderjahre in Peru.",
-        "Als junger Mann arbeitet er an der Pariser Börse und malt in seiner freien Zeit."
+        "Paul Gauguin wird 1848 in Paris geboren und verbringt einige Kinderjahre in Peru.",
+        "Als junger Mann arbeitet er als Börsenmakler und malt in seiner freien Zeit."
       ],
       "works": [
         {
@@ -264,7 +256,7 @@
       "mapLabel": "Bretagne",
       "intro": [
         "1883 gibt Gauguin seine Arbeit auf und wird Maler.",
-        "Ab 1886 malt er in Pont-Aven, einem Dorf in der Bretagne, in dem viele Künstler leben."
+        "Ab 1886 malt er immer wieder in Pont-Aven in der Bretagne."
       ],
       "works": [
         {
@@ -319,8 +311,8 @@
       },
       "mapLabel": "Arles",
       "intro": [
-        "Im Oktober 1888 reist Gauguin nach Arles in Südfrankreich zu Vincent van Gogh.",
-        "Die beiden malen etwa zwei Monate zusammen, dann trennen sie sich im Streit."
+        "1888 reist Gauguin nach Arles in Südfrankreich zu Vincent van Gogh, der ihn mehrmals darum bittet.",
+        "Sie arbeiten nur kurz zusammen, denn ihre Charaktere passen nicht zueinander."
       ],
       "works": [
         {
@@ -343,8 +335,8 @@
       },
       "mapLabel": "Bretagne",
       "intro": [
-        "Zurück in der Bretagne zieht Gauguin in das kleine Küstendorf Le Pouldu.",
-        "Er malt Felder, Heuhaufen und sich selbst, mit immer kräftigeren Farben."
+        "Zurück in der Bretagne malt Gauguin auch im Küstendorf Le Pouldu.",
+        "Er malt Felder, Heuhaufen und sich selbst, mit flächigen Farben und dunklen Umrissen."
       ],
       "works": [
         {
@@ -391,7 +383,7 @@
       },
       "mapLabel": "Tahiti",
       "intro": [
-        "1891 reist Gauguin nach Tahiti, auf der Suche nach einem Leben fern der modernen Grossstadt.",
+        "1891 reist Gauguin nach Tahiti, auf der Suche nach einer ursprünglicheren Lebensweise.",
         "Er malt grosse Bäume, Hütten und die Menschen der Insel in leuchtenden Farben."
       ],
       "works": [
@@ -464,7 +456,7 @@
       "mapLabel": "Bretagne",
       "intro": [
         "1893 kehrt Gauguin nach Frankreich zurück und zeigt in Paris seine Bilder aus Tahiti.",
-        "Er malt auch wieder in der Bretagne."
+        "Er malt auch wieder Bilder aus der Bretagne."
       ],
       "works": [
         {
@@ -498,14 +490,6 @@
             "An der dunkelblauen Wand dahinter leuchten gelbe Blüten."
           ],
           "fact": "1896. Metropolitan Museum of Art, New York."
-        },
-        {
-          "pid": "ggpolynes",
-          "text": [
-            "Eine ältere Frau in blauem Kleid hält ein kleines Kind auf dem Schoss.",
-            "Neben ihr steht ein Mädchen in einem rosa Kleid."
-          ],
-          "fact": "1901. Art Institute of Chicago."
         },
         {
           "pid": "ggtwowomen",

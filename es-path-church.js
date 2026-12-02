@@ -441,8 +441,8 @@
   "subtitle": "Del Hudson a los Andes, los icebergs y Petra",
   "intro": "Viaja con Frederic Edwin Church, el paisajista estadounidense que llevó pincel y óleo por medio mundo: del valle del Hudson a Colombia y Ecuador, los icebergs de Labrador y Jamaica, hasta Petra, Roma y Atenas. Muchas estaciones muestran sus rápidos bocetos al óleo sobre cartón, hoy en el Cooper Hewitt de Nueva York.",
   "ending": [
-    "Frederic Edwin Church muere en Nueva York el 7 de abril de 1900. Su casa Olana, sobre el Hudson, es hoy un museo.",
-    "En 1917 su hijo Louis donó cientos de bocetos al óleo al actual Cooper Hewitt de Nueva York. Muchos cuadros de este camino proceden de esa donación."
+    "Frederic Edwin Church muere en Nueva York el 7 de abril de 1900; su casa Olana, sobre el Hudson, es hoy un sitio histórico del estado de Nueva York.",
+    "Muchos de los bocetos al óleo de este camino son una donación de su hijo Louis al actual Cooper Hewitt de Nueva York."
   ],
   "epilogue": "Frederic Edwin Church muere en Nueva York el 7 de abril de 1900. El camino lleva del Hudson a los Andes, los icebergs y Jamaica, hasta Petra, Roma y Atenas.",
   "life": "1826–1900"
@@ -462,7 +462,7 @@
     "when": "1848–1851",
     "mapLabel": "Vermont",
     "intro": [
-      "En 1848 Church abre su propio estudio en Nueva York. Ya en 1849 es miembro de pleno derecho de la National Academy of Design.",
+      "A finales de 1847 Church se traslada a Nueva York, y en 1849 se convierte en miembro de pleno derecho de la National Academy of Design.",
       "En verano viaja a los bosques de Vermont para tomar apuntes."
     ]
   },
@@ -480,8 +480,8 @@
     "when": "1853",
     "mapLabel": "Colombia",
     "intro": [
-      "En abril de 1853 Church viaja a Sudamérica con el empresario Cyrus Field. Sigue las huellas del explorador Alexander von Humboldt.",
-      "Desde Barranquilla remontan el río Magdalena hasta Bogotá."
+      "En abril de 1853 Church viaja a Sudamérica con su amigo y mecenas Cyrus Field, inspirado por el libro «Cosmos» del explorador Alexander von Humboldt.",
+      "Desde Barranquilla remontan el río Magdalena y siguen a lomo de mula hasta Bogotá."
     ]
   },
   "fec5": {
@@ -499,7 +499,7 @@
     "mapLabel": "Niágara",
     "intro": [
       "Church visita varias veces las cataratas del Niágara, sobre todo en 1856.",
-      "En 1857 expone en Nueva York un gran cuadro de las cataratas, y mucha gente acude a verlo."
+      "En 1857 expone en Nueva York un gran cuadro de las cataratas, y las críticas entusiastas lo dan a conocer."
     ]
   },
   "fec7": {
@@ -508,7 +508,7 @@
     "mapLabel": "Andes",
     "intro": [
       "En 1857 Church viaja por segunda vez a Ecuador, ahora con el pintor Louis Rémy Mignot.",
-      "A partir de sus bocetos pinta en Nueva York, en 1859, su famoso cuadro «El corazón de los Andes»."
+      "A partir de sus bocetos pinta hasta 1859 el gran cuadro «El corazón de los Andes», que acuden a ver muchísimos visitantes."
     ]
   },
   "fec8": {
@@ -562,7 +562,7 @@
     "mapLabel": "Petra",
     "intro": [
       "A finales de 1867 Church viaja con su familia a Europa y luego a Oriente Próximo.",
-      "En febrero de 1868 cruza a caballo el desierto hasta Petra; en primavera pinta Jerusalén."
+      "En febrero de 1868 viaja desde Jerusalén a Petra; en primavera pinta Jerusalén."
     ]
   },
   "fec14": {
@@ -571,7 +571,7 @@
     "mapLabel": "Baalbek",
     "intro": [
       "En mayo de 1868 Church atraviesa el Líbano hasta los templos de Baalbek.",
-      "Después contempla desde las montañas la ciudad de Damasco."
+      "Antes está en Damasco y pinta la ciudad desde las montañas."
     ]
   },
   "fec15": {
@@ -667,9 +667,9 @@
   "feautumnland": {
     "text": [
       "Una ladera llena de árboles rojos, naranjas y verdes. Un tronco sin hojas se alza hacia el cielo.",
-      "El museo fecha el boceto en septiembre de 1848 o julio de 1849."
+      "El museo fecha el boceto probablemente en septiembre de 1848 o julio de 1849."
     ],
-    "fact": "1848 o 1849. Cooper Hewitt, Smithsonian Design Museum, Nueva York."
+    "fact": "probablemente 1848 o 1849. Cooper Hewitt, Smithsonian Design Museum, Nueva York."
   },
   "febillowingc": {
     "text": [
@@ -767,7 +767,7 @@
       "La luna brilla sobre una amplia llanura con montañas bajas al fondo.",
       "En el viaje Church pinta también de noche."
     ],
-    "fact": "1853. Cooper Hewitt, Smithsonian Design Museum, Nueva York."
+    "fact": "probablemente 1853. Cooper Hewitt, Smithsonian Design Museum, Nueva York."
   },
   "fetoptequend": {
     "text": [

@@ -120,7 +120,7 @@
     "id": "ewtiber",
     "title": "Blick über den Tiber zur Engelsburg",
     "artist": "C.W. Eckersberg",
-    "year": "um 1815",
+    "year": "1815",
     "museum": "Statens Museum for Kunst, Kopenhagen",
     "source": "Statens Museum for Kunst, Kopenhagen, KMS1346: https://open.smk.dk/artwork/image/KMS1346, Public Domain (SMK Open, Public Domain Mark 1.0) (gemeinfrei)"
   },
@@ -443,7 +443,7 @@
             "Der Blick geht von Trastevere über den Tiber zur runden Engelsburg.",
             "Häuser säumen das Ufer, auf dem Wasser liegen Boote."
           ],
-          "fact": "um 1815. Statens Museum for Kunst, Kopenhagen."
+          "fact": "1815. Statens Museum for Kunst, Kopenhagen."
         },
         {
           "pid": "ewcolosseum",

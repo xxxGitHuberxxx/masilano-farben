@@ -25,10 +25,6 @@
     "title": "The Old Italian Woman",
     "museum": "Metropolitan Museum of Art, New York"
   },
-  "dgitalianwc": {
-    "title": "Italian Woman",
-    "museum": "Metropolitan Museum of Art, New York"
-  },
   "dgibis": {
     "title": "Young Woman with Ibis",
     "museum": "Metropolitan Museum of Art, New York"
@@ -445,10 +441,10 @@
   "subtitle": "Portraits, horse races, dancers and pastel",
   "intro": "Travel through the life of Edgar Degas: from the first portraits of his family in Paris, through Italy and New Orleans, to the racecourses, cafés and ballet studios of Paris. Degas works in oil, pastel and gouache and shows people in motion and at work. The pictures on this journey come from museums that share their images freely.",
   "ending": [
-    "Edgar Degas dies in Paris on 27 September 1917.",
-    "Today his dancers, jockeys and portraits hang in museums all over the world."
+    "Edgar Degas dies in Paris in 1917.",
+    "From the 1860s until after 1900, the Paris Opéra is a centre of his work."
   ],
-  "epilogue": "Edgar Degas dies in Paris on 27 September 1917. The journey leads from the early portraits through Italy and New Orleans to the racecourses, cafés and ballet studios of Paris.",
+  "epilogue": "Edgar Degas dies in Paris in 1917. The journey leads from the early portraits through Italy and New Orleans to the racecourses, cafés and ballet studios of Paris.",
   "life": "1834–1917"
 };
   EN.stations = Object.assign(EN.stations || {}, {
@@ -457,8 +453,8 @@
     "when": "1834–1857",
     "mapLabel": "Paris",
     "intro": [
-      "Edgar Degas is born in Paris on 19 July 1834. His father is a banker.",
-      "In 1855 he enters the École des Beaux-Arts in Paris. His first models are himself and his brothers."
+      "Edgar Degas is born in Paris in 1834. His father is a banker.",
+      "In 1855 he enters the École des Beaux-Arts in Paris. He paints himself and his brothers."
     ]
   },
   "dgs2": {
@@ -467,7 +463,7 @@
     "mapLabel": "Italy",
     "intro": [
       "In 1856 Degas travels to Italy. Until 1859 he lives mainly in Naples, Rome and Florence.",
-      "He draws after the old masters and paints people he meets in the street."
+      "He visits relatives in Naples and Florence and draws from the live model in Rome."
     ]
   },
   "dgs3": {
@@ -476,7 +472,7 @@
     "mapLabel": "Paris",
     "intro": [
       "Back in Paris, Degas paints people from his family and his circle.",
-      "In 1863 his sister Thérèse marries her cousin Edmondo Morbilli from Naples."
+      "In 1862 he meets the painter Édouard Manet at the Louvre."
     ]
   },
   "dgs4": {
@@ -484,7 +480,7 @@
     "when": "1861–1872",
     "mapLabel": "Normandy",
     "intro": [
-      "In 1861 Degas visits friends in Normandy, a region full of horses. From then on he paints jockeys and races again and again.",
+      "A visit to Normandy in 1861 may have introduced Degas to the racecourse. From then on he paints jockeys and races again and again.",
       "He watches the horses before the start, when riders and animals wait restlessly."
     ]
   },
@@ -502,8 +498,8 @@
     "when": "1868–1871",
     "mapLabel": "Opera",
     "intro": [
-      "Degas loves music. He paints musicians from the orchestra of the Paris Opera and people from the world of music.",
-      "At the opera he also sees the ballet scenes that later become his great subject."
+      "Degas paints musicians from the orchestra of the Paris Opéra and people from the world of music.",
+      "From now on the Opéra remains a centre of his work."
     ]
   },
   "dgs7": {
@@ -520,8 +516,8 @@
     "when": "1872–1873",
     "mapLabel": "New Orleans",
     "intro": [
-      "In autumn 1872 Degas travels to New Orleans. His mother came from there, and his brothers René and Achille live there.",
-      "Until spring 1873 he paints his American relatives."
+      "In 1872 Degas travels to New Orleans, where his mother was born and where two of his brothers live.",
+      "Until 1873 he paints his American relatives there."
     ]
   },
   "degas1": {
@@ -539,7 +535,7 @@
     "mapLabel": "Paris",
     "intro": [
       "In 1874 Degas exhibits with Monet, Renoir and others in the first Impressionist exhibition in Paris.",
-      "Until 1886 he takes part in seven of the eight exhibitions. He paints laundresses, dancers and people from his circle."
+      "Until 1886 he exhibits with this group again and again. He paints laundresses, dancers and people from his circle."
     ]
   },
   "dgs11": {
@@ -547,8 +543,8 @@
     "when": "1876–1884",
     "mapLabel": "Champs-Élysées",
     "intro": [
-      "In the cafés on the Champs-Élysées singers perform in the evening under lamps, often in the open air.",
-      "From about 1876 Degas works with monotype: he paints on a plate, prints a single sheet and then often works over it with pastel."
+      "Degas draws singers and spectators in the café-concerts of Paris.",
+      "From about 1876 Degas works with monotype: he paints on a plate, prints a single sheet and then sometimes works over it with pastel."
     ]
   },
   "dgs12": {
@@ -556,7 +552,7 @@
     "when": "1876–1880",
     "mapLabel": "Stage",
     "intro": [
-      "The old opera house on the Rue Le Peletier burns down in 1873. In 1875 Charles Garnier’s new opera house opens.",
+      "Degas paints the ballet of the Paris Opéra from the auditorium and from the orchestra pit.",
       "Degas shows the dancers in the bright stage light, often seen from above."
     ]
   },
@@ -565,7 +561,7 @@
     "when": "1877–1880",
     "mapLabel": "Rehearsal",
     "intro": [
-      "Degas attends rehearsals and lessons. In his studio he has young dancers pose for him.",
+      "Degas paints rehearsals and lessons; in his studio he works with models.",
       "For large pictures he first draws single figures, including the violinist who plays the music for the lesson."
     ]
   },
@@ -575,7 +571,7 @@
     "mapLabel": "Wings",
     "intro": [
       "Degas also draws the dancers during breaks, while waiting and behind the stage.",
-      "In 1881 he shows his wax figure of the little fourteen-year-old dancer at the Impressionist exhibition."
+      "Degas also works as a sculptor, especially in his later years."
     ]
   },
   "dgs15": {
@@ -610,8 +606,8 @@
     "when": "1890–1898",
     "mapLabel": "Burgundy",
     "intro": [
-      "In 1890 Degas travels through Burgundy in a carriage with the sculptor Albert Bartholomé.",
-      "In 1892 he shows landscapes at the dealer Durand-Ruel, made from memory in monotype and pastel."
+      "In 1890 Degas travels through Burgundy; afterwards he makes landscapes using the monotype technique.",
+      "In 1892 he shows landscapes in monotype and pastel at the dealer Durand-Ruel."
     ]
   },
   "dgs19": {
@@ -619,8 +615,8 @@
     "when": "1880–1898",
     "mapLabel": "Studio",
     "intro": [
-      "In the 1890s Degas works on a larger scale and in strong colours.",
-      "He traces figures onto thin paper so that he can repeat them in new pictures and colour them anew."
+      "In the 1890s Degas works with broader strokes and stronger colours, partly because of his failing eyesight.",
+      "He draws many dancers in charcoal and pastel."
     ]
   },
   "dgs20": {
@@ -668,13 +664,6 @@
       "Behind her the view opens onto houses under a bright sky."
     ],
     "fact": "1857. Metropolitan Museum of Art, New York."
-  },
-  "dgitalianwc": {
-    "text": [
-      "A young woman in a red jacket, white apron and cap carries a jug on her shoulder.",
-      "Degas draws her in pencil and gives her bright colours with watercolour."
-    ],
-    "fact": "c. 1856–1857. Metropolitan Museum of Art, New York."
   },
   "dgibis": {
     "text": [

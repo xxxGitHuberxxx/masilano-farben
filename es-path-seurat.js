@@ -117,10 +117,10 @@
   "subtitle": "El color en pequeños puntos",
   "intro": "Viaja por la breve vida de Georges Seurat: de los pequeños bocetos al óleo sobre tabla y los estudios para la isla de La Grande Jatte a los puertos del canal de la Mancha y el desfile del circo. Los cuadros proceden de museos que ofrecen sus imágenes libremente.",
   "ending": [
-    "Georges Seurat muere en París el 29 de marzo de 1891, con solo 31 años.",
+    "Georges Seurat muere joven, en 1891, en París.",
     "Con sus puntos de color fundó una manera de pintar que otros pintores continuaron."
   ],
-  "epilogue": "Georges Seurat muere en París el 29 de marzo de 1891. El camino lleva de los primeros bocetos al óleo, pasando por La Grande Jatte, hasta el mar.",
+  "epilogue": "Georges Seurat muere en París en 1891. El camino lleva de los primeros bocetos al óleo, pasando por La Grande Jatte, hasta el mar.",
   "life": "1859–1891"
 };
   P.stations = Object.assign(P.stations || {}, {
@@ -129,8 +129,8 @@
     "when": "1859–1881",
     "mapLabel": "París",
     "intro": [
-      "Georges Seurat nace en París el 2 de diciembre de 1859 y desde 1878 estudia en la Academia de Bellas Artes.",
-      "Lee libros sobre el color y la luz y pinta sus primeros pequeños paisajes."
+      "Georges Seurat nace en París en 1859 y estudia en la Academia de Bellas Artes con Henri Lehmann, alumno de Ingres.",
+      "Estudia las teorías del color de su época y pinta sus primeros pequeños paisajes."
     ]
   },
   "ses2": {
@@ -138,8 +138,8 @@
     "when": "1881–1883",
     "mapLabel": "Montfermeil",
     "intro": [
-      "En los pueblos al este de París, Seurat pinta campesinos trabajando, almiares y huertos.",
-      "Los pequeños cuadros sobre tablillas caben en la tapa de su caja de pinturas."
+      "Seurat pinta campesinos trabajando, almiares y huertos, por ejemplo en Montfermeil y Le Raincy.",
+      "Pinta al aire libre pequeños estudios sobre tablas de madera y los llama «croquetons»."
     ]
   },
   "seurat1": {
@@ -156,8 +156,8 @@
     "when": "1886–1890",
     "mapLabel": "Canal de la Mancha",
     "intro": [
-      "Casi todos los veranos Seurat viaja a la costa del canal de la Mancha: a Honfleur, Port-en-Bessin y Gravelines.",
-      "Allí pinta puertos tranquilos, faros y el mar, a veces con un marco pintado de puntos."
+      "Desde 1886 Seurat pinta en la costa del canal de la Mancha, en Honfleur, Port-en-Bessin y Gravelines.",
+      "Allí pinta puertos tranquilos, un faro y el mar."
     ]
   },
   "ses5": {
@@ -165,7 +165,7 @@
     "when": "1886–1891",
     "mapLabel": "París",
     "intro": [
-      "En París Seurat pinta ahora también escenas nocturnas con luz artificial, como el desfile ante un circo.",
+      "En París Seurat pinta también el desfile ante un circo y días grises junto al Sena.",
       "Pintores jóvenes como Paul Signac adoptan su manera de pintar con puntos de color."
     ]
   }
