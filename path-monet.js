@@ -786,6 +786,11 @@
             "Im Frühjahr 1871 fährt Monet nicht sofort nach Frankreich zurück. Er bleibt in Zaandam, nördlich von Amsterdam, von Mai bis in den Herbst.",
             "Boote liegen an der Zaan, bunten Häusern gegenüber. Er schreibt an Pissarro, hier gebe es zu malen für ein ganzes Leben."
           ],
+          "chapterText": [
+            "Im Frühjahr 1871 fährt Monet nicht sofort nach Frankreich zurück. Er bleibt in Zaandam, nördlich von Amsterdam, von Ende Mai oder Anfang Juni bis in den Herbst.",
+            "Boote liegen an der Zaan, bunten Häusern gegenüber.",
+            "Camille und Jean sind bei ihm. Im Herbst fährt die Familie zurück nach Frankreich."
+          ],
           "fact": "Camille und Jean sind bei ihm. Zaandam ist in diesen Monaten eine unerwartete Werkstatt zwischen London und der Rückkehr nach Frankreich.",
           "quote": {
             "text": "Zaandam ist besonders bemerkenswert, und es gibt hier zu malen für ein ganzes Leben.",

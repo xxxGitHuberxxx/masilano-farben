@@ -24,7 +24,7 @@
   "sumowrest": {
     "text": [
       "Deux lutteurs de sumo s’inclinent l’un vers l’autre, fermement, le regard baissé. Des noms et des titres se tiennent en haut de la feuille.",
-      "La feuille montre Takaneyama Yoichiemon et Sendagawa Kichigorō et naît vers 1790 à 1793, encore dans les années Shunrō."
+      "La feuille montre Takaneyama Yoichiemon et Sendagawa Kichigorō et naît entre 1790 et 1793 environ, encore dans les années Shunrō."
     ],
     "fact": "Gravure sur bois en couleurs, Metropolitan Museum of Art, New York, vers 1790–1793."
   },
@@ -101,7 +101,7 @@
   "cherryview": {
     "text": [
       "Une compagnie cherche une place sous les cerisiers en fleurs. En dessous se tiennent des vers ; au-dessus, le paysage au bord de l’eau.",
-      "Le Rijksmuseum date le surimono des années vers 1810 à 1820."
+      "Le Rijksmuseum date le surimono entre 1810 et 1820 environ."
     ],
     "fact": "Surimono, Rijksmuseum, Amsterdam, AK-MAK-1586, vers 1810–1820."
   },
@@ -353,7 +353,7 @@
   "wave": {
     "text": [
       "Une grande vague s’élève au large de Kanagawa, les bateaux de pêche gisent de biais dans le creux. Tout petit, dans le vallon de la vague, se tient le Fuji.",
-      "La feuille appartient à la série « Trente-six vues du mont Fuji » et naît vers 1830 à 1832, lorsque Hokusai a déjà environ soixante-dix ans."
+      "La feuille appartient à la série « Trente-six vues du mont Fuji » et naît entre 1830 et 1832 environ, lorsque Hokusai a déjà environ soixante-dix ans."
     ],
     "fact": "« La Grande Vague de Kanagawa » (Kanagawa-oki nami ura), de la série du Fuji, vers 1830–1832."
   },
@@ -374,14 +374,14 @@
   "fujisundai": {
     "text": [
       "Depuis une éminence à Edo, le regard passe par-dessus toits et arbres jusqu’au Fuji. Surugadai se trouve dans le quartier de Kanda.",
-      "La feuille appartient à la suite « Trente-six vues du mont Fuji », parue vers 1830 à 1832 chez Nishimuraya Yohachi."
+      "La feuille appartient à la suite « Trente-six vues du mont Fuji », parue entre 1830 et 1832 environ chez Nishimuraya Yohachi."
     ],
     "fact": "« Le Fuji vu de Surugadai à Edo », Metropolitan Museum of Art, New York."
   },
   "sazai": {
     "text": [
       "Sur une haute salle de temple se tiennent de petites figures et regardent au loin, là où se tient le Fuji.",
-      "La salle Sazai appartient au temple des cinq cents arhats à Edo. Cette feuille aussi vient de la série du Fuji vers 1830 à 1832."
+      "La salle Sazai appartient au temple des cinq cents arhats à Edo. Cette feuille aussi vient de la série du Fuji (vers 1830–1832)."
     ],
     "fact": "« La Salle Sazai au temple des cinq cents arhats », Metropolitan Museum of Art, New York."
   },
@@ -395,7 +395,7 @@
   "meguro": {
     "text": [
       "Sous les pins et entre les huttes, la vue s’ouvre sur le Fuji. Meguro se trouve au sud d’Edo.",
-      "La feuille « Le Bas Meguro » appartient aux autres feuilles de la série du Fuji vers 1830 à 1832."
+      "La feuille « Le Bas Meguro » appartient aux autres feuilles de la série du Fuji (vers 1830–1832)."
     ],
     "fact": "« Le Bas Meguro », Metropolitan Museum of Art, New York."
   },
@@ -416,7 +416,7 @@
   "fujitsukuda": {
     "text": [
       "Au crépuscule, des bateaux gisent au large de l’île de Tsukuda ; le Fuji se dessine contre le ciel.",
-      "Tsukudajima se trouve à l’embouchure de la Sumida. La feuille appartient à la série du Fuji vers 1830 à 1832."
+      "Tsukudajima se trouve à l’embouchure de la Sumida. La feuille appartient à la série du Fuji (vers 1830–1832)."
     ],
     "fact": "« Tsukudajima dans la province de Musashi », Metropolitan Museum of Art, New York."
   },
@@ -430,7 +430,7 @@
   "tamagawa": {
     "text": [
       "Au bord de la rivière Tama, des voyageurs se tiennent sous les arbres ; le Fuji apparaît au-dessus de l’eau.",
-      "La Tama forma longtemps la limite de la province de Musashi. La feuille appartient à la série du Fuji vers 1830 à 1832."
+      "La Tama forma longtemps la limite de la province de Musashi. La feuille appartient à la série du Fuji (vers 1830–1832)."
     ],
     "fact": "« La Rivière Tama dans la province de Musashi », Metropolitan Museum of Art, New York."
   },
@@ -451,7 +451,7 @@
   "climbing": {
     "text": [
       "Crampons et bâtons à la main, des groupes gravissent le versant du Fuji ; au-dessus d’eux, le sommet gît dans la neige.",
-      "La feuille montre ceux qui gravissent le mont lui-même et appartient à la série du Fuji vers 1830 à 1832."
+      "La feuille montre ceux qui gravissent le mont lui-même et appartient à la série du Fuji (vers 1830–1832)."
     ],
     "fact": "« Groupes d’alpinistes », Metropolitan Museum of Art, New York."
   },
@@ -465,14 +465,14 @@
   "kirifuri": {
     "text": [
       "Une chute large et déchirée se précipite le long d’une paroi rocheuse ; de petits pèlerins se tiennent au pied et dans les gorges latérales.",
-      "La feuille appartient à la suite « Tour des cascades des provinces » (Shokoku taki meguri), parue vers 1832 à 1833 chez Nishimuraya Yohachi. La cascade de Kirifuri se trouve au mont Kurokami, dans la province de Shimotsuke."
+      "La feuille appartient à la suite « Tour des cascades des provinces » (Shokoku taki meguri), parue entre 1832 et 1833 environ chez Nishimuraya Yohachi. La cascade de Kirifuri se trouve au mont Kurokami, dans la province de Shimotsuke."
     ],
     "fact": "« La Cascade de Kirifuri au mont Kurokami, province de Shimotsuke », Metropolitan Museum of Art, New York."
   },
   "yoshitsune": {
     "text": [
       "Une chute abondante tombe dans un bassin clair ; des cavaliers et des hommes tiennent des chevaux au bord – le lieu où la légende fait laver son cheval à Yoshitsune.",
-      "Yoshino se trouve dans la province de Yamato. La feuille vient de la même série des cascades vers 1832 à 1833."
+      "Yoshino se trouve dans la province de Yamato. La feuille vient de la même série des cascades (vers 1832–1833)."
     ],
     "fact": "« La Cascade où Yoshitsune lava son cheval, à Yoshino », Metropolitan Museum of Art, New York."
   },
@@ -493,14 +493,14 @@
   "ono": {
     "text": [
       "Une chute se précipite à côté d’un village et d’un pont ; le linge et les voyageurs bordent le chemin du Kisokaidō.",
-      "Ono se trouve sur l’ancienne route de l’intérieur. La feuille naît vers 1832 à 1833, dans la série des cascades."
+      "Ono se trouve sur l’ancienne route de l’intérieur. La feuille naît entre 1832 et 1833 environ, dans la série des cascades."
     ],
     "fact": "« La Cascade d’Ono sur le Kisokaidō », Metropolitan Museum of Art, New York."
   },
   "roben": {
     "text": [
       "Sous une chute pesante, des pèlerins sont assis et debout dans une grotte de roche ; la poussière d’eau remplit le sol.",
-      "La cascade de Rōben se trouve au mont sacré Ōyama, dans la province de Sagami. La feuille appartient à la série des cascades vers 1832 à 1833."
+      "La cascade de Rōben se trouve au mont sacré Ōyama, dans la province de Sagami. La feuille appartient à la série des cascades (vers 1832–1833)."
     ],
     "fact": "« La Cascade de Rōben à l’Ōyama, province de Sagami », Metropolitan Museum of Art, New York."
   },
@@ -591,98 +591,98 @@
   "peoniescanary": {
     "text": [
       "De grandes pivoines pleines remplissent la feuille ; un serin jaune est assis parmi les fleurs.",
-      "La feuille parut vers 1833 à 1834 chez Nishimuraya Yohachi, dans une suite sans titre d’images de fleurs et d’oiseaux."
+      "La feuille parut entre 1833 et 1834 environ chez Nishimuraya Yohachi, dans une suite sans titre d’images de fleurs et d’oiseaux."
     ],
     "fact": "« Pivoines et serin », Wikimedia Commons (Google Art Project), domaine public."
   },
   "bullfinch": {
     "text": [
       "Un bouvreuil est assis sur une branche de cerisier pleureur en fleurs ; les fleurs pendent légèrement vers le bas.",
-      "La feuille appartient à la même suite de fleurs et d’oiseaux vers 1833 à 1834. Cette épreuve se trouve à l’Art Institute of Chicago."
+      "La feuille appartient à la même suite de fleurs et d’oiseaux (vers 1833–1834). Cette épreuve se trouve à l’Art Institute of Chicago."
     ],
     "fact": "« Bouvreuil et cerisier pleureur », Art Institute of Chicago."
   },
   "irisesgh": {
     "text": [
       "Des iris se tiennent serrés les uns contre les autres ; une sauterelle est assise sur une feuille.",
-      "Le Metropolitan Museum date la feuille de la fin des années 1820 ou vers 1830 ; la suite de fleurs sans titre paraît vers 1833 à 1834 chez Nishimuraya Yohachi."
+      "Le Metropolitan Museum date la feuille de la fin des années 1820 ou vers 1830 ; la suite de fleurs sans titre paraît entre 1833 et 1834 environ chez Nishimuraya Yohachi."
     ],
     "fact": "« Iris et sauterelle », Metropolitan Museum of Art, New York."
   },
   "bellflower": {
     "text": [
       "Des campanules violettes se penchent sur la feuille ; une libellule s’est posée sur une tige.",
-      "Cette feuille aussi appartient à la suite de fleurs et d’oiseaux, parue vers 1833 à 1834 chez Nishimuraya Yohachi."
+      "Cette feuille aussi appartient à la suite de fleurs et d’oiseaux, parue entre 1833 et 1834 environ chez Nishimuraya Yohachi."
     ],
     "fact": "« Campanules et libellule », Metropolitan Museum of Art, New York."
   },
   "chrysbee": {
     "text": [
       "Des chrysanthèmes roses et blancs remplissent l’image ; une abeille vole devant les fleurs.",
-      "La feuille de la suite de fleurs vers 1833 à 1834 se trouve au Centre Céramique à Maastricht."
+      "La feuille de la suite de fleurs (vers 1833–1834) se trouve au Centre Céramique à Maastricht."
     ],
     "fact": "« Chrysanthèmes et abeille », Centre Céramique, Maastricht."
   },
   "poppybloom": {
     "text": [
       "Des coquelicots rouge-orangé s’ouvrent au-dessus de capsules en bouton et d’un feuillage dentelé.",
-      "La feuille appartient à la suite de fleurs sans titre vers 1833 à 1834. Cette épreuve vient de l’Art Institute of Chicago."
+      "La feuille appartient à la suite de fleurs sans titre (vers 1833–1834). Cette épreuve vient de l’Art Institute of Chicago."
     ],
     "fact": "« Coquelicots », Art Institute of Chicago."
   },
   "lilybloom": {
     "text": [
       "De grands lys pendent en un arc au-dessus de la feuille ; les fleurs sont claires, les tiges vert foncé.",
-      "Les lys aussi appartiennent à la suite de fleurs, parue vers 1833 à 1834 chez Nishimuraya Yohachi. Épreuve à l’Art Institute of Chicago."
+      "Les lys aussi appartiennent à la suite de fleurs, parue entre 1833 et 1834 environ chez Nishimuraya Yohachi. Épreuve à l’Art Institute of Chicago."
     ],
     "fact": "« Lys », Art Institute of Chicago."
   },
   "hydrangeasw": {
     "text": [
       "Une hirondelle rase un hortensia ; les ombelles arrondies remplissent le côté droit.",
-      "La feuille de la suite de fleurs et d’oiseaux vers 1833 à 1834 se trouve à l’Art Institute of Chicago."
+      "La feuille de la suite de fleurs et d’oiseaux (vers 1833–1834) se trouve à l’Art Institute of Chicago."
     ],
     "fact": "« Hortensia et hirondelle », Art Institute of Chicago."
   },
   "mornoglory": {
     "text": [
       "Des ipomées s’enroulent sur la feuille ; une petite rainette est assise parmi les fleurs.",
-      "La feuille appartient à la même suite vers 1833 à 1834. Épreuve à l’Art Institute of Chicago."
+      "La feuille appartient à la même suite (vers 1833–1834). Épreuve à l’Art Institute of Chicago."
     ],
     "fact": "« Ipomées et rainette », Art Institute of Chicago."
   },
   "choshisea": {
     "text": [
       "Une vague raide et sombre soulève un bateau au large de Chōshi ; l’écume se brise sur la proue.",
-      "La feuille appartient à la suite « Mille images de la mer » (Chie no umi), parue vers 1832 à 1834. Chōshi se trouve dans la province de Shimōsa, sur la côte ouverte."
+      "La feuille appartient à la suite « Mille images de la mer » (Chie no umi), parue entre 1832 et 1834 environ. Chōshi se trouve dans la province de Shimōsa, sur la côte ouverte."
     ],
     "fact": "« Chōshi dans la province de Shimōsa », Wikimedia Commons, domaine public."
   },
   "kinufish": {
     "text": [
       "Sur la rivière Kinu, des hommes se tiennent dans l’eau peu profonde et soulèvent des paniers ; le talus de la rive est brun-rouge.",
-      "La feuille de la série de la mer et des rivières vers 1832 à 1834 se trouve au Museum of Fine Arts à Boston."
+      "La feuille de la série de la mer et des rivières (vers 1832–1834) se trouve au Museum of Fine Arts à Boston."
     ],
     "fact": "« Pêche au panier dans la rivière Kinu », Museum of Fine Arts, Boston."
   },
   "torchfish": {
     "text": [
       "La nuit, des torches brillent au-dessus de l’eau ; des hommes pêchent au bord, dans la province de Kai.",
-      "La feuille « Pêche à la lumière des torches » appartient à la suite « Mille images de la mer », vers 1832 à 1834."
+      "La feuille « Pêche à la lumière des torches » appartient à la suite « Mille images de la mer » (vers 1832–1834)."
     ],
     "fact": "« Pêche à la lumière des torches dans la province de Kai », Wikimedia Commons, domaine public."
   },
   "gotowhale": {
     "text": [
       "Au large des îles Gotō, des bateaux entourent une baleine ; des hommes sur les navires tiennent des harpons et des cordes.",
-      "La feuille de la série « Mille images de la mer » vers 1832 à 1834 se trouve à l’Art Institute of Chicago."
+      "La feuille de la série « Mille images de la mer » (vers 1832–1834) se trouve à l’Art Institute of Chicago."
     ],
     "fact": "« Pêche à la baleine au large des îles Gotō », Art Institute of Chicago."
   },
   "nobotosea": {
     "text": [
       "Sur un rivage calme à Noboto, des personnes se tiennent dans l’eau peu profonde ; ombrelles et bateaux bordent la rive.",
-      "Noboto se trouve dans la province de Shimōsa. La feuille de la série de la mer vers 1832 à 1834 est accrochée au Metropolitan Museum of Art."
+      "Noboto se trouve dans la province de Shimōsa. La feuille de la série de la mer (vers 1832–1834) est accrochée au Metropolitan Museum of Art."
     ],
     "fact": "« Noboto dans la province de Shimōsa », Metropolitan Museum of Art, New York."
   },
@@ -745,14 +745,14 @@
   "libai": {
     "text": [
       "Le poète chinois Li Bai se tient avec un compagnon sur un rebord de roche et lève les yeux vers une haute cascade.",
-      "La feuille appartient à la suite « Miroir fidèle des poèmes chinois et japonais » (Shiika shashin kyō), parue vers 1833 à 1834. Épreuve au Metropolitan Museum of Art."
+      "La feuille appartient à la suite « Miroir fidèle des poèmes chinois et japonais » (Shiika shashin kyō), parue entre 1833 et 1834 environ. Épreuve au Metropolitan Museum of Art."
     ],
     "fact": "« Li Bai contemplant une cascade », Metropolitan Museum of Art, New York."
   },
   "ministoru": {
     "text": [
       "Sous un croissant de lune, trois hommes se tiennent et sont assis au bord d’un lac ; des bateaux gisent calmes, le Fuji se dessine à l’horizon.",
-      "Le Cleveland Museum of Art nomme le haut ministre Tōru (822–895), fils d’un empereur, comme la figure représentée. La feuille appartient à la suite des poètes vers 1833 à 1835."
+      "Le Cleveland Museum of Art nomme le haut ministre Tōru (822–895), fils d’un empereur, comme la figure représentée. La feuille appartient à la suite des poètes (vers 1833–1835)."
     ],
     "fact": "« Le Ministre Tōru près d’un lac sous un croissant de lune », Cleveland Museum of Art."
   },

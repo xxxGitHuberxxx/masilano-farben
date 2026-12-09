@@ -276,7 +276,7 @@
     "mapLabel": "Kunstschau",
     "intro": [
       "Nel 1905 il cosiddetto gruppo di Klimt lascia la Secessione. Il 1° giugno 1908 Klimt inaugura la Kunstschau in un edificio provvisorio eretto da Josef Hoffmann sul terreno dell’attuale Konzerthaus. Nel discorso festivo dice che nessun ambito della vita umana è troppo insignificante per offrire spazio agli sforzi artistici.",
-      "Nella sala progettata per Klimt è appeso, fra le altre opere, «Il bacio» del 1907-1908. Lo Stato austriaco acquista il quadro per la Moderne Galerie, l’attuale Belvedere. Negli stessi anni nascono densi pezzi di giardino e di prato."
+      "Nella sala progettata per Klimt è appeso, fra le altre opere, «Il bacio» (intorno al 1907–1909). Lo Stato austriaco acquista il quadro per la Moderne Galerie, l’attuale Belvedere. Negli stessi anni nascono densi pezzi di giardino e di prato."
     ]
   },
   "klimtstoclet": {
@@ -430,10 +430,10 @@
   },
   "kiss": {
     "text": [
-      "Una coppia si abbraccia al bordo di un prato fiorito, avvolta in vesti d’oro. Il quadro si chiama «Il bacio», è quadrato e nasce dal 1907 al 1908.",
+      "Una coppia si abbraccia al bordo di un prato fiorito, avvolta in vesti d’oro. Il quadro si chiama «Il bacio», è quadrato e nasce intorno al 1907-1909.",
       "Viene mostrato nel 1908 alla Kunstschau di Vienna. Lo Stato austriaco lo acquista sul posto per la Moderne Galerie, l’attuale Belvedere."
     ],
-    "fact": "Olio su tela con foglia d’oro, 1907–1908. Österreichische Galerie Belvedere, Vienna.",
+    "fact": "Olio su tela con foglia d’oro, intorno al 1907–1909. Österreichische Galerie Belvedere, Vienna.",
     "quote": {
       "text": "…che nessun ambito della vita umana è troppo insignificante o umile per offrire spazio agli sforzi artistici.",
       "cite": "Discorso inaugurale della Kunstschau, Vienna, 1° giugno 1908"
@@ -441,10 +441,15 @@
   },
   "kissdetail": {
     "text": [
-      "Il particolare mostra le teste della coppia de «Il bacio»: i volti vicini, l’oro della veste intorno a loro. L’intero quadro nasce dal 1907 al 1908.",
-      "Il 1° giugno 1908 Klimt inaugura la Kunstschau a Vienna. Nel discorso festivo dice che nessun ambito della vita umana è troppo insignificante per offrire spazio agli sforzi artistici. «Il bacio» vi è mostrato e lo Stato lo acquista."
+      "Il particolare mostra le teste della coppia de «Il bacio»: i volti vicini, l’oro della veste intorno a loro. L’intero quadro nasce intorno al 1907-1909.",
+      "Il 1° giugno 1908 Klimt inaugura la Kunstschau a Vienna. Nel discorso festivo dice che nessun ambito della vita umana è troppo insignificante per offrire spazio agli sforzi artistici. «Il bacio» vi è mostrato ancora incompiuto, e lo Stato lo acquista."
     ],
-    "fact": "Olio su tela con foglia d’oro, dettaglio, 1907–1908. Österreichische Galerie Belvedere, Vienna.",
+    "chapterText": [
+      "Il particolare mostra le teste della coppia de «Il bacio»: i volti vicini, l’oro della veste intorno a loro. Klimt inizia probabilmente l’intero quadro nel 1907.",
+      "Il 1° giugno 1908 Klimt inaugura la Kunstschau a Vienna. «Il bacio» vi è mostrato, ancora incompiuto e con il titolo «Gli amanti», e lo Stato lo acquista.",
+      "Klimt lavora con vera foglia d’oro, d’argento e di platino e con colori a olio e resina su tela preparata."
+    ],
+    "fact": "Olio su tela con foglia d’oro, dettaglio, intorno al 1907–1909. Österreichische Galerie Belvedere, Vienna.",
     "quote": {
       "text": "…che nessun ambito della vita umana è troppo insignificante o umile per offrire spazio agli sforzi artistici.",
       "cite": "Discorso inaugurale della Kunstschau, Vienna, 1° giugno 1908"
@@ -524,6 +529,10 @@
     "text": [
       "Una donna con un grande cappello e un boa di piume guarda di lato fuori dal quadro, il volto vicino e chiaro su un fondo scuro. Il ritratto nasce nel 1909.",
       "Si trova in collezione privata. Nello stesso anno Klimt viaggia in Spagna e scrive da Toledo ad Emilie Flöge: «Anche il Greco è magnifico!»"
+    ],
+    "chapterText": [
+      "Una donna con un grande cappello e un boa di piume guarda di lato fuori dal quadro, il volto vicino e chiaro su un fondo scuro. Il ritratto nasce nel 1909.",
+      "Si trova in collezione privata. Nello stesso anno Klimt viaggia in Spagna e scrive da Toledo ad Emilie Flöge."
     ],
     "fact": "Olio su tela, 1909. Collezione privata.",
     "quote": {
@@ -745,6 +754,11 @@
     "text": [
       "Una donna in un abito bianco siede volta verso lo spettatore, gran parte della superficie resta aperta. Il ritratto degli anni 1917-1918 resta incompiuto.",
       "È appeso al Belvedere di Vienna. Il 30 dicembre 1917 Klimt scrive da Winkelsdorf ad Emilie Flöge e le augura un «anno nuovo il più, il più felice – come ne abbiamo entrambi così urgentemente bisogno»."
+    ],
+    "chapterText": [
+      "Una donna in un abito bianco siede volta verso lo spettatore, gran parte della superficie resta aperta. Il ritratto degli anni 1917-1918 resta incompiuto.",
+      "È appeso al Belvedere di Vienna. Il 30 dicembre 1917 Klimt scrive da Winkelsdorf ad Emilie Flöge.",
+      "L’11 gennaio 1918 Klimt è colpito da un ictus; muore il 6 febbraio 1918 a Vienna."
     ],
     "fact": "Olio su tela, intorno al 1917–1918, incompiuto. Österreichische Galerie Belvedere, Vienna.",
     "quote": {

@@ -388,6 +388,11 @@
       "Nella primavera del 1871 Monet non torna subito in Francia. Resta a Zaandam, a nord di Amsterdam, da maggio fino all’autunno.",
       "Le barche giacciono sullo Zaan, di fronte a case colorate. Scrive a Pissarro che qui c’è da dipingere per tutta una vita."
     ],
+    "chapterText": [
+      "Nella primavera del 1871 Monet non torna subito in Francia. Resta a Zaandam, a nord di Amsterdam, da fine maggio o inizio giugno fino all’autunno.",
+      "Le barche giacciono sullo Zaan, di fronte a case colorate.",
+      "Camille e Jean sono con lui. In autunno la famiglia torna in Francia."
+    ],
     "fact": "Camille e Jean sono con lui. Zaandam è in questi mesi una bottega inattesa tra Londra e il ritorno in Francia.",
     "quote": {
       "text": "Zaandam è particolarmente notevole, e qui c’è da dipingere per tutta una vita.",

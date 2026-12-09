@@ -739,6 +739,11 @@
       "Vincent comme peintre, la palette à la main, la toile à côté de lui, le regard fixé sur nous. Le tableau naît au début de 1888, encore à Paris, et est un accord final conscient.",
       "Il veut peser moins à Theo, et il veut aller dans le Midi, « où il y a encore plus de couleur et encore plus de soleil ». Ce qu’il espère atteindre, il l’écrit à sa sœur tout simplement : peindre un bon portrait. Puis il fait ses bagages et part pour Arles."
     ],
+    "chapterText": [
+      "Vincent comme peintre, la palette à la main, la toile à côté de lui, le regard fixé sur nous. Le tableau naît au début de 1888, encore à Paris, et est un accord final conscient.",
+      "Il veut peser moins à Theo, et il veut aller dans le Midi. Puis il fait ses bagages et part pour Arles.",
+      "Sur la palette se trouvent les paires de couleurs complémentaires rouge et vert, jaune et violet, bleu et orange – précisément les couleurs avec lesquelles le tableau est peint, comme le bleu de la blouse à côté du rouge orangé de la barbe."
+    ],
     "fact": "Le tableau appartient au Van Gogh Museum et a été fait à l’hiver 1887/88, encore avant le départ pour Arles. C’est l’autoportrait de Vincent comme artisan : palette, pinceau, travail.",
     "quote": {
       "text": "Si je n’avais pas Theo, il ne me serait pas possible de parvenir à mon droit avec mon travail ; mais puisque je l’ai pour ami, je crois que j’avancerai encore et que je pourrai tenir. Mon plan est, dès que je le pourrai, d’aller un temps dans le Midi, où il y a encore plus de couleur et encore plus de soleil. Ce que j’espère atteindre, c’est de peindre un bon portrait.",
@@ -1005,6 +1010,11 @@
       "Un zouave en uniforme bleu avec un rouge-orange défraîchi, le bonnet rouge, le regard ferme. Vincent a enfin un modèle et commence plus d’un portrait de lui.",
       "Il décrit le jeune homme comme un garçon au petit visage, au cou de taureau et à l’œil de tigre. La couleur de l’uniforme est dure, dit-il – un bleu ordinaire, difficile à saisir."
     ],
+    "chapterText": [
+      "Un zouave en uniforme bleu avec un rouge-orange défraîchi, le bonnet rouge, le regard ferme. Vincent a enfin un modèle et commence plus d’un portrait de lui.",
+      "La couleur de l’uniforme est dure, dit-il – un bleu ordinaire, difficile à saisir.",
+      "Il plaque la tête contre une porte peinte en vert et les briques orangées d’un mur. Le tableau appartient au Van Gogh Museum."
+    ],
     "fact": "Le tableau appartient au Van Gogh Museum. C’est la demi-figure du zouave, peinte en juin 1888 ; une version assise naît en même temps.",
     "quote": {
       "text": "Enfin j’ai un modèle – un zouave – c’est un garçon au petit visage, au cou de taureau et à l’œil de tigre, et j’ai commencé un portrait et j’en ai recommencé un autre.",
@@ -1053,8 +1063,13 @@
   },
   "milliet": {
     "text": [
-      "Paul-Eugène Milliet, sous-lieutenant des zouaves, en uniforme, contre un ciel nocturne avec un croissant de lune. Vincent lui donne des leçons de dessin avec le cadre perspectif.",
+      "Paul-Eugène Milliet, sous-lieutenant des zouaves, en uniforme, sur un fond vert émeraude avec une lune et une étoile, l’emblème de son régiment. Vincent lui donne des leçons de dessin avec le cadre perspectif.",
       "Milliet pose et aide plus tard à porter des tableaux à Paris. Pendant l’hiver, le portrait est accroché dans la chambre de Vincent, à côté du portrait de Boch."
+    ],
+    "chapterText": [
+      "Paul-Eugène Milliet, sous-lieutenant des zouaves, en uniforme : le képi rouge sur un fond vert émeraude, en haut à droite une lune et une étoile, l’emblème de son régiment.",
+      "Milliet pose et aide plus tard à porter des tableaux à Paris. Pendant l’hiver, le portrait est accroché dans la chambre de Vincent, à côté du portrait de Boch.",
+      "Le tableau appartient au Kröller-Müller Museum et naît à la fin de septembre 1888. Milliet montre du zèle pour apprendre et commence lui-même à dessiner. Le 1er novembre 1888, il doit partir pour Guelma, en Algérie."
     ],
     "fact": "Le tableau appartient au Kröller-Müller Museum et naît en septembre 1888.",
     "quote": {
@@ -1091,6 +1106,11 @@
     "text": [
       "L’intérieur du café de nuit : des murs rouge sang, un billard vert, quatre lampes d’un jaune citron, quelques hôtes qui sont assis ou dorment dans les coins. Vincent y a peint trois nuits et a dormi le jour.",
       "Il veut exprimer avec le rouge et le vert les « terribles passions humaines ». Le tableau, dit-il, est l’un des plus laids qu’il ait faits – et pourtant il le met à côté des Mangeurs de pommes de terre."
+    ],
+    "chapterText": [
+      "L’intérieur du café de nuit : des murs rouge sang, un billard vert, quatre lampes d’un jaune citron, quelques hôtes qui sont assis ou dorment dans les coins. Vincent y a peint trois nuits et a dormi le jour.",
+      "Le tableau, dit-il, est l’un des plus laids qu’il ait faits – et pourtant il le met à côté des Mangeurs de pommes de terre.",
+      "En septembre, il peint trois tableaux de nuit : la terrasse du café sous les étoiles, l’intérieur du café de nuit et le ciel étoilé sur le Rhône. Le ciel étoilé, écrit-il à Theo, il le peint la nuit même, sous un bec de gaz."
     ],
     "fact": "Le tableau appartient à la Yale University Art Gallery à New Haven et naît en septembre 1888.",
     "quote": {
@@ -1285,6 +1305,11 @@
       "Deux hauts cyprès remplissent la hauteur de la toile, d’un vert sombre et comme des flammes, devant un bas fourré, derrière des collines et un ciel clair. Vincent lutte avec ce difficile vert bouteille.",
       "Les arbres l’occupent tout l’été. Dans les lignes, écrit-il, ils sont beaux comme un obélisque égyptien."
     ],
+    "chapterText": [
+      "Deux hauts cyprès remplissent la hauteur de la toile, d’un vert sombre et comme des flammes, devant un bas fourré, derrière des collines et un ciel clair. Vincent lutte avec ce difficile vert bouteille.",
+      "Les arbres l’occupent tout l’été.",
+      "Deux études de cyprès naissent ; il travaille les avant-plans par des empâtements de blanc de céruse, ce qui donne de la fermeté aux terrains. Le tableau appartient au Metropolitan Museum of Art à New York et naît en juin 1889."
+    ],
     "fact": "Le tableau appartient au Metropolitan Museum of Art à New York et naît en juin 1889.",
     "quote": {
       "text": "Les cyprès ne me lâchent pas, je voudrais en faire quelque chose comme les toiles de tournesols, parce qu’il m’étonne qu’on ne les ait pas encore faits comme je les vois. Dans les lignes et les proportions ils sont beaux comme un obélisque égyptien.",
@@ -1309,6 +1334,10 @@
     "text": [
       "Un champ de blé doré, deux cyprès, à droite des buissons d’un vert olive, derrière des collines violettes et un ciel plein de tourbillons blancs. C’est le tableau d’été typique de Saint-Rémy : champ, arbre et montagne ensemble.",
       "Début juillet, il écrit à Theo d’une toile avec des cyprès, des épis de blé, des pavots et un ciel bleu, qui est comme un tissu écossais à carreaux colorés."
+    ],
+    "chapterText": [
+      "Un champ de blé doré, deux cyprès, à droite des buissons d’un vert olive, derrière des collines violettes et un ciel plein de tourbillons blancs. C’est le tableau d’été typique de Saint-Rémy : champ, arbre et montagne ensemble.",
+      "Dès que Vincent peut aller en rase campagne à Saint-Rémy, il peint les champs de blé devant les Alpilles et les cyprès. Durant l’été 1889, il dessine ce tableau et envoie la feuille à son frère Theo le 2 juillet."
     ],
     "fact": "Le tableau appartient au Metropolitan Museum of Art à New York et naît en juin 1889.",
     "quote": {
@@ -1367,6 +1396,11 @@
     "text": [
       "Un grand soleil jaune se tient au-dessus des oliviers, le ciel presque orange, le sol en ocre rompu. Ici l’argent des feuilles est plongé dans une lumière chaude.",
       "Vincent écrit que cela l’attire de travailler au milieu de l’or ou de l’argent – mais que c’est très difficile, très difficile."
+    ],
+    "chapterText": [
+      "Un grand soleil jaune se tient au-dessus des oliviers, le ciel presque orange, le sol en ocre rompu. Ici l’argent des feuilles est plongé dans une lumière chaude.",
+      "Vincent écrit que cela l’attire de travailler au milieu de l’or ou de l’argent.",
+      "Les oliveraies devant les collines deviennent pour lui un sujet à part. En décembre 1889, il peint aussi la cueillette des olives : des gens qui ramassent les olives sous les arbres, par des journées claires et froides, sous un beau soleil."
     ],
     "fact": "Le tableau appartient au Minneapolis Institute of Art et naît en novembre 1889.",
     "quote": {
@@ -1436,6 +1470,12 @@
       "Un homme sur un cheval, un blessé est hissé sur l’animal, les couleurs violentes et nettes. Vincent annonce à Theo qu’il copiera aussi le Bon Samaritain de Delacroix.",
       "Comme pour la Pietà, ce qui lui importe n’est pas une copie fidèle du modèle, mais une interprétation en couleur d’une scène qu’il estime."
     ],
+    "chapterText": [
+      "Un homme sur un cheval, un blessé est hissé sur l’animal, les couleurs violentes et nettes.",
+      "Comme pour la Pietà, ce qui lui importe n’est pas une copie fidèle du modèle, mais une interprétation en couleur d’une scène qu’il estime.",
+      "Le modèle est une estampe d’après Delacroix. Le tableau naît en mai 1890, peu avant que Vincent ne quitte Saint-Rémy.",
+      "Il travaille avec des lignes appuyées et une touche ondulée."
+    ],
     "fact": "Le tableau appartient au Kröller-Müller Museum à Otterlo et naît en mai 1890.",
     "quote": {
       "text": "Je vais aussi copier le Bon Samaritain de Delacroix.",
@@ -1465,7 +1505,12 @@
       "Le semeur s’avance sur le champ, le bras déployé, derrière lui le soleil. Vincent a le motif avec lui depuis des années – ici encore une fois d’après Millet, en un jaune et un violet vigoureux.",
       "Il écrit qu’il met devant lui le noir et blanc de Delacroix ou de Millet et qu’il improvise la couleur par-dessus."
     ],
-    "fact": "Le tableau appartient au Kröller-Müller Museum à Otterlo et naît en octobre ou novembre 1889.",
+    "chapterText": [
+      "Le semeur s’avance sur le champ, le bras déployé, derrière lui le soleil. Vincent a le motif avec lui depuis des années – ici encore une fois d’après Millet, en un jaune et un violet vigoureux.",
+      "En septembre 1889, Vincent écrit depuis l’asile qu’il n’a pour le moment pas de modèles ; en copiant, dit-il, il ne perd pas la figure de vue.",
+      "Vincent connaît « Le Semeur » de Millet par une eau-forte de Lerat. Selon le Kröller-Müller Museum, il va plus loin que Millet dans la couleur ; Millet peignait surtout en tons terreux et sombres."
+    ],
+    "fact": "Le tableau appartient au Kröller-Müller Museum à Otterlo et naît en janvier 1890.",
     "quote": {
       "text": "Je mets devant moi le noir et blanc de Delacroix ou de Millet ou d’après eux comme motif. Et alors j’improvise la couleur par-dessus, naturellement pas tout à fait comme moi-même, mais en cherchant des souvenirs de leurs tableaux.",
       "cite": "Lettre 805, Saint-Rémy-de-Provence, vers le 20 septembre 1889, à Theo"
@@ -1510,6 +1555,11 @@
     "text": [
       "Des branches d’amandier en fleurs contre un ciel clair, d’un bleu pâle : pas de sol, pas d’horizon, seulement des branches et des fleurs. Vincent peint le tableau pour le fils nouveau-né de son frère.",
       "Il écrit à sa sœur qu’il a commencé pour l’enfant une grande toile bleu ciel, sur laquelle se détachent des branches en fleurs. Plus tard, le tableau est accroché chez Theo et Jo au-dessus du piano."
+    ],
+    "chapterText": [
+      "Des branches d’amandier en fleurs contre un ciel clair, d’un bleu pâle : pas de sol, pas d’horizon, seulement des branches et des fleurs. Vincent peint le tableau pour le fils nouveau-né de son frère.",
+      "Plus tard, le tableau est accroché chez Theo et Jo au-dessus du piano.",
+      "En mai, Vincent quitte l’asile. Il passe par Paris, voit Theo, Jo et l’enfant, et continue vers Auvers-sur-Oise."
     ],
     "fact": "Le tableau appartient au Van Gogh Museum à Amsterdam. Vincent Willem, le fils de Theo et Jo, vient au monde le 31 janvier 1890.",
     "quote": {
@@ -1576,10 +1626,15 @@
   },
   "marguerite": {
     "text": [
-      "Marguerite Gachet, la fille du médecin, est assise en robe blanche au piano, le mur derrière elle vert. Vincent peint le portrait en format haut avec une joie visible et le dit difficile.",
-      "Il écrit à Theo exactement les couleurs : la robe rose, le mur vert avec un point orange, le tapis rouge avec un point vert, le piano d’un violet sombre. Aujourd’hui le tableau est accroché à Bâle."
+      "Marguerite Gachet, la fille du médecin, est assise en robe claire au piano, le mur derrière elle vert. Vincent peint le portrait en format haut avec une joie visible et le dit difficile.",
+      "Il écrit à Theo exactement les couleurs : la robe rose, le mur vert avec un point orange, le tapis rouge avec un point vert, le piano d’un violet sombre. Aujourd’hui le tableau est accroché à Bâle, et la robe paraît presque blanche : selon Martin Bailey, auteur de « Van Gogh’s Finale », les rouges particulièrement fragiles de Vincent ont pâli, et la robe rose est devenue un blanc aux reflets bleutés et violacés."
     ],
-    "fact": "Le tableau appartient au Kunstmuseum Basel et naît en juin 1890. Marguerite Gachet a alors dix-neuf ans.",
+    "chapterText": [
+      "Marguerite Gachet, la fille du médecin, est assise en robe claire au piano, le mur derrière elle vert. Vincent peint le portrait en format haut avec une joie visible et le dit difficile.",
+      "Aujourd’hui le tableau est accroché à Bâle, et la robe paraît presque blanche. Les rouges de Vincent sont particulièrement fragiles ; selon Martin Bailey, auteur de « Van Gogh’s Finale », la robe rose a pâli en un blanc aux reflets bleutés et violacés.",
+      "Le 20 mai 1890, Vincent arrive à Auvers-sur-Oise ; le docteur Paul Gachet, lui-même peintre à ses heures, doit veiller sur lui. Marguerite Gachet a alors 21 ans ; le 22 juin, la famille fête son anniversaire et celui de son frère, Vincent est invité à déjeuner, et le portrait naît la même semaine."
+    ],
+    "fact": "Le tableau appartient au Kunstmuseum Basel et naît en juin 1890. Marguerite Gachet a alors 21 ans.",
     "quote": {
       "text": "Hier et avant-hier j’ai peint le portrait de Mlle Gachet, que tu verras j’espère bientôt. La robe est rose, le mur du fond vert avec un point orange, le tapis rouge avec un point vert, le piano d’un violet sombre.",
       "cite": "Lettre 893, Auvers-sur-Oise, 28 juin 1890, à Theo"
@@ -1607,6 +1662,10 @@
     "text": [
       "Des chaumières à Cordeville, dans un vert et un violet profonds, le chemin clair devant. Vincent peint les vieux toits, dont il espère que des tableaux sérieux pourraient couvrir les frais du séjour.",
       "Peu après l’arrivée, il écrit d’une étude de vieux chaumes, devant un champ en fleurs et du blé, derrière une colline."
+    ],
+    "chapterText": [
+      "Des chaumières à Cordeville, dans un vert et un violet profonds, le chemin clair devant. Vincent peint les vieux toits, dont il espère que des tableaux sérieux pourraient couvrir les frais du séjour.",
+      "Le 20 mai 1890, Vincent arrive à Auvers-sur-Oise, au nord de Paris. En 1905, il est montré dans la rétrospective Van Gogh au Salon des Indépendants à Paris, et la même année à Amsterdam. Le tableau a appartenu à la collection du docteur Paul Gachet, puis à son fils ; en 1954, il est entré dans les collections de l’État à titre de don.",
     ],
     "fact": "Le tableau appartient au Musée d’Orsay à Paris et naît en juin 1890.",
     "quote": {

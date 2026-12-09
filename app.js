@@ -99,6 +99,7 @@ function withPathPack(path, fn){
 const PLAYER_NAME_KEY = 'masilano.playerName.v1';
 const CERT_DATE_KEY = id => 'masilano.certDate.v1.' + id;
 let albumViewId = null;
+let albumViewReq = 0;
 let albumArtistId = null;
 let albumIndexCache = null;
 let certCtx = null;
@@ -111,7 +112,7 @@ function loadTitles(){
     return Promise.resolve(window.MASILANO_TITLES);
   }
   if (titlesLoading) return titlesLoading;
-  const src = 'titles.js?v=1048';
+  const src = 'titles.js?v=1049';
   const boot = (I && I.loadScriptOnce) ? I.loadScriptOnce(src) : new Promise((res, rej) => {
     const s = document.createElement('script');
     s.src = src; s.onload = res; s.onerror = rej; document.head.appendChild(s);
@@ -123,7 +124,7 @@ function loadTitles(){
   return titlesLoading;
 }
 function assetPin(src){
-  return src.indexOf('?') >= 0 ? src : src + '?v=1048';
+  return src.indexOf('?') >= 0 ? src : src + '?v=1049';
 }
 function loadOnce(src){
   const url = assetPin(src);
@@ -209,6 +210,8 @@ function syncAppSubtitle(){
   el.textContent = t('appSubtitle', { n: n });
 }
 function paintBtn(done, pct){ return done ? t('paintView') : (pct > 0 ? t('paintContinue') : t('paint')); }
+// Runde 6: Jahreszeile in der App-Sprache (I18N.yearLoc), Rohwert p.year bleibt fuer Suche und Daten.
+function YR(p){ return (p && I.yearLoc) ? I.yearLoc(p.year) : (p ? p.year : ''); }
 function youArePainting(done, title, artist, year){
   return `<div>${done ? t('already') : t('youPaint')}: <b>${title}</b><br>${artist}, ${year}</div>`;
 }
@@ -494,7 +497,7 @@ function renderFeatureBanner(el){
     } else {
       imgId = s.p.id;
       title = L(s.p, 'title');
-      artist = (L(s.p, 'artist') || s.p.artist || '') + (s.p.year ? ' · ' + s.p.year : '');
+      artist = (L(s.p, 'artist') || s.p.artist || '') + (s.p.year ? ' · ' + YR(s.p) : '');
       go = () => openPainting(s.p);
     }
     const thumb = 'data/' + imgId + '-thumb.jpg';
@@ -897,14 +900,14 @@ function paintGalCard(item){
   if (item.kind === 'story') {
     b.className = 'pc storyc';
     b.innerHTML = `${galImHtml(p, s, `<div class="tags"><span class="lv story">${t('storyTag')}</span></div>`)}
-      <div class="tx"><div class="plaque"><div class="t">${L(p,'title')}</div><div class="a">${L(p,'artist')}, ${p.year}</div></div>
+      <div class="tx"><div class="plaque"><div class="t">${L(p,'title')}</div><div class="a">${L(p,'artist')}, ${YR(p)}</div></div>
       <div class="hint">${t('inStory', { name: item.st.name })}</div></div>`;
     b.onclick = () => openStoryHit(item.st, p);
     return wrapGalShop(b, p.id);
   } else if (item.kind === 'path') {
     b.className = 'pc storyc';
     b.innerHTML = `${galImHtml(p, s, `<div class="tags"><span class="lv path">${t('pathTag')}</span></div>`)}
-      <div class="tx"><div class="plaque"><div class="t">${L(p,'title')}</div><div class="a">${L(p,'artist')}, ${p.year}</div></div>
+      <div class="tx"><div class="plaque"><div class="t">${L(p,'title')}</div><div class="a">${L(p,'artist')}, ${YR(p)}</div></div>
       <div class="hint">${t('inPath', { name: item.path.name })}</div></div>`;
     b.onclick = () => openPathHit(item.path, p);
     if (payLocked(p.id)) { const tg = b.querySelector('.tags'); if (tg) tg.insertAdjacentHTML('beforeend', UL().lockPill()); }
@@ -919,7 +922,7 @@ function paintGalCard(item){
     const { started, done, pct } = galProgress(s);
     const txBar = started || done ? `<div class="bar"><div style="width:${done ? 100 : pct}%"></div></div>` : '';
     b.innerHTML = `${galImHtml(p, s, tags)}
-      <div class="tx"><div class="plaque"><div class="t">${L(p,'title')}</div><div class="a">${L(p,'artist')}, ${p.year}</div></div>
+      <div class="tx"><div class="plaque"><div class="t">${L(p,'title')}</div><div class="a">${L(p,'artist')}, ${YR(p)}</div></div>
       ${txBar}</div>`;
     b.onclick = () => openPainting(p);
     if (payLocked(p.id)) { const tg = b.querySelector('.tags'); if (tg) tg.insertAdjacentHTML('beforeend', UL().lockPill()); }
@@ -1353,7 +1356,7 @@ function showStory(){
   if (storyCtx && S && storyCtx.pid === S.p.id) { showChapterDone(); return; }
   celebrateIfNeeded();
   const p = S.p;
-  $('#sTitle').textContent = L(p,'title'); $('#sMeta').textContent = `${L(p,'artist')} · ${p.year}`;
+  $('#sTitle').textContent = L(p,'title'); $('#sMeta').textContent = `${L(p,'artist')} · ${YR(p)}`;
   $('#sStory').textContent = L(p,'story'); $('#sTech').textContent = L(p,'technique');
   const facts = L(p,'facts') || p.facts || [];
   $('#sFacts').innerHTML = facts.map(f => `<li>${f}</li>`).join('');
@@ -1546,7 +1549,10 @@ function applyRoute(route){
     if (from && from.kind === 'albumArtist' && from.id) albumArtistId = from.id;
     showScreen('album');
     if (albumArtistId) renderAlbum();
-    showAlbumView(route.id, { noRoute: true });
+    if (!byId(route.id) && I.lateWorksPending && I.lateWorksPending()) {
+      // Runde 5: Werk aus einem spät indexierten Malerweg – erst seine Werkdaten laden (wie bei #bild/…).
+      withLateWorks(() => { const r = parseHash(); if (r.kind === 'albumView' && r.id === route.id) showAlbumView(route.id, { noRoute: true }); }, true);
+    } else showAlbumView(route.id, { noRoute: true });
     return;
   }
   if (route.kind === 'shop') {
@@ -1758,7 +1764,7 @@ function showChapters(st, opts){
     const chL = I.locChapter(st, ch);
     b.innerHTML = `<div class="th" style="background-image:url(data/${ch.pid}-${done ? 'orig.jpg' : 'thumb.jpg'})"></div>
       <div class="tx"><div class="no">${t('chapterLine', { n: i + 1, place: chL.place, when: chL.when })}</div><div class="t">${chL.title}</div>
-      <div class="w">${open ? `${L(p,'title')} (${p.year})` : t('lockedUntil', { n: i })}</div></div>${badge}`;
+      <div class="w">${open ? `${L(p,'title')} (${YR(p)})` : t('lockedUntil', { n: i })}</div></div>${badge}`;
     b.onclick = () => open ? showChapter(st, i) : ctoast(t('paintFirst', { n: i }));
     list.appendChild(b);
   });
@@ -1779,7 +1785,7 @@ function showChapter(st, i){
   const qEl = $('#cQuote'); if (qEl) qEl.classList.add('hidden');
   $('#cWork').className = 'cwork' + (done ? ' fin' : '');
   $('#cWork').innerHTML = `<div class="th" style="background-image:url(data/${ch.pid}-${done ? 'orig.jpg' : 'thumb.jpg'})"></div>
-    ${youArePainting(done, L(p,'title'), L(p,'artist'), p.year)}`;
+    ${youArePainting(done, L(p,'title'), L(p,'artist'), YR(p))}`;
   $('#cGo').textContent = paintBtn(done, pct);
   $('#chapter .card').scrollTop = 0;
   revealSheet('#chapter');
@@ -1798,7 +1804,7 @@ function showChapterDone(){
   const chL = I.locChapter(st, ch);
   $('#dNum').textContent = t('chapterDone', { n: i + 1 });
   $('#dTitle').textContent = L(p,'title');
-  $('#dMeta').textContent = `${L(p,'artist')} · ${p.year}`;
+  $('#dMeta').textContent = `${L(p,'artist')} · ${YR(p)}`;
   $('#dFact').textContent = chL.fact;
   $('#dMuseum').textContent = t('today', { m: L(p,'museum') });
   $('#dEpi').textContent = L(st,'epilogue');
@@ -1893,7 +1899,7 @@ function showPath(path, opts){
       b.className = cls;
       b.innerHTML = `<div class="th" style="background-image:url(data/${w.pid}-${done ? 'orig.jpg' : 'thumb.jpg'})"></div>
         <div class="tx"><div class="no">${free}${stL.place}, ${stL.when}</div><div class="t">${L(p,'title')}</div>
-        <div class="w">${L(p,'artist')}, ${p.year}</div></div>${badge}`;
+        <div class="w">${L(p,'artist')}, ${YR(p)}</div></div>${badge}`;
       b.onclick = () => showPathWork(path, step);
       if (payLocked(w.pid)) {
         b.classList.add('paylocked');
@@ -2004,8 +2010,10 @@ function showPathWork(path, step){
   const stL = I.locStation(step.st), wL = I.locPathWork(w);
   $('#cNum').textContent = t('pictureOf', { place: stL.place, n: step.idx + 1, N: steps.length });
   $('#cTitle').textContent = L(p,'title');
-  $('#cMeta').textContent = `${L(p,'artist')} · ${p.year} · ${stL.place}, ${stL.when}`;
-  $('#cText').innerHTML = (Array.isArray(wL.text) ? wL.text : [wL.text]).map(tx => `<p>${tx}</p>`).join('');
+  $('#cMeta').textContent = `${L(p,'artist')} · ${YR(p)} · ${stL.place}, ${stL.when}`;
+  // Runde 2 Zitat-Dopplung: Kapitelblatt zeigt den gekuerzten Text (chapterText), wenn vorhanden; sonst text.
+  const cTextArr = (Array.isArray(wL.chapterText) && wL.chapterText.length) ? wL.chapterText : (Array.isArray(wL.text) ? wL.text : [wL.text]);
+  $('#cText').innerHTML = cTextArr.map(tx => `<p>${tx}</p>`).join('');
   const fb = $('#cLangFallback');
   if (fb) {
     if (wL.fallback) { fb.textContent = t('langFallback'); fb.classList.remove('hidden'); fb.hidden = false; }
@@ -2033,7 +2041,7 @@ function showPathWork(path, step){
   }
   $('#cWork').className = 'cwork' + (done ? ' fin' : '');
   $('#cWork').innerHTML = `<div class="th" style="background-image:url(data/${step.pid}-${done ? 'orig.jpg' : 'thumb.jpg'})"></div>
-    ${youArePainting(done, L(p,'title'), L(p,'artist'), p.year)}`;
+    ${youArePainting(done, L(p,'title'), L(p,'artist'), YR(p))}`;
   $('#cGo').textContent = paintBtn(done, pct);
   $('#chapter .card').scrollTop = 0;
   revealSheet('#chapter');
@@ -2050,7 +2058,7 @@ function showPathDone(){
   const wL = I.locPathWork(step.w);
   $('#dNum').textContent = t('pictureDone', { n: step.idx + 1 });
   $('#dTitle').textContent = L(p,'title');
-  $('#dMeta').textContent = `${L(p,'artist')} · ${p.year}`;
+  $('#dMeta').textContent = `${L(p,'artist')} · ${YR(p)}`;
   $('#dFact').textContent = wL.fact;
   const dfb = $('#dLangFallback');
   if (dfb) {
@@ -2303,7 +2311,7 @@ function renderDaily(){
   card.innerHTML = `<div class="frame-baroque"><button type="button" class="heroim" id="dailyHeroIm" style="background-image:url(${img})" aria-label="${esc(t('dailyAria', { title: L(p, 'title') }))}"></button></div>
     <div class="tx"><div class="roomlab">${t('roomDaily')}</div>
     <div class="plaque"><div class="n">${esc(L(p,'title'))}</div>
-    <div class="a">${esc(L(p,'artist') || p.artist)}${p.year ? ' · ' + esc(p.year) : ''}</div></div>
+    <div class="a">${esc(L(p,'artist') || p.artist)}${p.year ? ' · ' + esc(YR(p)) : ''}</div></div>
     ${teaser.text ? `<p class="teaser">${esc(teaser.text)}</p>` : ''}
     ${teaser.fallback && teaser.text ? `<p class="langfallback">${esc(t('langFallback'))}</p>` : ''}
     <button type="button" class="cta goldcta" id="dailyCta">${esc(cta)}</button>
@@ -2817,7 +2825,7 @@ function albumRewardHtml(album){
   const faces = album.faces.map(f => {
     const F = window.MASILANO_FACES;
     const loc = (f.n && (f.n[I.lang] || f.n.de)) || f.id;
-    return `<button type="button" class="albrface" data-face="${esc(f.id)}"><img src="img/faces/${esc(f.id)}.webp?v=1048" alt="" width="72" height="72" loading="lazy" decoding="async"><span><span class="fn">${esc(loc)}</span><span class="fa">${esc(unlocked ? t(albumFaceState(album) === 'claimed' ? 'albumFaceClaimed' : 'albumFaceReady') : t('albumFaceRemain', { n: remain }))}</span></span></button>`;
+    return `<button type="button" class="albrface" data-face="${esc(f.id)}"><img src="img/faces/${esc(f.id)}.webp?v=1049" alt="" width="72" height="72" loading="lazy" decoding="async"><span><span class="fn">${esc(loc)}</span><span class="fa">${esc(unlocked ? t(albumFaceState(album) === 'claimed' ? 'albumFaceClaimed' : 'albumFaceReady') : t('albumFaceRemain', { n: remain }))}</span></span></button>`;
   }).join('');
   return `<section class="albreward${unlocked ? ' done' : ''}"><div class="rk">${esc(unlocked ? t('albumRewardDoneK') : t('albumRewardK'))}</div><p class="rlead">${esc(unlocked ? t('albumRewardDoneLead') : t('albumRewardLead', { N: album.N }))}</p><div class="albrfaces">${faces}</div></section>`;
 }
@@ -3069,15 +3077,36 @@ function openTitlePicker(){
 }
 function showAlbumView(id, opts){
   const p = byId(id); if (!p) return;
-  albumViewId = id;
+  const req = ++albumViewReq;
   if (!opts || !opts.noRoute) {
     const route = { kind: 'albumView', id };
     if (albumArtistId) route.from = { kind: 'albumArtist', id: albumArtistId };
     navigate(route);
   }
+  // Runde 5: Werk aus einem Malerweg – wie openPainting zuerst das Sprachpaket des Wegs laden,
+  // sonst fehlen nach einem Neustart Albumtext und «Wusstest du?». Angezeigt wird erst danach und nur,
+  // wenn inzwischen kein anderes Werk geöffnet und die Album-Route noch dieselbe ist.
+  const owner = !(opts && opts.packTried === I.lang) && pathOwning(id);
+  if (owner && I.ensurePathPack && !I.pathPackReady(owner.id)) {
+    hideLoadFailToast();
+    const lang0 = I.lang;
+    const show = () => {
+      if (req !== albumViewReq) return;
+      const r = parseHash();
+      if (r.kind !== 'albumView' || r.id !== id) return;
+      ingestPathData();
+      showAlbumView(id, { noRoute: true, packTried: lang0, keepFocus: opts && opts.keepFocus });
+    };
+    I.ensurePathPack(owner.id).then(show, function () {
+      if (req === albumViewReq) { try { toast(t('pathLoadFail'), 8000); loadFailToastOn = true; } catch (e) {} }
+      show();
+    });
+    return;
+  }
+  albumViewId = id;
   const title = L(p, 'title');
   $('#avTitle').textContent = title;
-  $('#avMeta').textContent = `${L(p, 'artist')} · ${p.year}`;
+  $('#avMeta').textContent = `${L(p, 'artist')} · ${YR(p)}`;
   const lore = workLoreMeta(p);
   $('#avText').innerHTML = lore.texts.map(tx => `<p>${tx}</p>`).join('');
   const fb = $('#avLangFallback');
@@ -3097,10 +3126,10 @@ function showAlbumView(id, opts){
   $('#avImg').innerHTML = `<img src="data/${esc(p.id)}-orig.jpg" alt="${esc(title)}">`;
   const sh = $('#albumView');
   sh.classList.remove('hidden');
-  const cl = $('#avClose'); if (cl) cl.focus();
+  const cl = $('#avClose'); if (cl && !(opts && opts.keepFocus)) cl.focus();
 }
 function closeAlbumView(){
-  albumViewId = null;
+  albumViewId = null; albumViewReq++;
   $('#albumView').classList.add('hidden');
   if ((location.hash || '').indexOf('#album/') === 0) {
     if (albumArtistId) backOr({ kind: 'albumArtist', id: albumArtistId });
@@ -3591,7 +3620,7 @@ async function renderShareCard(p){
   let iw = maxImgW, ih = Math.round(img.height * (iw / img.width));
   if (ih > maxImgH) { ih = maxImgH; iw = Math.round(img.width * (ih / img.height)); }
   const title = L(p, 'title') || p.title;
-  const artist = (L(p, 'artist') || p.artist) + (p.year ? '  ·  ' + p.year : '');
+  const artist = (L(p, 'artist') || p.artist) + (p.year ? '  ·  ' + YR(p) : '');
   const brand = t('shareBrand');
   const url = appUrl();
   const c = document.createElement('canvas');
@@ -3851,14 +3880,14 @@ function loadShop(){
     if (!document.querySelector('link[data-shop-css]')) {
       const l = document.createElement('link');
       l.rel = 'stylesheet';
-      l.href = 'shop.css?v=1048';
+      l.href = 'shop.css?v=1049';
       l.setAttribute('data-shop-css', '1');
       document.head.appendChild(l);
     }
     const need = [];
-    if (!window.MASILANO_SHOP_CONFIG) need.push('shop-config.js?v=1048');
-    if (!window.MASILANO_SHOP_RES) need.push('shop-res.js?v=1048');
-    need.push('shop.js?v=1048');
+    if (!window.MASILANO_SHOP_CONFIG) need.push('shop-config.js?v=1049');
+    if (!window.MASILANO_SHOP_RES) need.push('shop-res.js?v=1049');
+    need.push('shop.js?v=1049');
     let i = 0;
     const next = () => {
       if (i >= need.length) {
@@ -3927,7 +3956,7 @@ bindShopEntries();
 let swReload = false;
 if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost' || location.hostname === '127.0.0.1')) {
   const hadCtrl = !!navigator.serviceWorker.controller;
-  navigator.serviceWorker.register('./sw.js?v=1048', { scope: './' }).catch(e => console.warn('SW', e));
+  navigator.serviceWorker.register('./sw.js?v=1049', { scope: './' }).catch(e => console.warn('SW', e));
   function requestSwReload(){
     if (!hadCtrl) return;           // first install: nothing to reload
     if (S) swReload = true; else location.reload();
@@ -3973,6 +4002,8 @@ function refreshLang(){
     const fv = $('#faceView .zf-big');
     if (fv && fv.dataset.face) window.MASILANO_FACES.openFace(fv.dataset.face);
   }
+  // Runde 6: offene Album-Ansicht in der neuen Sprache neu zeichnen (laedt bei Weg-Werken zuerst das Paket der neuen Sprache).
+  if (albumViewId && $('#albumView') && !$('#albumView').classList.contains('hidden')) showAlbumView(albumViewId, { noRoute: true, keepFocus: true });
 }
 window.__i18nOnChange = refreshLang;
 document.addEventListener('click', e => {

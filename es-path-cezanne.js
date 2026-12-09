@@ -545,6 +545,11 @@
       "Tejados rojos se alzan sobre el agua azul, las casas como planos simples, la bahía como una franja serena. El cuadro mismo data de 1883–1885.",
       "Ya el 2 de julio de 1876 Cézanne escribe a Pissarro desde L’Estaque sobre unos pequeños motivos para el señor Chocquet: es como una carta de la baraja, tejados rojos sobre el mar azul. Esta vista posterior pertenece a la misma familia de motivos."
     ],
+    "chapterText": [
+      "Tejados rojos se alzan sobre el agua azul, las casas como planos simples, la bahía como una franja serena. El cuadro mismo data de 1883–1885.",
+      "Ya el 2 de julio de 1876 Cézanne escribe a Pissarro desde L’Estaque sobre unos pequeños motivos para el señor Chocquet. Esta vista posterior pertenece a la misma familia de motivos.",
+      "A principios de la década de 1880 Cézanne vuelve a la costa."
+    ],
     "fact": "1883–1885. Colección no determinada.",
     "quote": {
       "text": "He empezado dos pequeños motivos en los que aparece el mar, para el señor Chocquet, que me había hablado de ellos. – Es como una carta de la baraja. Tejados rojos sobre el mar azul.",

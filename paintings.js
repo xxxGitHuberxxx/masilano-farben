@@ -27,7 +27,7 @@ window.PAINTINGS = [
           'Die Seerosen liessen ihn nicht mehr los: In seinen letzten knapp dreissig Lebensjahren malte er rund 250 Seerosenbilder.'],
    museum:'The Art Institute of Chicago',
    source:'Art Institute of Chicago, Open Access, Inv. 1933.1157, gemeinfrei (CC0)' },
- { id:'kiss', title:'Der Kuss', artist:'Gustav Klimt', year:'1907–1908', regions:454, colors:20,
+ { id:'kiss', title:'Der Kuss', artist:'Gustav Klimt', year:'um 1907–1909', regions:454, colors:20,
    technique:'Öl auf Leinwand mit aufgelegtem Blattgold, typisch für Klimts «Goldene Periode».',
    story:'Ein Liebespaar umarmt sich am Rand einer Blumenwiese, eingehüllt in einen goldenen Mantel. Das Bild ist quadratisch, rund 1,80 auf 1,80 Meter, und gilt als Hauptwerk des Wiener Jugendstils.',
    facts:['Schau auf die Muster: Beim Mann sind es eckige, schwarz-weisse Formen, bei der Frau runde, bunte Blumen und Kreise.',

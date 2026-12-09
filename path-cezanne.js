@@ -786,6 +786,11 @@
             "Rote Dächer stehen über dem blauen Wasser, die Häuser als einfache Flächen, die Bucht als ruhige Bahn. Das Bild selbst entsteht 1883–1885.",
             "Schon am 2. Juli 1876 schreibt Cézanne aus L’Estaque an Pissarro von kleinen Motiven für Monsieur Chocquet: es sei wie eine Spielkarte – rote Dächer auf dem blauen Meer. Dieser spätere Blick gehört zu derselben Motivfamilie."
           ],
+          "chapterText": [
+            "Rote Dächer stehen über dem blauen Wasser, die Häuser als einfache Flächen, die Bucht als ruhige Bahn. Das Bild selbst entsteht 1883–1885.",
+            "Schon am 2. Juli 1876 schreibt Cézanne aus L’Estaque an Pissarro von kleinen Motiven für Monsieur Chocquet. Dieser spätere Blick gehört zu derselben Motivfamilie.",
+            "In den frühen 1880er Jahren kehrt Cézanne an die Küste zurück."
+          ],
           "fact": "1883–1885. Sammlung nicht ermittelt.",
           "quote": {
             "text": "Ich habe zwei kleine Motive mit dem Meer angefangen, für Monsieur Chocquet, der mich darauf angesprochen hatte. – Das ist wie eine Spielkarte: rote Dächer vor dem blauen Meer.",

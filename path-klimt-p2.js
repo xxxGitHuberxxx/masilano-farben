@@ -89,7 +89,7 @@
     "id": "kissdetail",
     "title": "Der Kuss (Detail)",
     "artist": "Gustav Klimt",
-    "year": "1907–1908",
+    "year": "um 1907–1909",
     "museum": "Österreichische Galerie Belvedere, Wien",
     "source": "Wikimedia Commons: «The Kiss - Gustav Klimt - Google Cultural Institute.jpg», gemeinfrei (Public Domain)"
   },
@@ -546,16 +546,16 @@
     "mapLabel": "Kunstschau",
     "intro": [
       "1905 tritt die sogenannte Klimt-Gruppe aus der Secession aus. Am 1. Juni 1908 eröffnet Klimt die Kunstschau in einem von Josef Hoffmann errichteten, vorläufigen Bau auf dem Grund des heutigen Konzerthauses. In der Festrede sagt er, kein Gebiet menschlichen Lebens sei zu unbedeutend, um künstlerischen Bestrebungen Raum zu bieten.",
-      "Im eigens gestalteten Klimt-Raum hängt unter anderem der «Kuss» von 1907 bis 1908. Der österreichische Staat kauft das Bild für die Moderne Galerie, das heutige Belvedere. In denselben Jahren entstehen dichte Garten- und Wiesenstücke."
+      "Im eigens gestalteten Klimt-Raum hängt unter anderem der «Kuss» (um 1907–1909). Der österreichische Staat kauft das Bild für die Moderne Galerie, das heutige Belvedere. In denselben Jahren entstehen dichte Garten- und Wiesenstücke."
     ],
     "works": [
       {
         "pid": "kiss",
         "text": [
-          "Ein Paar umarmt sich am Rand einer Blumenwiese, gehüllt in goldene Gewänder. Das Bild heisst «Der Kuss», ist quadratisch und entsteht 1907 bis 1908.",
+          "Ein Paar umarmt sich am Rand einer Blumenwiese, gehüllt in goldene Gewänder. Das Bild heisst «Der Kuss», ist quadratisch und entsteht um 1907 bis 1909.",
           "Es wird 1908 auf der Wiener Kunstschau gezeigt. Der österreichische Staat kauft es dort für die Moderne Galerie, das heutige Belvedere."
         ],
-        "fact": "Öl auf Leinwand mit Blattgold, 1907–1908. Österreichische Galerie Belvedere, Wien.",
+        "fact": "Öl auf Leinwand mit Blattgold, um 1907–1909. Österreichische Galerie Belvedere, Wien.",
         "quote": {
           "text": "…dass kein Gebiet menschlichen Lebens zu unbedeutend und gering ist, um künstlerischen Bestrebungen Raum zu bieten.",
           "cite": "Festrede zur Eröffnung der Kunstschau, Wien, 1. Juni 1908"
@@ -564,10 +564,15 @@
       {
         "pid": "kissdetail",
         "text": [
-          "Der Ausschnitt zeigt die Köpfe des Paares aus dem «Kuss»: die Gesichter dicht beieinander, das Gold des Gewands um sie herum. Das ganze Bild entsteht 1907 bis 1908.",
-          "Am 1. Juni 1908 eröffnet Klimt die Kunstschau in Wien. In der Festrede sagt er, kein Gebiet menschlichen Lebens sei zu unbedeutend, um künstlerischen Bestrebungen Raum zu bieten. Der «Kuss» wird dort gezeigt und vom Staat erworben."
+          "Der Ausschnitt zeigt die Köpfe des Paares aus dem «Kuss»: die Gesichter dicht beieinander, das Gold des Gewands um sie herum. Das ganze Bild entsteht um 1907 bis 1909.",
+          "Am 1. Juni 1908 eröffnet Klimt die Kunstschau in Wien. In der Festrede sagt er, kein Gebiet menschlichen Lebens sei zu unbedeutend, um künstlerischen Bestrebungen Raum zu bieten. Der «Kuss» wird dort noch unvollendet gezeigt und vom Staat erworben."
         ],
-        "fact": "Öl auf Leinwand mit Blattgold, Detail, 1907–1908. Österreichische Galerie Belvedere, Wien.",
+        "chapterText": [
+          "Der Ausschnitt zeigt die Köpfe des Paares aus dem «Kuss»: die Gesichter dicht beieinander, das Gold des Gewands um sie herum. Klimt beginnt das ganze Bild vermutlich 1907.",
+          "Am 1. Juni 1908 eröffnet Klimt die Kunstschau in Wien. Der «Kuss» wird dort noch unvollendet unter dem Titel «Liebespaar» gezeigt und vom Staat erworben.",
+          "Klimt arbeitet mit echtem Blattgold, Silber und Platin und mit Ölharzfarben auf grundierter Leinwand."
+        ],
+        "fact": "Öl auf Leinwand mit Blattgold, Detail, um 1907–1909. Österreichische Galerie Belvedere, Wien.",
         "quote": {
           "text": "…dass kein Gebiet menschlichen Lebens zu unbedeutend und gering ist, um künstlerischen Bestrebungen Raum zu bieten.",
           "cite": "Festrede zur Eröffnung der Kunstschau, Wien, 1. Juni 1908"
@@ -690,6 +695,10 @@
         "text": [
           "Eine Frau mit grossem Hut und Federboa blickt seitlich aus dem Bild, das Gesicht nah und hell vor dunklem Grund. Das Bildnis entsteht 1909.",
           "Es befindet sich in Privatbesitz. Im selben Jahr reist Klimt nach Spanien und schreibt von Toledo an Emilie Flöge: «Auch Greco ist prachtvoll!»"
+        ],
+        "chapterText": [
+          "Eine Frau mit grossem Hut und Federboa blickt seitlich aus dem Bild, das Gesicht nah und hell vor dunklem Grund. Das Bildnis entsteht 1909.",
+          "Es befindet sich in Privatbesitz. Im selben Jahr reist Klimt nach Spanien und schreibt von Toledo an Emilie Flöge."
         ],
         "fact": "Öl auf Leinwand, 1909. Privatbesitz.",
         "quote": {
@@ -1038,6 +1047,11 @@
         "text": [
           "Eine Frau in einem weissen Kleid sitzt dem Betrachter zugewandt, grosse Teile der Fläche bleiben offen. Das Bildnis aus den Jahren 1917 bis 1918 bleibt unvollendet.",
           "Es hängt im Belvedere in Wien. Am 30. Dezember 1917 schreibt Klimt aus Winkelsdorf an Emilie Flöge und wünscht ihr ein «aller allerglücklichstes Neujahr – wie wir es Beide so dringendst brauchen»."
+        ],
+        "chapterText": [
+          "Eine Frau in einem weissen Kleid sitzt dem Betrachter zugewandt, grosse Teile der Fläche bleiben offen. Das Bildnis aus den Jahren 1917 bis 1918 bleibt unvollendet.",
+          "Es hängt im Belvedere in Wien. Am 30. Dezember 1917 schreibt Klimt aus Winkelsdorf an Emilie Flöge.",
+          "Am 11. Januar 1918 erleidet Klimt einen Schlaganfall; er stirbt am 6. Februar 1918 in Wien."
         ],
         "fact": "Öl auf Leinwand, um 1917–1918, unvollendet. Österreichische Galerie Belvedere, Wien.",
         "quote": {

@@ -3086,7 +3086,7 @@ window.IT = {
     },
     "arles-arrive": {
       "place": "Arles · Arrivo e frutteti",
-      "when": "feb.–mayo 1888",
+      "when": "feb.–maggio 1888",
       "intro": [
         "Nel febbraio 1888 Vincent lascia Parigi e parte per Arles. Arriva nella neve: sessanta centimetri, scrive a Theo, e la città non gli pare più grande di Breda o di Mons. I campi bianchi sotto il cielo chiaro gli ricordano le immagini invernali giapponesi. «Mi sento in Giappone», scrive poco dopo, anche se lo splendore consueto non c’è ancora.",
         "Non appena il gelo cede, fioriscono i frutteti: mandorlo, pesco, albicocco, pero, susino. Vincent lavora in fretta, spesso a più quadri insieme. Il pesco rosa lo destina al ricordo del suo maestro Anton Mauve, appena morto, e lo invia alla vedova di Mauve, Jet.",
@@ -3095,7 +3095,7 @@ window.IT = {
     },
     "arles-sea": {
       "place": "Arles · Il ponte di Langlois e Saintes-Maries",
-      "when": "marzo–junio 1888",
+      "when": "marzo–giugno 1888",
       "intro": [
         "Già nelle prime settimane Vincent dipinge il ponte levatoio di Langlois, a sud della città: cielo blu, canale blu, rive aranciate, lavandaie. Il ponte gli ricorda il Giappone e l’Olanda insieme.",
         "All’inizio di giugno va per qualche giorno alla costa, a Saintes-Maries-de-la-Mer. Il Mediterraneo, scrive, ha un colore come quello degli sgombri: non si sa mai del tutto se sia verde, violetto o blu. Porta con sé barche, il mare e la vista del villaggio, e più tardi dipinge in studio le capanne bianche."
@@ -3103,7 +3103,7 @@ window.IT = {
     },
     "arles-harvest": {
       "place": "Arles · Mietitura e Montmajour",
-      "when": "junio–julio 1888",
+      "when": "giugno–luglio 1888",
       "intro": [
         "A giugno la mietitura sta sulla piana di La Crau, con l’abbazia di Montmajour sullo sfondo. Vincent lavora nel caldo, «presto, presto, presto e in fretta come il mietitore». Nascono la grande mietitura, i covoni, la cascina, un campo di grano alla sera.",
         "Disegna e dipinge anche tra le rocce e in un giardino in fiore. Il paesaggio giallo oro del sud è ora il suo vero soggetto."
@@ -3119,7 +3119,7 @@ window.IT = {
     },
     "arles-portraits": {
       "place": "Arles · Ritratti",
-      "when": "junio–nov. 1888",
+      "when": "giugno–nov. 1888",
       "intro": [
         "Nel sud Vincent trova finalmente dei modelli. Lo zuavo con l’occhio di tigre, il postino Joseph Roulin — «un grande viso barbuto, molto socratico», un furioso repubblicano come Père Tanguy. Roulin e la sua famiglia diventano amici.",
         "Dipinge il pastore Patience Escalier, il pittore belga Eugène Boch come poeta davanti a un cielo stellato, il tenente Milliet, il figlio di Roulin, Armand, e Madame Ginoux, la padrona del Café de la Gare, come Arlésienne. Una ragazza in camicetta a righe la chiama, da una parola di Pierre Loti, una «mousmé»."
@@ -3127,7 +3127,7 @@ window.IT = {
     },
     "arles-night": {
       "place": "Arles · Notti",
-      "when": "sept. 1888",
+      "when": "sett. 1888",
       "intro": [
         "Spesso, scrive Vincent, la notte gli pare più viva e più ricca di colore del giorno. A settembre dipinge tre grandi quadri notturni: la terrazza del caffè sotto le stelle, l’interno del caffè di notte e il cielo stellato sul Rodano.",
         "Dipinge la notte sul posto, non di giorno da uno schizzo. Non ha quasi bisogno del nero: bastano il blu, il violetto, il verde, la luce gialla del gas e il suo riflesso nell’acqua."
@@ -3135,7 +3135,7 @@ window.IT = {
     },
     "arles-gauguin": {
       "place": "Arles · Gauguin e il dicembre 1888",
-      "when": "oct.–dic. 1888",
+      "when": "ott.–dic. 1888",
       "intro": [
         "Vincent spera in una comunità di studio nel sud. Dipinge un autoritratto per lo scambio con Gauguin e lo invita alla Casa gialla. Il 23 ottobre 1888 Paul Gauguin arriva ad Arles. I due lavorano insieme: agli Alyscamps, nella vigna, più tardi nella sala da ballo. La vigna rossa che Vincent dipinge in quelle settimane diventa l’unico quadro venduto in vita sua — ad Anna Boch, la sorella di Eugène Boch.",
         "Le settimane sono intense; poi la convivenza diventa difficile. Il 23 dicembre Vincent subisce una crisi. Si ferisce all’orecchio sinistro e viene portato all’ospedale di Arles. Gauguin parte, Theo viene da Parigi. Le circostanze esatte non sono interamente chiarite; ci atteniamo a ciò che lettere e verbali dell’ospedale dicono con certezza, e non inventiamo nulla."
@@ -3143,7 +3143,7 @@ window.IT = {
     },
     "arles-recovery": {
       "place": "Arles · Convalescenza",
-      "when": "ene.–mayo 1889",
+      "when": "gen.–maggio 1889",
       "intro": [
         "Nel gennaio 1889 Vincent può uscire a tratti dall’ospedale e dipinge di nuovo. Mostra se stesso con la benda, una volta con la pipa. Ringrazia il giovane medico Félix Rey con un ritratto. Su una natura morta ci sono cipolle, una tavola da disegno, una pipa e una lettera di Theo.",
         "Dipinge Augustine Roulin come «La Berceuse», la donna presso la culla, e riprende ancora una volta il ritratto dell’amico Roulin. Nel giardino dell’ospedale e nei frutteti che rifioriscono davanti alla città cerca la calma del lavoro.",
@@ -3152,7 +3152,7 @@ window.IT = {
     },
     "stremy-garden": {
       "place": "Saint-Rémy · Il giardino dell’asilo",
-      "when": "mayo–julio 1889",
+      "when": "maggio–luglio 1889",
       "intro": [
         "L’8 maggio 1889 Vincent arriva all’asilo di Saint-Paul-de-Mausole a Saint-Rémy-de-Provence. All’inizio resta nel giardino cintato e dipinge ciò che vi trova: iris, lillà, il sentiero lungo il muro giallo della casa, più tardi l’edera densa sotto gli alberi.",
         "Scrive a Theo che il giardino inselvatichito, con i pini alti, gli è bastato per lavorare, e che non è ancora uscito. Nel giardino disegna anche una grande falena rara.",
@@ -3161,7 +3161,7 @@ window.IT = {
     },
     "stremy-cypress": {
       "place": "Saint-Rémy · Cipressi e Notte stellata",
-      "when": "junio 1889",
+      "when": "giugno 1889",
       "intro": [
         "Non appena Vincent può uscire in campagna aperta, dipinge i campi di grano davanti alle Alpilles e i cipressi, che non lo lasciano più. Vorrebbe farne qualcosa come dei girasoli: una forma che non si è ancora vista così.",
         "A giugno nasce Notte stellata. Già prima ha visto dalla finestra la campagna molto prima dell’alba, con una stella del mattino molto grande. Ora ne nasce un quadro della notte in movimento.",
@@ -3170,7 +3170,7 @@ window.IT = {
     },
     "stremy-olives": {
       "place": "Saint-Rémy · Ulivi",
-      "when": "junio–dic. 1889",
+      "when": "giugno–dic. 1889",
       "intro": [
         "Gli oliveti davanti alle colline diventano un tema a sé. Vincent lotta per l’argento delle foglie — ora più bluastro, ora più verdastro, bronzeo, biancastro — su un terreno giallo, rosa o violetto.",
         "Scrive all’amico Émile Bernard che gli ulivi di qui sarebbero qualcosa per lui: argento su un terreno aranciato o violetto sotto il grande cielo blu. Questo, dice, è stato fatto appena ancora.",
@@ -3179,7 +3179,7 @@ window.IT = {
     },
     "stremy-fields": {
       "place": "Saint-Rémy · Campi e montagne",
-      "when": "julio–nov. 1889",
+      "when": "luglio–nov. 1889",
       "intro": [
         "Per tutta l’estate e l’autunno il paesaggio resta il grande tema: levare di luna sui covoni, il mietitore nella luce del mattino, un campo recintato con un aratore, il gelso di un giallo luminoso, platani e operai stradali davanti al villaggio.",
         "Vincent invia a Theo serie di campi di grano, cipressi e ulivi. In mezzo nascono quadri più calmi, quasi silenziosi, e altri in cui il caldo o l’autunno determinano il colore."
@@ -3187,7 +3187,7 @@ window.IT = {
     },
     "stremy-copies": {
       "place": "Saint-Rémy · Da Millet, Delacroix e Rembrandt",
-      "when": "sept. 1889–mayo 1890",
+      "when": "sett. 1889–maggio 1890",
       "intro": [
         "In autunno Vincent spesso non ha modelli. Prende stampe da Delacroix e Millet e le dipinge a colori: non come una mera ripetizione, ma come un esercizio per non perdere la figura.",
         "Scrive a Theo che fare copie lo interessa enormemente. Mette davanti a sé il bianco e nero del modello e improvvisa il colore sopra: un ricordo dei loro quadri, nel suo proprio tono.",
@@ -3196,7 +3196,7 @@ window.IT = {
     },
     "stremy-people": {
       "place": "Saint-Rémy · Nell’asilo",
-      "when": "sept.–oct. 1889",
+      "when": "sett.–ott. 1889",
       "intro": [
         "Tra i paesaggi Vincent dipinge anche persone: se stesso, davanti a un fondo in vortice, e Charles-Elzéard Trabuc, il sorvegliante dell’asilo. Il ritratto è oggi appeso a Soletta.",
         "In autunno il giardino torna a essere un motivo. Cadono le foglie, due figure camminano sotto gli alberi, il parco sta nel rosso e nel verde.",
@@ -3205,7 +3205,7 @@ window.IT = {
     },
     "stremy-spring": {
       "place": "Saint-Rémy · Mandorlo in fiore e primavera",
-      "when": "feb.–mayo 1890",
+      "when": "feb.–maggio 1890",
       "intro": [
         "Il 31 gennaio 1890 nasce il figlio di Theo, Vincent Willem, chiamato come lo zio. Vincent inizia un quadro per il bambino: rami di mandorlo su un fondo azzurro cielo.",
         "In primavera seguono iris su fondo giallo, rose, papaveri con farfalle e la strada con cipresso e stella. Una malattia interrompe il lavoro sugli alberi in fiore.",
@@ -3214,7 +3214,7 @@ window.IT = {
     },
     "auvers-gachet": {
       "place": "Auvers · Dal dottor Gachet",
-      "when": "mayo–junio 1890",
+      "when": "maggio–giugno 1890",
       "intro": [
         "Il 20 maggio 1890 Vincent arriva ad Auvers-sur-Oise, a nord di Parigi. Alloggia nella locanda Ravoux, sulla Place de la Mairie. Il dottor Paul Gachet, pittore egli stesso nelle ore libere, deve vegliare su di lui.",
         "Vincent trova Auvers bellissimo, soprattutto i vecchi tetti di paglia, che stanno diventando rari. Gachet gli pare eccentrico eppure come un nuovo fratello: tanto, scrive, si somigliavano, nel fisico e anche nell’animo.",
@@ -3223,7 +3223,7 @@ window.IT = {
     },
     "auvers-fields": {
       "place": "Auvers · Giardini e cieli di temporale",
-      "when": "junio–julio 1890",
+      "when": "giugno–luglio 1890",
       "intro": [
         "A giugno e luglio Vincent dipinge tele larghe, spesso molto lunghe: il giardino di Daubigny, grano sotto un cielo pesante, pioggia sui campi, il castello al crepuscolo, il municipio il 14 luglio e un campo di papaveri.",
         "Il giardino del pittore più anziano Charles-François Daubigny lo aveva in mente da quando era ad Auvers. Le vaste distese di grano sotto cieli agitati appartengono agli ultimi grandi soggetti.",
@@ -3232,7 +3232,7 @@ window.IT = {
     },
     "auvers-end": {
       "place": "Auvers · Ultimi quadri",
-      "when": "julio 1890",
+      "when": "luglio 1890",
       "intro": [
         "Nelle ultime settimane nascono ancora covoni nel campo, un campo di grano con fiordalisi, fattorie sul pendio, il campo di grano con corvi e le radici d’albero ai bordi del sentiero.",
         "I quadri restano paesaggi dei dintorni: il villaggio, il campo, il suolo sotto gli alberi. Vincent continua a lavorare, finché può.",
@@ -3435,7 +3435,7 @@ window.IT = {
     },
     "edo": {
       "place": "Edo · Honjo e l’apprendistato",
-      "when": "1760–hacia 1793",
+      "when": "1760–circa 1793",
       "intro": [
         "Katsushika Hokusai nasce nel 1760 a Edo, nel quartiere di Honjo, sul fiume Sumida. Da bambino si chiama Tokitarō. Entra nella famiglia del fabbricante di specchi Nakajima Ise.",
         "Intorno al 1778, a circa diciotto anni, entra nello studio di Katsukawa Shunshō, un maestro eminente delle stampe di attori del kabuki. Là riceve il nome d’artista Shunrō.",
@@ -3453,7 +3453,7 @@ window.IT = {
     },
     "azuma": {
       "place": "Edo · Il Sumida e la città",
-      "when": "hacia 1800–1802",
+      "when": "circa 1800–1802",
       "intro": [
         "Intorno al 1800 Hokusai disegna vedute di Edo per libri e fogli: il Sumida, Ueno, Tsukuda, santuari e giardini. La Capitale orientale — Tōto, un altro nome di Edo — diventa un tema a sé.",
         "Il Rijksmuseum data al 1802 il foglio di un negozio di libri illustrati a Edo, dove si vendono proprio tali libri e stampe."
@@ -3478,7 +3478,7 @@ window.IT = {
     },
     "fujiedo": {
       "place": "Edo · 36 vedute",
-      "when": "hacia 1830–1832",
+      "when": "circa 1830–1832",
       "intro": [
         "Intorno al 1830 inizia, presso l’editore Nishimuraya Yohachi (Eijudō), la serie «Trentasei vedute del monte Fuji» (Fugaku Sanjūrokkei). Dapprima sono trentasei fogli; poi se ne aggiungono dieci: quarantasei in tutto.",
         "Molti fogli portano la firma «Iitsu, già Hokusai». Nuovo e potente è l’azzurro di Prussia importato, il bero-ai o blu di Berlino, che dà al mare, al cielo e alle ombre una profondità nuova.",
@@ -3487,7 +3487,7 @@ window.IT = {
     },
     "tokkaido": {
       "place": "Il Tōkaidō",
-      "when": "hacia 1830–1832",
+      "when": "circa 1830–1832",
       "intro": [
         "Altri fogli portano chi guarda lungo il Tōkaidō, la grande strada costiera da Edo a Kyoto: per Shinagawa e Hodogaya, verso Ejiri, Yoshida e Kanaya.",
         "Hokusai mostra viaggiatori, una segheria nella provincia di Tōtomi e una bottega di bottaio a Owari, attraverso i cui cerchi di botte il Fuji appare come da una finestra."
@@ -3495,7 +3495,7 @@ window.IT = {
     },
     "provinces": {
       "place": "Kai, Sagami e la montagna",
-      "when": "hacia 1830–1832",
+      "when": "circa 1830–1832",
       "intro": [
         "A ovest di Edo si trovano le province di Kai e Sagami. Hokusai mostra valichi, laghi e la montagna da lati nuovi: il passo di Mishima, il lago di Hakone, il riflesso a Misaka.",
         "Enoshima sta sul mare, nella provincia di Sagami. Dal fiume Minobu si vede il Fuji dall’altra parte. Ogni foglio cerca un altro punto di vista."
@@ -3503,7 +3503,7 @@ window.IT = {
     },
     "fujiicon": {
       "place": "Onda, Fuji rosso, temporale",
-      "when": "hacia 1830–1832",
+      "when": "circa 1830–1832",
       "intro": [
         "Alcuni fogli della serie sono diventati noti ovunque. «La grande onda di Kanagawa» mostra barche da pesca sotto un’onda che si abbatte; piccolissimo, il Fuji sta nel cavo dell’onda.",
         "«Vento fine, mattino chiaro» — il Fuji rosso — e «Temporale sotto la vetta» ne fanno parte, così come il pescatore di Kajikazawa e le gru di Umezawa.",
@@ -3512,7 +3512,7 @@ window.IT = {
     },
     "morefuji": {
       "place": "Edo e le province · Altri fogli del Fuji",
-      "when": "hacia 1830–1832",
+      "when": "circa 1830–1832",
       "intro": [
         "Le «Trentasei vedute del monte Fuji» escono intorno al 1830-1832, presso Nishimuraya Yohachi. Da trentasei fogli, con dieci in più, la serie diventa di quarantasei.",
         "Qui seguono altri fogli di questa serie: vedute di Edo e delle province, oltre a quelle già viste. A quale dei dieci successivi appartenga ogni foglio non è attestato con certezza per ogni motivo; per questo figurano qui semplicemente come altri fogli della serie.",
@@ -3521,7 +3521,7 @@ window.IT = {
     },
     "waterfalls": {
       "place": "Le province · Cascate",
-      "when": "hacia 1832–1833",
+      "when": "circa 1832–1833",
       "intro": [
         "Intorno al 1832-1833 esce, presso Nishimuraya Yohachi, la serie «Giro delle cascate delle province» (Shokoku taki meguri). Comprende otto progetti, firmati spesso Saki no Hokusai Iitsu — «il precedente Hokusai Iitsu».",
         "I fogli vanno da Shimotsuke e dal Kisokaidō fino a Yoshino, Mino, Sagami e di nuovo a Edo, ad Aoigaoka. L’acqua, la roccia e piccoli pellegrini o viaggiatori riempiono i formati alti."
@@ -3529,7 +3529,7 @@ window.IT = {
     },
     "bridges": {
       "place": "Le province · Ponti famosi",
-      "when": "hacia 1834",
+      "when": "circa 1834",
       "intro": [
         "Intorno al 1834 segue, di nuovo presso Nishimuraya Yohachi, la serie «Vedute notevoli di ponti famosi nelle province» (Shokoku meikyō kiran). Comprende di solito undici progetti.",
         "I fogli vanno dal ponte del tamburo di Kameido, a Edo, passando per Osaka, Okazaki e Arashiyama, fino a ponti sospesi in montagna. Alcuni fogli si dicono espressamente una «antica veduta»."
@@ -3537,7 +3537,7 @@ window.IT = {
     },
     "kacho": {
       "place": "Edo · Fiori e uccelli",
-      "when": "hacia 1833–1834",
+      "when": "circa 1833–1834",
       "intro": [
         "Intorno al 1833-1834 esce, presso Nishimuraya Yohachi, una serie senza titolo di immagini di fiori e uccelli: peonie, iris, papaveri, gigli, ortensie e ipomee, spesso con un uccello o un insetto.",
         "I colori piatti e i contorni chiari delle xilografie si prestano bene a essere colorati. L’editore è lo stesso Nishimuraya Yohachi che pubblica anche le vedute del Fuji, le cascate e i ponti."
@@ -3545,7 +3545,7 @@ window.IT = {
     },
     "chieumi": {
       "place": "Coste e fiumi · Mille immagini del mare",
-      "when": "hacia 1832–1834",
+      "when": "circa 1832–1834",
       "intro": [
         "Intorno al 1832-1834 esce la serie «Mille immagini del mare» (Chie no umi): pescatori, coste e fiumi, da Chōshi in mare aperto fino a rive quiete nel Shimōsa e nel Kai.",
         "I fogli sono più piccoli dei grandi paesaggi della serie del Fuji, ma altrettanto decisi nel disegno dell’acqua."
@@ -3553,7 +3553,7 @@ window.IT = {
     },
     "hyakkei": {
       "place": "Nagoya e Edo · Cento vedute del Fuji",
-      "when": "desde 1834",
+      "when": "dal 1834",
       "intro": [
         "Nel 1834 esce il primo volume delle «Cento vedute del monte Fuji» (Fugaku Hyakkei), prima presso Eirakuya Tōshirō a Nagoya. Seguono tre volumi, in nero, grigio e spesso con un tocco di rosa incarnato.",
         "Nella postilla al primo volume Hokusai scrive, sotto il nome Gakyō Rōjin Manji — «il vecchio pazzo per la pittura, Manji»: «… Perciò a ottantasei voglio andare ancora più lontano; a novanta cogliere la cosa più a fondo; a cento raggiungere davvero il meraviglioso; e a centodieci ogni punto e ogni tratto dovranno essere vivi.»",
@@ -3562,7 +3562,7 @@ window.IT = {
     },
     "poets": {
       "place": "Immagini di poeti e Setsugekka",
-      "when": "hacia 1833–1835",
+      "when": "circa 1833–1835",
       "intro": [
         "Intorno al 1833-1835 escono fogli alti e stretti su poeti giapponesi e cinesi: «Specchio fedele di poesie cinesi e giapponesi» (Shiika shashin kyō). Li Bai guarda verso una cascata, Su Dongpo cavalca nella neve, il ministro Tōru sta presso il lago.",
         "Accanto a esse sta la piccola serie «Neve, luna e fiori» (Setsugekka), intorno al 1833 presso Nishimuraya Yohachi: fiori di ciliegio a Yoshino, chiaro di luna sul Yodo, neve sul Sumida.",

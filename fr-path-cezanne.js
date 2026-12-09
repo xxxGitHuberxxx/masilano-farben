@@ -545,6 +545,11 @@
       "Des toits rouges se tiennent au-dessus de l’eau bleue, les maisons comme des plans simples, la baie comme une bande calme. Le tableau lui-même date de 1883-1885.",
       "Dès le 2 juillet 1876, Cézanne écrit à Pissarro depuis L’Estaque au sujet de petits motifs pour Monsieur Chocquet : c’est comme une carte à jouer, des toits rouges sur la mer bleue. Cette vue plus tardive appartient à la même famille de motifs."
     ],
+    "chapterText": [
+      "Des toits rouges se tiennent au-dessus de l’eau bleue, les maisons comme des plans simples, la baie comme une bande calme. Le tableau lui-même date de 1883-1885.",
+      "Dès le 2 juillet 1876, Cézanne écrit à Pissarro depuis L’Estaque au sujet de petits motifs pour Monsieur Chocquet. Cette vue plus tardive appartient à la même famille de motifs.",
+      "Au début des années 1880, Cézanne revient sur la côte."
+    ],
     "fact": "1883–1885. Collection non établie.",
     "quote": {
       "text": "J’ai commencé deux petits motifs où il y a la mer, pour Monsieur Chocquet, qui m’en avait parlé. – C’est comme une carte à jouer. Des toits rouges sur la mer bleue.",

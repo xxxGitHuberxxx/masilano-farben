@@ -739,6 +739,11 @@
       "Vincent come pittore, la tavolozza in mano, la tela accanto a lui, lo sguardo fisso su di noi. Il quadro nasce all’inizio del 1888, ancora a Parigi, ed è un accordo finale consapevole.",
       "Vuole essere meno di peso a Theo, e vuole andare nel sud, «dove c’è ancora più colore e ancora più sole». Ciò che spera di raggiungere lo scrive alla sorella con tutta semplicità: dipingere un buon ritratto. Poi fa i bagagli e parte per Arles."
     ],
+    "chapterText": [
+      "Vincent come pittore, la tavolozza in mano, la tela accanto a lui, lo sguardo fisso su di noi. Il quadro nasce all’inizio del 1888, ancora a Parigi, ed è un accordo finale consapevole.",
+      "Vuole essere meno di peso a Theo, e vuole andare nel sud. Poi fa i bagagli e parte per Arles.",
+      "Sulla tavolozza ci sono le coppie di colori complementari rosso e verde, giallo e viola, blu e arancione – proprio i colori con cui è dipinto il quadro, come il blu del camice accanto al rosso arancio della barba."
+    ],
     "fact": "Il quadro appartiene al Van Gogh Museum e nacque nell’inverno 1887/88, ancora prima della partenza per Arles. È l’autoritratto di Vincent come artigiano: tavolozza, pennello, lavoro.",
     "quote": {
       "text": "Se non avessi Theo, non mi sarebbe possibile giungere al mio diritto con il lavoro; ma poiché lo ho per amico, credo che andrò ancora avanti e che potrò resistere. Il mio piano è, appena potrò, di andare per un po’ nel sud, dove c’è ancora più colore e ancora più sole. Ciò che spero di raggiungere è dipingere un buon ritratto.",
@@ -1005,6 +1010,11 @@
       "Uno zuavo in uniforme blu con un rosso-arancio sbiadito, il berretto rosso, lo sguardo fermo. Vincent ha finalmente un modello e comincia più di un ritratto di lui.",
       "Descrive il giovane come un ragazzo dal viso piccolo, dal collo di toro e dall’occhio di tigre. Il colore dell’uniforme è duro, dice – un blu ordinario, difficile da cogliere."
     ],
+    "chapterText": [
+      "Uno zuavo in uniforme blu con un rosso-arancio sbiadito, il berretto rosso, lo sguardo fermo. Vincent ha finalmente un modello e comincia più di un ritratto di lui.",
+      "Il colore dell’uniforme è duro, dice – un blu ordinario, difficile da cogliere.",
+      "Appoggia la testa contro una porta dipinta di verde e i mattoni arancioni di un muro. Il quadro appartiene al Van Gogh Museum."
+    ],
     "fact": "Il quadro appartiene al Van Gogh Museum. È la mezza figura dello zuavo, dipinta nel giugno 1888; una versione seduta nasce nello stesso tempo.",
     "quote": {
       "text": "Finalmente ho un modello – uno zuavo – è un ragazzo dal viso piccolo, dal collo di toro e dall’occhio di tigre, e ho cominciato un ritratto e ne ho cominciato ancora un altro.",
@@ -1053,8 +1063,13 @@
   },
   "milliet": {
     "text": [
-      "Paul-Eugène Milliet, sottotenente degli zuavi, in uniforme, davanti a un cielo notturno con una luna crescente. Vincent gli dà lezioni di disegno con il telaio di prospettiva.",
+      "Paul-Eugène Milliet, sottotenente degli zuavi, in uniforme, davanti a un fondo verde smeraldo con una luna e una stella, l’emblema del suo reggimento. Vincent gli dà lezioni di disegno con il telaio di prospettiva.",
       "Milliet posa come modello e più tardi aiuta a portare quadri a Parigi. Per tutto l’inverno il ritratto è appeso nella camera di Vincent, accanto al ritratto di Boch."
+    ],
+    "chapterText": [
+      "Paul-Eugène Milliet, sottotenente degli zuavi, in uniforme: il chepì rosso su un fondo verde smeraldo, in alto a destra una luna e una stella, l’emblema del suo reggimento.",
+      "Milliet posa come modello e più tardi aiuta a portare quadri a Parigi. Per tutto l’inverno il ritratto è appeso nella camera di Vincent, accanto al ritratto di Boch.",
+      "Il quadro appartiene al Kröller-Müller Museum e nasce alla fine di settembre 1888. Milliet mostra zelo nell’imparare e comincia egli stesso a disegnare. Il 1° novembre 1888 deve partire per Guelma, in Algeria."
     ],
     "fact": "Il quadro appartiene al Kröller-Müller Museum e nasce nel settembre 1888.",
     "quote": {
@@ -1091,6 +1106,11 @@
     "text": [
       "L’interno del caffè notturno: pareti di un rosso di sangue, un biliardo verde, quattro lampade di un giallo limone, alcuni ospiti che siedono o dormono negli angoli. Vincent ha dipinto lì tre notti e ha dormito di giorno.",
       "Vuole esprimere con il rosso e il verde le «terribili passioni umane». Il quadro, dice, è uno dei più brutti che abbia fatto – e tuttavia lo pone accanto a I mangiatori di patate."
+    ],
+    "chapterText": [
+      "L’interno del caffè notturno: pareti di un rosso di sangue, un biliardo verde, quattro lampade di un giallo limone, alcuni ospiti che siedono o dormono negli angoli. Vincent ha dipinto lì tre notti e ha dormito di giorno.",
+      "Il quadro, dice, è uno dei più brutti che abbia fatto – e tuttavia lo pone accanto a I mangiatori di patate.",
+      "A settembre dipinge tre quadri notturni: la terrazza del caffè sotto le stelle, l’interno del caffè di notte e il cielo stellato sul Rodano. Il cielo stellato, scrive a Theo, lo dipinge la notte stessa, sotto un lampione a gas."
     ],
     "fact": "Il quadro appartiene alla Yale University Art Gallery di New Haven e nasce nel settembre 1888.",
     "quote": {
@@ -1285,6 +1305,11 @@
       "Due alti cipressi riempiono l’altezza della tela, di un verde scuro e come fiamme, davanti un basso cespuglio, dietro colline e un cielo chiaro. Vincent lotta con questo difficile verde bottiglia.",
       "Gli alberi lo occupano tutta l’estate. Nelle linee, scrive, sono belli come un obelisco egizio."
     ],
+    "chapterText": [
+      "Due alti cipressi riempiono l’altezza della tela, di un verde scuro e come fiamme, davanti un basso cespuglio, dietro colline e un cielo chiaro. Vincent lotta con questo difficile verde bottiglia.",
+      "Gli alberi lo occupano tutta l’estate.",
+      "Nascono due studi di cipressi; lavora i primi piani con impasti di bianco di piombo, il che dà fermezza ai terreni. Il quadro appartiene al Metropolitan Museum of Art di New York e nasce nel giugno 1889."
+    ],
     "fact": "Il quadro appartiene al Metropolitan Museum of Art di New York e nasce nel giugno 1889.",
     "quote": {
       "text": "I cipressi non mi lasciano, vorrei farne qualcosa come i quadri dei girasoli, perché mi meraviglia che non li si sia ancora fatti come io li vedo. Nelle linee e nelle proporzioni sono belli come un obelisco egizio.",
@@ -1309,6 +1334,10 @@
     "text": [
       "Campo di grano dorato, due cipressi, a destra cespugli di un verde oliva, dietro colline violette e un cielo pieno di vortici bianchi. Questo è il quadro estivo tipico di Saint-Rémy: campo, albero e montagna insieme.",
       "All’inizio di luglio scrive a Theo di una tela con cipressi, spighe di grano, papaveri e un cielo blu, che è come un tessuto scozzese a scacchi colorati."
+    ],
+    "chapterText": [
+      "Campo di grano dorato, due cipressi, a destra cespugli di un verde oliva, dietro colline violette e un cielo pieno di vortici bianchi. Questo è il quadro estivo tipico di Saint-Rémy: campo, albero e montagna insieme.",
+      "Non appena Vincent può uscire in campagna aperta a Saint-Rémy, dipinge i campi di grano davanti alle Alpilles e i cipressi. Nell’estate del 1889 disegna questo quadro e invia il foglio al fratello Theo il 2 luglio."
     ],
     "fact": "Il quadro appartiene al Metropolitan Museum of Art di New York e nasce nel giugno 1889.",
     "quote": {
@@ -1367,6 +1396,11 @@
     "text": [
       "Un grande sole giallo sta sopra gli olivi, il cielo quasi arancio, il suolo in ocra spezzata. Qui l’argento delle foglie è immerso in una luce calda.",
       "Vincent scrive che lo attira lavorare in mezzo all’oro o all’argento – ma che è molto difficile, molto difficile."
+    ],
+    "chapterText": [
+      "Un grande sole giallo sta sopra gli olivi, il cielo quasi arancio, il suolo in ocra spezzata. Qui l’argento delle foglie è immerso in una luce calda.",
+      "Vincent scrive che lo attira lavorare in mezzo all’oro o all’argento.",
+      "Gli oliveti davanti alle colline diventano per lui un tema a sé. Nel dicembre 1889 dipinge anche la raccolta delle olive: persone che colgono olive sotto gli alberi, in giorni limpidi e freddi, con un bel sole."
     ],
     "fact": "Il quadro appartiene al Minneapolis Institute of Art e nasce nel novembre 1889.",
     "quote": {
@@ -1436,6 +1470,12 @@
       "Un uomo a cavallo, un ferito viene sollevato sull’animale, i colori violenti e chiari. Vincent annuncia a Theo che copierà anche Il buon samaritano di Delacroix.",
       "Come nella Pietà, non gli importa una copia fedele del modello, ma un’interpretazione a colori di una scena che stima."
     ],
+    "chapterText": [
+      "Un uomo a cavallo, un ferito viene sollevato sull’animale, i colori violenti e chiari.",
+      "Come nella Pietà, non gli importa una copia fedele del modello, ma un’interpretazione a colori di una scena che stima.",
+      "Il modello è una stampa da Delacroix. Il quadro nasce nel maggio 1890, poco prima che Vincent lasci Saint-Rémy.",
+      "Lavora con linee marcate e una pennellata ondulata."
+    ],
     "fact": "Il quadro appartiene al Kröller-Müller Museum di Otterlo e nasce nel maggio 1890.",
     "quote": {
       "text": "Copierò anche Il buon samaritano di Delacroix.",
@@ -1465,7 +1505,12 @@
       "Il seminatore avanza sul campo, il braccio allargato, dietro di lui il sole. Vincent ha il motivo con sé da anni – qui ancora una volta da Millet, in un giallo e un violetto vigorosi.",
       "Scrive che mette davanti a sé il bianco e nero di Delacroix o di Millet e improvvisa il colore sopra."
     ],
-    "fact": "Il quadro appartiene al Kröller-Müller Museum di Otterlo e nasce nell’ottobre o novembre 1889.",
+    "chapterText": [
+      "Il seminatore avanza sul campo, il braccio allargato, dietro di lui il sole. Vincent ha il motivo con sé da anni – qui ancora una volta da Millet, in un giallo e un violetto vigorosi.",
+      "Nel settembre 1889 Vincent scrive dall’asilo di non avere per il momento modelli; copiando, dice, non perde di vista la figura.",
+      "Vincent conosce «Il seminatore» di Millet da un’acquaforte di Lerat. Secondo il Kröller-Müller Museum, va oltre Millet nel colore; Millet dipingeva soprattutto in toni terrosi e cupi."
+    ],
+    "fact": "Il quadro appartiene al Kröller-Müller Museum di Otterlo e nasce nel gennaio 1890.",
     "quote": {
       "text": "Metto davanti a me il bianco e nero di Delacroix o di Millet o da loro come motivo. E allora improvviso il colore sopra, naturalmente non del tutto come me stesso, ma cercando ricordi dei loro quadri.",
       "cite": "Lettera 805, Saint-Rémy-de-Provence, circa il 20 settembre 1889, a Theo"
@@ -1510,6 +1555,11 @@
     "text": [
       "Rami di mandorlo in fiore davanti a un cielo chiaro, di un azzurro pallido: nessun suolo, nessun orizzonte, soltanto rami e fiori. Vincent dipinge il quadro per il figlio appena nato di suo fratello.",
       "Alla sorella scrive di aver cominciato per il bambino una grande tela azzurro cielo, sulla quale si staccano rami in fiore. Più tardi il quadro è appeso da Theo e Jo sopra il pianoforte."
+    ],
+    "chapterText": [
+      "Rami di mandorlo in fiore davanti a un cielo chiaro, di un azzurro pallido: nessun suolo, nessun orizzonte, soltanto rami e fiori. Vincent dipinge il quadro per il figlio appena nato di suo fratello.",
+      "Più tardi il quadro è appeso da Theo e Jo sopra il pianoforte.",
+      "A maggio Vincent lascia l’asilo. Passa per Parigi, vede Theo, Jo e il bambino, e prosegue verso Auvers-sur-Oise."
     ],
     "fact": "Il quadro appartiene al Van Gogh Museum di Amsterdam. Vincent Willem, il figlio di Theo e Jo, viene al mondo il 31 gennaio 1890.",
     "quote": {
@@ -1576,10 +1626,15 @@
   },
   "marguerite": {
     "text": [
-      "Marguerite Gachet, la figlia del medico, siede in abito bianco al pianoforte, la parete dietro di lei verde. Vincent dipinge il ritratto in formato alto con una gioia visibile e lo dice difficile.",
-      "Scrive a Theo esattamente i colori: l’abito rosa, la parete verde con un punto arancio, il tappeto rosso con un punto verde, il pianoforte di un violetto scuro. Oggi il quadro è appeso a Basilea."
+      "Marguerite Gachet, la figlia del medico, siede in un abito chiaro al pianoforte, la parete dietro di lei verde. Vincent dipinge il ritratto in formato alto con una gioia visibile e lo dice difficile.",
+      "Scrive a Theo esattamente i colori: l’abito rosa, la parete verde con un punto arancio, il tappeto rosso con un punto verde, il pianoforte di un violetto scuro. Oggi il quadro è appeso a Basilea, e l’abito appare quasi bianco: secondo Martin Bailey, autore di «Van Gogh’s Finale», i rossi particolarmente delicati di Vincent sono sbiaditi, e l’abito rosa è diventato un bianco dalle sfumature bluastre e violacee."
     ],
-    "fact": "Il quadro appartiene al Kunstmuseum Basel e nasce nel giugno 1890. Marguerite Gachet ha allora diciannove anni.",
+    "chapterText": [
+      "Marguerite Gachet, la figlia del medico, siede in un abito chiaro al pianoforte, la parete dietro di lei verde. Vincent dipinge il ritratto in formato alto con una gioia visibile e lo dice difficile.",
+      "Oggi il quadro è appeso a Basilea, e l’abito appare quasi bianco. I rossi di Vincent sono particolarmente delicati; secondo Martin Bailey, autore di «Van Gogh’s Finale», l’abito rosa è sbiadito in un bianco dalle sfumature bluastre e violacee.",
+      "Il 20 maggio 1890 Vincent arriva ad Auvers-sur-Oise; il dottor Paul Gachet, pittore egli stesso nelle ore libere, deve vegliare su di lui. Marguerite Gachet ha allora 21 anni; il 22 giugno la famiglia festeggia il suo compleanno e quello del fratello, Vincent è invitato a pranzo, e il ritratto nasce la stessa settimana."
+    ],
+    "fact": "Il quadro appartiene al Kunstmuseum Basel e nasce nel giugno 1890. Marguerite Gachet ha allora 21 anni.",
     "quote": {
       "text": "Ieri e l’altro ieri ho dipinto il ritratto della signorina Gachet, che spero vedrai presto. L’abito è rosa, la parete del fondo verde con un punto arancio, il tappeto rosso con un punto verde, il pianoforte di un violetto scuro.",
       "cite": "Lettera 893, Auvers-sur-Oise, 28 giugno 1890, a Theo"
@@ -1607,6 +1662,10 @@
     "text": [
       "Case con tetto di paglia a Cordeville, in un verde e un violetto profondi, il sentiero chiaro davanti. Vincent dipinge i vecchi tetti, dei quali spera che quadri seri possano coprire le spese del soggiorno.",
       "Poco dopo l’arrivo scrive di uno studio di vecchi tetti di paglia, davanti un campo in fiore e grano, dietro una collina."
+    ],
+    "chapterText": [
+      "Case con tetto di paglia a Cordeville, in un verde e un violetto profondi, il sentiero chiaro davanti. Vincent dipinge i vecchi tetti, dei quali spera che quadri seri possano coprire le spese del soggiorno.",
+      "Il 20 maggio 1890 Vincent arriva ad Auvers-sur-Oise, a nord di Parigi. Nel 1905 è esposto nella retrospettiva Van Gogh al Salon des Indépendants di Parigi, e nello stesso anno ad Amsterdam. Il quadro appartenne alla collezione del dottor Paul Gachet e poi a suo figlio; nel 1954 entrò nelle collezioni dello Stato come dono.",
     ],
     "fact": "Il quadro appartiene al Musée d’Orsay di Parigi e nasce nel giugno 1890.",
     "quote": {

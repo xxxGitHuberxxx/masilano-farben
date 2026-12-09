@@ -545,6 +545,11 @@
       "Tetti rossi si alzano sull’acqua blu, le case come piani semplici, la baia come una fascia calma. Il quadro stesso data al 1883-1885.",
       "Già il 2 luglio 1876 Cézanne scrive a Pissarro da L’Estaque di piccoli motivi per il signor Chocquet: è come una carta da gioco, tetti rossi sul mare blu. Questa veduta più tarda appartiene alla stessa famiglia di motivi."
     ],
+    "chapterText": [
+      "Tetti rossi si alzano sull’acqua blu, le case come piani semplici, la baia come una fascia calma. Il quadro stesso data al 1883-1885.",
+      "Già il 2 luglio 1876 Cézanne scrive a Pissarro da L’Estaque di piccoli motivi per il signor Chocquet. Questa veduta più tarda appartiene alla stessa famiglia di motivi.",
+      "All’inizio degli anni Ottanta Cézanne torna sulla costa."
+    ],
     "fact": "1883–1885. Collezione non determinata.",
     "quote": {
       "text": "Ho cominciato due piccoli motivi in cui c’è il mare, per il signor Chocquet, che me ne aveva parlato. – È come una carta da gioco. Tetti rossi sul mare blu.",

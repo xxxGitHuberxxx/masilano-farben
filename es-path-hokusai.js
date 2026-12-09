@@ -24,7 +24,7 @@
   "sumowrest": {
     "text": [
       "Dos luchadores de sumo se inclinan el uno hacia el otro, firmes, con la mirada baja. Nombres y títulos están arriba en la hoja.",
-      "La hoja muestra a Takaneyama Yoichiemon y Sendagawa Kichigorō y nace hacia 1790 a 1793, todavía en el tiempo de Shunrō."
+      "La hoja muestra a Takaneyama Yoichiemon y Sendagawa Kichigorō y nace aproximadamente entre 1790 y 1793, todavía en el tiempo de Shunrō."
     ],
     "fact": "Xilografía en color, Metropolitan Museum of Art, Nueva York, hacia 1790–1793."
   },
@@ -101,7 +101,7 @@
   "cherryview": {
     "text": [
       "Una comitiva busca un lugar bajo los cerezos en flor. Debajo hay versos; arriba, el paisaje junto al agua.",
-      "El Rijksmuseum fecha el surimono en los años hacia 1810 a 1820."
+      "El Rijksmuseum fecha el surimono aproximadamente entre 1810 y 1820."
     ],
     "fact": "Surimono, Rijksmuseum, Amsterdam, AK-MAK-1586, hacia 1810–1820."
   },
@@ -353,7 +353,7 @@
   "wave": {
     "text": [
       "Una gran ola se alza frente a Kanagawa, las barcas de pesca yacen de sesgo en el hueco. Muy pequeño, en el valle de la ola, se alza el Fuji.",
-      "La hoja pertenece a la serie «Treinta y seis vistas del monte Fuji» y nace hacia 1830 a 1832, cuando Hokusai tiene ya unos setenta años."
+      "La hoja pertenece a la serie «Treinta y seis vistas del monte Fuji» y nace aproximadamente entre 1830 y 1832, cuando Hokusai tiene ya unos setenta años."
     ],
     "fact": "«La gran ola de Kanagawa» (Kanagawa-oki nami ura), de la serie del Fuji, hacia 1830–1832."
   },
@@ -374,14 +374,14 @@
   "fujisundai": {
     "text": [
       "Desde una altura en Edo se mira por encima de tejados y árboles hacia el Fuji. Surugadai está en el barrio de Kanda.",
-      "La hoja pertenece a la serie «Treinta y seis vistas del monte Fuji», aparecida hacia 1830 a 1832 en Nishimuraya Yohachi."
+      "La hoja pertenece a la serie «Treinta y seis vistas del monte Fuji», aparecida aproximadamente entre 1830 y 1832 en Nishimuraya Yohachi."
     ],
     "fact": "«El Fuji desde Surugadai en Edo», Metropolitan Museum of Art, Nueva York."
   },
   "sazai": {
     "text": [
       "Sobre una alta sala de templo se alzan pequeñas figuras y miran hacia lo lejos, donde está el Fuji.",
-      "La sala Sazai pertenece al templo de los quinientos arhats en Edo. También esta hoja procede de la serie del Fuji hacia 1830 a 1832."
+      "La sala Sazai pertenece al templo de los quinientos arhats en Edo. También esta hoja procede de la serie del Fuji (hacia 1830–1832)."
     ],
     "fact": "«La sala Sazai en el templo de los quinientos arhats», Metropolitan Museum of Art, Nueva York."
   },
@@ -395,7 +395,7 @@
   "meguro": {
     "text": [
       "Bajo los pinos y entre las cabañas se abre la vista hacia el Fuji. Meguro está en el sur de Edo.",
-      "La hoja «Meguro bajo» pertenece a las demás hojas de la serie del Fuji hacia 1830 a 1832."
+      "La hoja «Meguro bajo» pertenece a las demás hojas de la serie del Fuji (hacia 1830–1832)."
     ],
     "fact": "«Meguro bajo», Metropolitan Museum of Art, Nueva York."
   },
@@ -416,7 +416,7 @@
   "fujitsukuda": {
     "text": [
       "En el crepúsculo yacen barcas frente a la isla de Tsukuda; el Fuji se recorta contra el cielo.",
-      "Tsukudajima está en la desembocadura del Sumida. La hoja pertenece a la serie del Fuji hacia 1830 a 1832."
+      "Tsukudajima está en la desembocadura del Sumida. La hoja pertenece a la serie del Fuji (hacia 1830–1832)."
     ],
     "fact": "«Tsukudajima en la provincia de Musashi», Metropolitan Museum of Art, Nueva York."
   },
@@ -430,7 +430,7 @@
   "tamagawa": {
     "text": [
       "Junto al río Tama, viajeros se alzan bajo los árboles; el Fuji aparece sobre el agua.",
-      "El Tama formó durante mucho tiempo la frontera de la provincia de Musashi. La hoja pertenece a la serie del Fuji hacia 1830 a 1832."
+      "El Tama formó durante mucho tiempo la frontera de la provincia de Musashi. La hoja pertenece a la serie del Fuji (hacia 1830–1832)."
     ],
     "fact": "«El río Tama en la provincia de Musashi», Metropolitan Museum of Art, Nueva York."
   },
@@ -451,7 +451,7 @@
   "climbing": {
     "text": [
       "Con crampones y bastones en la mano, grupos suben la ladera del Fuji; sobre ellos, la cumbre yace en la nieve.",
-      "La hoja muestra a quienes ascienden el monte mismo y pertenece a la serie del Fuji hacia 1830 a 1832."
+      "La hoja muestra a quienes ascienden el monte mismo y pertenece a la serie del Fuji (hacia 1830–1832)."
     ],
     "fact": "«Grupos de alpinistas», Metropolitan Museum of Art, Nueva York."
   },
@@ -465,14 +465,14 @@
   "kirifuri": {
     "text": [
       "Una cascada ancha y desgarrada se precipita por una pared de roca; pequeños peregrinos se alzan al pie y en las gargantas laterales.",
-      "La hoja pertenece a la serie «Viaje por las cascadas de las provincias» (Shokoku taki meguri), aparecida hacia 1832 a 1833 en Nishimuraya Yohachi. La cascada de Kirifuri está en el monte Kurokami, en la provincia de Shimotsuke."
+      "La hoja pertenece a la serie «Viaje por las cascadas de las provincias» (Shokoku taki meguri), aparecida aproximadamente entre 1832 y 1833 en Nishimuraya Yohachi. La cascada de Kirifuri está en el monte Kurokami, en la provincia de Shimotsuke."
     ],
     "fact": "«La cascada de Kirifuri en el monte Kurokami, provincia de Shimotsuke», Metropolitan Museum of Art, Nueva York."
   },
   "yoshitsune": {
     "text": [
       "Una cascada caudalosa cae en un estanque claro; jinetes y hombres sujetan caballos en la orilla – el lugar en el que la leyenda hace lavar su caballo a Yoshitsune.",
-      "Yoshino está en la provincia de Yamato. La hoja procede de la misma serie de cascadas hacia 1832 a 1833."
+      "Yoshino está en la provincia de Yamato. La hoja procede de la misma serie de cascadas (hacia 1832–1833)."
     ],
     "fact": "«La cascada donde Yoshitsune lavó su caballo, en Yoshino», Metropolitan Museum of Art, Nueva York."
   },
@@ -493,14 +493,14 @@
   "ono": {
     "text": [
       "Una cascada se precipita junto a un pueblo y un puente; la ropa tendida y los viajeros orlan el camino del Kisokaidō.",
-      "Ono está en la antigua carretera del interior. La hoja nació hacia 1832 a 1833, en la serie de las cascadas."
+      "Ono está en la antigua carretera del interior. La hoja nació aproximadamente entre 1832 y 1833, en la serie de las cascadas."
     ],
     "fact": "«La cascada de Ono en el Kisokaidō», Metropolitan Museum of Art, Nueva York."
   },
   "roben": {
     "text": [
       "Bajo una cascada pesada, peregrinos están sentados y de pie en una cueva de roca; el polvo de agua llena el suelo.",
-      "La cascada de Rōben está en el monte sagrado Ōyama, en la provincia de Sagami. La hoja pertenece a la serie de las cascadas hacia 1832 a 1833."
+      "La cascada de Rōben está en el monte sagrado Ōyama, en la provincia de Sagami. La hoja pertenece a la serie de las cascadas (hacia 1832–1833)."
     ],
     "fact": "«La cascada de Rōben en el Ōyama, provincia de Sagami», Metropolitan Museum of Art, Nueva York."
   },
@@ -591,98 +591,98 @@
   "peoniescanary": {
     "text": [
       "Grandes peonías llenas ocupan la hoja; un canario amarillo está posado entre las flores.",
-      "La hoja apareció hacia 1833 a 1834 en Nishimuraya Yohachi, en una serie sin título de imágenes de flores y pájaros."
+      "La hoja apareció aproximadamente entre 1833 y 1834 en Nishimuraya Yohachi, en una serie sin título de imágenes de flores y pájaros."
     ],
     "fact": "«Peonías y canario», Wikimedia Commons (Google Art Project), de dominio público."
   },
   "bullfinch": {
     "text": [
       "Un pinzón está posado en una rama de cerezo llorón en flor; las flores caen ligeramente hacia abajo.",
-      "La hoja pertenece a la misma serie de flores y pájaros hacia 1833 a 1834. Esta estampa está en el Art Institute of Chicago."
+      "La hoja pertenece a la misma serie de flores y pájaros (hacia 1833–1834). Esta estampa está en el Art Institute of Chicago."
     ],
     "fact": "«Pinzón y cerezo llorón», Art Institute of Chicago."
   },
   "irisesgh": {
     "text": [
       "Los lirios se alzan densos unos junto a otros; un saltamontes está posado en una hoja.",
-      "El Metropolitan Museum fecha la hoja a finales de los años 1820 o hacia 1830; la serie de flores sin título aparece hacia 1833 a 1834 en Nishimuraya Yohachi."
+      "El Metropolitan Museum fecha la hoja a finales de los años 1820 o hacia 1830; la serie de flores sin título aparece aproximadamente entre 1833 y 1834 en Nishimuraya Yohachi."
     ],
     "fact": "«Lirios y saltamontes», Metropolitan Museum of Art, Nueva York."
   },
   "bellflower": {
     "text": [
       "Campanillas violetas se inclinan sobre la hoja; una libélula se ha posado en un tallo.",
-      "También esta hoja pertenece a la serie de flores y pájaros, aparecida hacia 1833 a 1834 en Nishimuraya Yohachi."
+      "También esta hoja pertenece a la serie de flores y pájaros, aparecida aproximadamente entre 1833 y 1834 en Nishimuraya Yohachi."
     ],
     "fact": "«Campanillas y libélula», Metropolitan Museum of Art, Nueva York."
   },
   "chrysbee": {
     "text": [
       "Crisantemos rosas y blancos llenan el cuadro; una abeja vuela ante las flores.",
-      "La hoja de la serie de flores hacia 1833 a 1834 está en el Centre Céramique de Maastricht."
+      "La hoja de la serie de flores (hacia 1833–1834) está en el Centre Céramique de Maastricht."
     ],
     "fact": "«Crisantemos y abeja», Centre Céramique, Maastricht."
   },
   "poppybloom": {
     "text": [
       "Amapolas de un rojo anaranjado se abren sobre cápsulas en capullo y un follaje dentado.",
-      "La hoja pertenece a la serie de flores sin título hacia 1833 a 1834. Esta estampa procede del Art Institute of Chicago."
+      "La hoja pertenece a la serie de flores sin título (hacia 1833–1834). Esta estampa procede del Art Institute of Chicago."
     ],
     "fact": "«Amapolas», Art Institute of Chicago."
   },
   "lilybloom": {
     "text": [
       "Grandes azucenas cuelgan en un arco sobre la hoja; las flores son claras, los tallos verde oscuro.",
-      "También las azucenas pertenecen a la serie de flores, aparecida hacia 1833 a 1834 en Nishimuraya Yohachi. Estampa en el Art Institute of Chicago."
+      "También las azucenas pertenecen a la serie de flores, aparecida aproximadamente entre 1833 y 1834 en Nishimuraya Yohachi. Estampa en el Art Institute of Chicago."
     ],
     "fact": "«Azucenas», Art Institute of Chicago."
   },
   "hydrangeasw": {
     "text": [
       "Una golondrina pasa rozando una hortensia; las umbelas redondas llenan el lado derecho.",
-      "La hoja de la serie de flores y pájaros hacia 1833 a 1834 está en el Art Institute of Chicago."
+      "La hoja de la serie de flores y pájaros (hacia 1833–1834) está en el Art Institute of Chicago."
     ],
     "fact": "«Hortensia y golondrina», Art Institute of Chicago."
   },
   "mornoglory": {
     "text": [
       "Las campanillas se enroscan sobre la hoja; una pequeña ranita está sentada entre las flores.",
-      "La hoja pertenece a la misma serie hacia 1833 a 1834. Estampa en el Art Institute of Chicago."
+      "La hoja pertenece a la misma serie (hacia 1833–1834). Estampa en el Art Institute of Chicago."
     ],
     "fact": "«Campanillas y ranita», Art Institute of Chicago."
   },
   "choshisea": {
     "text": [
       "Una ola empinada y oscura alza una barca frente a Chōshi; la espuma rompe sobre la proa.",
-      "La hoja pertenece a la serie «Mil imágenes del mar» (Chie no umi), aparecida hacia 1832 a 1834. Chōshi está en la provincia de Shimōsa, en la costa abierta."
+      "La hoja pertenece a la serie «Mil imágenes del mar» (Chie no umi), aparecida aproximadamente entre 1832 y 1834. Chōshi está en la provincia de Shimōsa, en la costa abierta."
     ],
     "fact": "«Chōshi en la provincia de Shimōsa», Wikimedia Commons, de dominio público."
   },
   "kinufish": {
     "text": [
       "En el río Kinu, hombres se alzan en el agua poco profunda y levantan cestas; el talud de la orilla es pardo rojizo.",
-      "La hoja de la serie del mar y de los ríos hacia 1832 a 1834 está en el Museum of Fine Arts de Boston."
+      "La hoja de la serie del mar y de los ríos (hacia 1832–1834) está en el Museum of Fine Arts de Boston."
     ],
     "fact": "«Pesca con cestas en el río Kinu», Museum of Fine Arts, Boston."
   },
   "torchfish": {
     "text": [
       "De noche, antorchas alumbran sobre el agua; hombres pescan en la orilla, en la provincia de Kai.",
-      "La hoja «Pesca a la luz de antorchas» pertenece a la serie «Mil imágenes del mar», hacia 1832 a 1834."
+      "La hoja «Pesca a la luz de antorchas» pertenece a la serie «Mil imágenes del mar» (hacia 1832–1834)."
     ],
     "fact": "«Pesca a la luz de antorchas en la provincia de Kai», Wikimedia Commons, de dominio público."
   },
   "gotowhale": {
     "text": [
       "Frente a las islas Gotō, barcas rodean una ballena; hombres en los barcos sostienen arpones y cuerdas.",
-      "La hoja de la serie «Mil imágenes del mar» hacia 1832 a 1834 está en el Art Institute of Chicago."
+      "La hoja de la serie «Mil imágenes del mar» (hacia 1832–1834) está en el Art Institute of Chicago."
     ],
     "fact": "«Caza de ballenas frente a las islas Gotō», Art Institute of Chicago."
   },
   "nobotosea": {
     "text": [
       "En una playa quieta de Noboto, personas se alzan en el agua poco profunda; quitasoles y barcas orlan la orilla.",
-      "Noboto está en la provincia de Shimōsa. La hoja de la serie del mar hacia 1832 a 1834 cuelga en el Metropolitan Museum of Art."
+      "Noboto está en la provincia de Shimōsa. La hoja de la serie del mar (hacia 1832–1834) cuelga en el Metropolitan Museum of Art."
     ],
     "fact": "«Noboto en la provincia de Shimōsa», Metropolitan Museum of Art, Nueva York."
   },
@@ -745,14 +745,14 @@
   "libai": {
     "text": [
       "El poeta chino Li Bai se alza con un acompañante en un saliente de roca y mira hacia una cascada alta.",
-      "La hoja pertenece a la serie «Espejo fiel de poemas chinos y japoneses» (Shiika shashin kyō), aparecida hacia 1833 a 1834. Estampa en el Metropolitan Museum of Art."
+      "La hoja pertenece a la serie «Espejo fiel de poemas chinos y japoneses» (Shiika shashin kyō), aparecida aproximadamente entre 1833 y 1834. Estampa en el Metropolitan Museum of Art."
     ],
     "fact": "«Li Bai contempla una cascada», Metropolitan Museum of Art, Nueva York."
   },
   "ministoru": {
     "text": [
       "Bajo un creciente de luna, tres hombres se alzan y se sientan junto a un lago; las barcas yacen quietas, el Fuji alborea en el horizonte.",
-      "El Cleveland Museum of Art nombra al alto ministro Tōru (822–895), hijo de un emperador, como la figura representada. La hoja pertenece a la serie de los poetas hacia 1833 a 1835."
+      "El Cleveland Museum of Art nombra al alto ministro Tōru (822–895), hijo de un emperador, como la figura representada. La hoja pertenece a la serie de los poetas (hacia 1833–1835)."
     ],
     "fact": "«El ministro Tōru junto a un lago bajo la luna», Cleveland Museum of Art."
   },

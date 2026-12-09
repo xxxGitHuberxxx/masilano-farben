@@ -276,7 +276,7 @@
     "mapLabel": "Kunstschau",
     "intro": [
       "En 1905, le groupe dit de Klimt quitte la Sécession. Le 1er juin 1908, Klimt ouvre la Kunstschau dans un bâtiment provisoire élevé par Josef Hoffmann sur le terrain de l’actuel Konzerthaus. Dans le discours de fête, il dit qu’aucun domaine de la vie humaine n’est trop insignifiant pour offrir un espace aux entreprises artistiques.",
-      "Dans la salle conçue pour Klimt est accroché, entre autres, « Le Baiser » de 1907 à 1908. L’État autrichien achète le tableau pour la Moderne Galerie, l’actuel Belvedere. Dans les mêmes années naissent de denses pièces de jardin et de prairie."
+      "Dans la salle conçue pour Klimt est accroché, entre autres, « Le Baiser » (vers 1907–1909). L’État autrichien achète le tableau pour la Moderne Galerie, l’actuel Belvedere. Dans les mêmes années naissent de denses pièces de jardin et de prairie."
     ]
   },
   "klimtstoclet": {
@@ -430,10 +430,10 @@
   },
   "kiss": {
     "text": [
-      "Un couple s’enlace au bord d’une prairie fleurie, enveloppé de robes d’or. Le tableau s’appelle « Le Baiser », il est carré et naît de 1907 à 1908.",
+      "Un couple s’enlace au bord d’une prairie fleurie, enveloppé de robes d’or. Le tableau s’appelle « Le Baiser », il est carré et naît entre 1907 et 1909 environ.",
       "Il est montré en 1908 à la Kunstschau de Vienne. L’État autrichien l’achète sur place pour la Moderne Galerie, l’actuel Belvedere."
     ],
-    "fact": "Huile sur toile avec feuille d’or, 1907–1908. Österreichische Galerie Belvedere, Vienne.",
+    "fact": "Huile sur toile avec feuille d’or, vers 1907–1909. Österreichische Galerie Belvedere, Vienne.",
     "quote": {
       "text": "…qu’aucun domaine de la vie humaine n’est trop insignifiant ni trop mince pour offrir un espace aux entreprises artistiques.",
       "cite": "Discours d’ouverture de la Kunstschau, Vienne, 1er juin 1908"
@@ -441,10 +441,15 @@
   },
   "kissdetail": {
     "text": [
-      "Le détail montre les têtes du couple du « Baiser » : les visages tout proches, l’or de la robe autour d’eux. Le tableau entier naît de 1907 à 1908.",
-      "Le 1er juin 1908, Klimt ouvre la Kunstschau à Vienne. Dans le discours de fête, il dit qu’aucun domaine de la vie humaine n’est trop insignifiant pour offrir un espace aux entreprises artistiques. « Le Baiser » y est montré et l’État l’acquiert."
+      "Le détail montre les têtes du couple du « Baiser » : les visages tout proches, l’or de la robe autour d’eux. Le tableau entier naît entre 1907 et 1909 environ.",
+      "Le 1er juin 1908, Klimt ouvre la Kunstschau à Vienne. Dans le discours de fête, il dit qu’aucun domaine de la vie humaine n’est trop insignifiant pour offrir un espace aux entreprises artistiques. « Le Baiser » y est montré encore inachevé, et l’État l’acquiert."
     ],
-    "fact": "Huile sur toile avec feuille d’or, détail, 1907–1908. Österreichische Galerie Belvedere, Vienne.",
+    "chapterText": [
+      "Le détail montre les têtes du couple du « Baiser » : les visages tout proches, l’or de la robe autour d’eux. Klimt commence probablement le tableau entier en 1907.",
+      "Le 1er juin 1908, Klimt ouvre la Kunstschau à Vienne. « Le Baiser » y est montré, encore inachevé et sous le titre « Les Amants », et l’État l’acquiert.",
+      "Klimt travaille avec de vraies feuilles d’or, d’argent et de platine et avec des couleurs à l’huile et à la résine sur toile apprêtée."
+    ],
+    "fact": "Huile sur toile avec feuille d’or, détail, vers 1907–1909. Österreichische Galerie Belvedere, Vienne.",
     "quote": {
       "text": "…qu’aucun domaine de la vie humaine n’est trop insignifiant ni trop mince pour offrir un espace aux entreprises artistiques.",
       "cite": "Discours d’ouverture de la Kunstschau, Vienne, 1er juin 1908"
@@ -452,7 +457,7 @@
   },
   "kgarden": {
     "text": [
-      "Un jardin paysan apparaît comme un tapis dense de coquelicots, de campanules et de feuillage, presque sans horizon. Le tableau naît vers 1905 à 1907.",
+      "Un jardin paysan apparaît comme un tapis dense de coquelicots, de campanules et de feuillage, presque sans horizon. Le tableau naît entre 1905 et 1907 environ.",
       "Il appartient aux mêmes années que les autres pièces de jardin et « Le Baiser ». Il se trouve en collection particulière."
     ],
     "fact": "Huile sur toile, vers 1905–1907. Collection particulière."
@@ -466,7 +471,7 @@
   },
   "ksunflower": {
     "text": [
-      "Un seul tournesol élevé se tient dans un massif dense, le regard tout près de la plante, l’horizon disparu. Le tableau naît vers 1907 à 1908.",
+      "Un seul tournesol élevé se tient dans un massif dense, le regard tout près de la plante, l’horizon disparu. Le tableau naît entre 1907 et 1908 environ.",
       "Il appartient au Belvedere de Vienne. Comme dans les tableaux de jardin de ces années, la plante devient un motif ornemental."
     ],
     "fact": "Huile sur toile, vers 1907–1908. Österreichische Galerie Belvedere, Vienne."
@@ -524,6 +529,10 @@
     "text": [
       "Une femme au grand chapeau et au boa de plumes regarde de côté hors du tableau, le visage proche et clair sur un fond sombre. Le portrait naît en 1909.",
       "Il se trouve en collection particulière. La même année, Klimt voyage en Espagne et écrit de Tolède à Emilie Flöge : « Greco aussi est splendide ! »"
+    ],
+    "chapterText": [
+      "Une femme au grand chapeau et au boa de plumes regarde de côté hors du tableau, le visage proche et clair sur un fond sombre. Le portrait naît en 1909.",
+      "Il se trouve en collection particulière. La même année, Klimt voyage en Espagne et écrit de Tolède à Emilie Flöge."
     ],
     "fact": "Huile sur toile, 1909. Collection particulière.",
     "quote": {
@@ -659,7 +668,7 @@
   },
   "mada": {
     "text": [
-      "La jeune Mäda Primavesi se tient dans une robe claire, à motif floral, les jambes légèrement écartées, le regard ferme. Le portrait naît vers 1912 à 1913.",
+      "La jeune Mäda Primavesi se tient dans une robe claire, à motif floral, les jambes légèrement écartées, le regard ferme. Le portrait naît entre 1912 et 1913 environ.",
       "Il appartient au Metropolitan Museum of Art de New York. Mäda est la fille d’Otto et d’Eugenia Primavesi, d’importants commanditaires de Klimt ; la famille le reçoit aussi à Winkelsdorf."
     ],
     "fact": "Huile sur toile, vers 1912–1913. Metropolitan Museum of Art, New York."
@@ -673,7 +682,7 @@
   },
   "eugenia": {
     "text": [
-      "Eugenia Primavesi est assise dans une robe à motif lumineux, le fond ornemental et coloré. Le portrait naît vers 1913 à 1914.",
+      "Eugenia Primavesi est assise dans une robe à motif lumineux, le fond ornemental et coloré. Le portrait naît entre 1913 et 1914 environ.",
       "Il appartient au Musée municipal d’art de Toyota. Eugenia et Otto Primavesi comptent parmi les importants commanditaires de Klimt en ces années."
     ],
     "fact": "Huile sur toile, vers 1913–1914. Musée municipal d’art de Toyota."
@@ -694,7 +703,7 @@
   },
   "dancer": {
     "text": [
-      "Une danseuse se tient dans une robe colorée, peinte avec souplesse, le fond ornemental, la pose droite. Le tableau naît vers 1916 à 1917.",
+      "Une danseuse se tient dans une robe colorée, peinte avec souplesse, le fond ornemental, la pose droite. Le tableau naît entre 1916 et 1917 environ.",
       "Il appartient à la Neue Galerie de New York. Ici aussi se mêlent le portrait figuré et le motif plan des années tardives."
     ],
     "fact": "Huile sur toile, vers 1916–1917. Neue Galerie, New York."
@@ -745,6 +754,11 @@
     "text": [
       "Une femme en robe blanche est assise tournée vers le spectateur, de grandes parties de la surface restent ouvertes. Le portrait des années 1917 à 1918 reste inachevé.",
       "Il est accroché au Belvedere de Vienne. Le 30 décembre 1917, Klimt écrit de Winkelsdorf à Emilie Flöge et lui souhaite une « année nouvelle des plus, des plus heureuses – comme nous en avons tous deux si urgemment besoin »."
+    ],
+    "chapterText": [
+      "Une femme en robe blanche est assise tournée vers le spectateur, de grandes parties de la surface restent ouvertes. Le portrait des années 1917 à 1918 reste inachevé.",
+      "Il est accroché au Belvedere de Vienne. Le 30 décembre 1917, Klimt écrit de Winkelsdorf à Emilie Flöge.",
+      "Le 11 janvier 1918, Klimt est frappé d’une attaque ; il meurt le 6 février 1918 à Vienne."
     ],
     "fact": "Huile sur toile, vers 1917–1918, inachevé. Österreichische Galerie Belvedere, Vienne.",
     "quote": {

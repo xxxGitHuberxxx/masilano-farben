@@ -546,6 +546,11 @@
       "In the spring of 1871 Monet does not return to France at once. He stays in Zaandam, north of Amsterdam, from May into the autumn.",
       "Boats lie on the Zaan, facing brightly coloured houses. He writes to Pissarro that there is enough here to paint for a lifetime."
     ],
+    "chapterText": [
+      "In the spring of 1871 Monet does not return to France at once. He stays in Zaandam, north of Amsterdam, from late May or early June into the autumn.",
+      "Boats lie on the Zaan, facing brightly coloured houses.",
+      "Camille and Jean are with him. In the autumn the family travels back to France."
+    ],
     "fact": "Camille and Jean are with him. In these months Zaandam is an unexpected workshop between London and the return to France.",
     "quote": {
       "text": "Zaandam is particularly remarkable, and there is enough here to paint for a lifetime.",

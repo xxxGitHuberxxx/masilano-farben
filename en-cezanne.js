@@ -525,6 +525,11 @@
       "Red roofs stand above the blue water, the houses as simple planes, the bay as a calm band. The picture itself dates from 1883–1885.",
       "Already on 2 July 1876 Cézanne writes to Pissarro from L’Estaque about small motifs for Monsieur Chocquet: it is like a playing card – red roofs on the blue sea. This later view belongs to the same family of motifs."
     ],
+    "chapterText": [
+      "Red roofs stand above the blue water, the houses as simple planes, the bay as a calm band. The picture itself dates from 1883–1885.",
+      "Already on 2 July 1876 Cézanne writes to Pissarro from L’Estaque about small motifs for Monsieur Chocquet. This later view belongs to the same family of motifs.",
+      "In the early 1880s Cézanne returns to the coast."
+    ],
     "fact": "1883–1885. Collection not established.",
     "quote": {
       "text": "I have started two small subjects with the sea in them, for Monsieur Chocquet, who had mentioned it to me. – It’s like a playing card: red roofs against the blue sea.",

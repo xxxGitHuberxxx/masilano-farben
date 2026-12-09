@@ -2388,6 +2388,11 @@ window.EN = {
         "A large yellow sun stands over the olives, the sky almost orange, the ground in broken ochre. Here the silver of the leaves is steeped in a warm light.",
         "Vincent writes that it draws him to work right in the middle of gold or silver – but that it is very difficult, very difficult."
       ],
+      "chapterText": [
+        "A large yellow sun stands over the olives, the sky almost orange, the ground in broken ochre. Here the silver of the leaves is steeped in a warm light.",
+        "Vincent writes that it draws him to work right in the middle of gold or silver.",
+        "The olive groves before the hills become a theme of their own for him. In December 1889 he also paints the olive harvest: people picking olives under the trees, on clear, cold days in beautiful sunshine."
+      ],
       "fact": "The picture belongs to the Minneapolis Institute of Art and is made in November 1889.",
       "quote": {
         "text": "The olive trees, by contrast, have a strong character of their own, and I am wrestling to capture it. They are silver, sometimes bluer, sometimes tinged with green, bronze, turning white, against soil that is yellow, pink, purplish or orangey, down to a muted red ochre. But it is hard, very hard.",
@@ -2456,6 +2461,12 @@ window.EN = {
         "A man on a horse, an injured man being lifted onto the animal, the colours fierce and clear. Vincent tells Theo that he will also copy the Good Samaritan by Delacroix.",
         "As with the Pietà, what matters to him is not a faithful copy of the model, but a coloured interpretation of a scene he values."
       ],
+      "chapterText": [
+        "A man on a horse, an injured man being lifted onto the animal, the colours fierce and clear.",
+        "As with the Pietà, what matters to him is not a faithful copy of the model, but a coloured interpretation of a scene he values.",
+        "The model is a print after Delacroix. The picture is made in May 1890, shortly before Vincent leaves Saint-Rémy.",
+        "He works with heavy lines and wavy brushwork."
+      ],
       "fact": "The picture belongs to the Kröller-Müller Museum in Otterlo and is made in May 1890.",
       "quote": {
         "text": "I mean to copy Delacroix’s Good Samaritan too.",
@@ -2485,7 +2496,12 @@ window.EN = {
         "The sower strides over the field, the arm swinging out, behind him the sun. Vincent has had the motif with him for years – here once more after Millet, in strong yellow and violet.",
         "He writes that he puts the black and white of Delacroix or Millet before him and improvises the colour on it."
       ],
-      "fact": "The picture belongs to the Kröller-Müller Museum in Otterlo and is made in October or November 1889.",
+      "chapterText": [
+        "The sower strides over the field, the arm swinging out, behind him the sun. Vincent has had the motif with him for years – here once more after Millet, in strong yellow and violet.",
+        "In September 1889 Vincent writes from the asylum that he has no models at the moment; copying, he says, keeps him from losing sight of the figure.",
+        "Vincent knows Millet’s “Sower” from an etching by Lerat. According to the Kröller-Müller Museum, he goes further than Millet in colour; Millet painted mainly in earthy, sombre tones."
+      ],
+      "fact": "The picture belongs to the Kröller-Müller Museum in Otterlo and is made in January 1890.",
       "quote": {
         "text": "I set a black-and-white print of Delacroix or Millet, or one made after them, in front of me as my subject. Then I improvise colour over it – not entirely in my own manner, of course, but searching for memories of their paintings.",
         "cite": "Letter 805, Saint-Rémy-de-Provence, on or about 20 September 1889, to Theo, own translation from the French"
@@ -2530,6 +2546,11 @@ window.EN = {
       "text": [
         "Blossoming almond branches against a clear, light-blue sky: no ground, no horizon, only branches and blossoms. Vincent paints the picture for his brother’s newborn son.",
         "He writes to his sister that he has begun for the child a large sky-blue canvas on which flowering branches stand out. Later the picture hangs at Theo and Jo’s over the piano."
+      ],
+      "chapterText": [
+        "Blossoming almond branches against a clear, light-blue sky: no ground, no horizon, only branches and blossoms. Vincent paints the picture for his brother’s newborn son.",
+        "Later the picture hangs at Theo and Jo’s over the piano.",
+        "In May Vincent leaves the asylum. He travels by way of Paris, sees Theo, Jo and the child, and goes on to Auvers-sur-Oise."
       ],
       "fact": "The picture belongs to the Van Gogh Museum in Amsterdam. Vincent Willem, the son of Theo and Jo, is born on 31 January 1890.",
       "quote": {
@@ -2596,10 +2617,15 @@ window.EN = {
     },
     "marguerite": {
       "text": [
-        "Marguerite Gachet, the doctor’s daughter, sits in a white dress at the piano, the wall behind her green. Vincent paints the tall-format portrait with visible pleasure and calls it difficult.",
-        "He writes to Theo the colours exactly: the dress pink, the wall green with an orange point, the carpet red with a green point, the piano dark violet. Today the picture hangs in Basel."
+        "Marguerite Gachet, the doctor’s daughter, sits in a light-coloured dress at the piano, the wall behind her green. Vincent paints the tall-format portrait with visible pleasure and calls it difficult.",
+        "He writes to Theo the colours exactly: the dress pink, the wall green with an orange point, the carpet red with a green point, the piano dark violet. Today the picture hangs in Basel, and the dress looks almost white: according to Martin Bailey, author of “Van Gogh’s Finale”, Vincent’s particularly vulnerable reds have faded, and the pink dress has become a white with a bluish and purplish cast."
       ],
-      "fact": "The picture belongs to the Kunstmuseum Basel and is made in June 1890. Marguerite Gachet is then nineteen years old.",
+      "chapterText": [
+        "Marguerite Gachet, the doctor’s daughter, sits in a light-coloured dress at the piano, the wall behind her green. Vincent paints the tall-format portrait with visible pleasure and calls it difficult.",
+        "Today the picture hangs in Basel, and the dress looks almost white. Vincent’s reds are particularly vulnerable; according to Martin Bailey, author of “Van Gogh’s Finale”, the pink dress has faded to a white with a bluish and purplish cast.",
+        "On 20 May 1890 Vincent arrives in Auvers-sur-Oise; Doctor Paul Gachet, himself a painter in his free hours, is to look after him. Marguerite Gachet is 21 years old at the time; on 22 June the family celebrates her birthday and her brother’s, Vincent is invited to lunch, and the portrait is made that same week."
+      ],
+      "fact": "The picture belongs to the Kunstmuseum Basel and is made in June 1890. Marguerite Gachet is then 21 years old.",
       "quote": {
         "text": "Yesterday and the day before, I painted Mademoiselle Gachet’s portrait, which I hope you will see before long. Her dress is pink; the wall behind is green dotted with orange, the carpet red dotted with green, the piano a deep violet.",
         "cite": "Letter 893, Auvers-sur-Oise, 28 June 1890, to Theo, own translation from the French"
@@ -2627,6 +2653,10 @@ window.EN = {
       "text": [
         "Thatched cottages at Cordeville, deep in green and violet, the path light in front. Vincent paints the old roofs, of which he hopes that serious pictures might cover the costs of the stay.",
         "Shortly after the arrival he writes of a study of old thatched roofs, in front a flowering field and wheat, behind a hill."
+      ],
+      "chapterText": [
+        "Thatched cottages at Cordeville, deep in green and violet, the path light in front. Vincent paints the old roofs, of which he hopes that serious pictures might cover the costs of the stay.",
+        "On 20 May 1890 Vincent arrives in Auvers-sur-Oise, north of Paris. In 1905 it is shown in the Van Gogh retrospective at the Salon des Indépendants in Paris, and in the same year in Amsterdam. The picture belonged to the collection of Doctor Paul Gachet and later to his son; in 1954 it came to the state collections as a gift.",
       ],
       "fact": "The picture belongs to the Musée d'Orsay in Paris and is made in June 1890.",
       "quote": {
@@ -2778,6 +2808,11 @@ window.EN = {
         "A Zouave in a blue uniform with faded red-orange, the cap red, the gaze firm. Vincent has at last a model and begins more than one portrait of him.",
         "He describes the young man as a fellow with a small face, a bull neck and a tiger’s eye. The colour of the uniform is hard, he says – an ordinary blue, difficult to catch."
       ],
+      "chapterText": [
+        "A Zouave in a blue uniform with faded red-orange, the cap red, the gaze firm. Vincent has at last a model and begins more than one portrait of him.",
+        "The colour of the uniform is hard, he says – an ordinary blue, difficult to catch.",
+        "He sets the head against a door painted green and the orange bricks of a wall. The picture belongs to the Van Gogh Museum."
+      ],
       "fact": "The picture belongs to the Van Gogh Museum. It is the half-length figure of the Zouave, painted in June 1888; a seated version is made at the same time.",
       "quote": {
         "text": "At last I have a model – a Zouave – he is a fellow with a small face, a bull neck, a tiger's eye, and I began with a portrait and began another one again.",
@@ -2826,8 +2861,13 @@ window.EN = {
     },
     "milliet": {
       "text": [
-        "Paul-Eugène Milliet, second lieutenant of the Zouaves, in uniform, against a night sky with a crescent moon. Vincent gives him drawing lessons with the perspective frame.",
+        "Paul-Eugène Milliet, second lieutenant of the Zouaves, in uniform, against an emerald-green ground with a moon and star, the emblem of his regiment. Vincent gives him drawing lessons with the perspective frame.",
         "Milliet sits as a model and later helps to take pictures to Paris. Through the winter the portrait hangs in Vincent’s bedroom, beside the portrait of Boch."
+      ],
+      "chapterText": [
+        "Paul-Eugène Milliet, second lieutenant of the Zouaves, in uniform: the red kepi against an emerald-green ground, at upper right a moon and star, the emblem of his regiment.",
+        "Milliet sits as a model and later helps to take pictures to Paris. Through the winter the portrait hangs in Vincent’s bedroom, beside the portrait of Boch.",
+        "The picture belongs to the Kröller-Müller Museum and is made in late September 1888. Milliet shows zeal for learning and begins to make drawings himself. On 1 November 1888 he is due to leave for Guelma in Algeria."
       ],
       "fact": "The picture belongs to the Kröller-Müller Museum and is made in September 1888.",
       "quote": {
@@ -2864,6 +2904,11 @@ window.EN = {
       "text": [
         "The interior of the night café: blood-red walls, a green billiard table, four lemon-yellow lamps, a few guests sitting or sleeping in the corners. Vincent has painted there for three nights and slept by day.",
         "He wants to express the “terrible human passions” with red and green. The picture, he says, is one of the ugliest he has made – and yet he sets it beside the Potato Eaters."
+      ],
+      "chapterText": [
+        "The interior of the night café: blood-red walls, a green billiard table, four lemon-yellow lamps, a few guests sitting or sleeping in the corners. Vincent has painted there for three nights and slept by day.",
+        "The picture, he says, is one of the ugliest he has made – and yet he sets it beside the Potato Eaters.",
+        "In September he paints three night pictures: the café terrace under the stars, the interior of the night café, and the starry sky over the Rhône. The starry sky, as he writes to Theo, he paints at night itself, under a gas lamp."
       ],
       "fact": "The picture belongs to the Yale University Art Gallery in New Haven and is made in September 1888.",
       "quote": {
@@ -3058,6 +3103,11 @@ window.EN = {
         "Two tall cypresses fill the height of the canvas, dark green and flame-like, in front low scrub, behind hills and a light sky. Vincent struggles with this difficult bottle-green.",
         "The trees occupy him all summer. In the lines, he writes, they are beautiful like an Egyptian obelisk."
       ],
+      "chapterText": [
+        "Two tall cypresses fill the height of the canvas, dark green and flame-like, in front low scrub, behind hills and a light sky. Vincent struggles with this difficult bottle-green.",
+        "The trees occupy him all summer.",
+        "Two studies of the cypresses are made; he works up the foregrounds with impasto of lead white, which gives firmness to the ground. The picture belongs to the Metropolitan Museum of Art in New York and is made in June 1889."
+      ],
       "fact": "The picture belongs to the Metropolitan Museum of Art in New York and is made in June 1889.",
       "quote": {
         "text": "I keep thinking about the cypresses; I would like to make something of them like the sunflower canvases, because I am amazed that nobody has yet painted them the way I see them. Their lines and proportions are as beautiful as an Egyptian obelisk.",
@@ -3082,6 +3132,10 @@ window.EN = {
       "text": [
         "A golden wheat field, two cypresses, on the right olive-green bushes, behind violet hills and a sky full of white swirls. This is the typical summer picture from Saint-Rémy: field, tree and mountain together.",
         "At the beginning of July he writes to Theo of a canvas with cypresses, ears of wheat, poppies and a blue sky, which is like a brightly checked Scottish cloth."
+      ],
+      "chapterText": [
+        "A golden wheat field, two cypresses, on the right olive-green bushes, behind violet hills and a sky full of white swirls. This is the typical summer picture from Saint-Rémy: field, tree and mountain together.",
+        "As soon as Vincent is allowed into the open country at Saint-Rémy, he paints the wheat fields before the Alpilles and the cypresses. In the summer of 1889 he makes a drawing after this picture and sends the sheet to his brother Theo on 2 July."
       ],
       "fact": "The picture belongs to the Metropolitan Museum of Art in New York and is made in June 1889.",
       "quote": {
@@ -3612,6 +3666,11 @@ window.EN = {
       "text": [
         "Vincent as a painter, the palette in his hand, the canvas beside him, the gaze fixed on us. The picture is made at the beginning of 1888, still in Paris, and is a conscious closing chord.",
         "He wants to be less of a burden to Theo, and he wants to go south, “where there is still more colour and still more sun”. What he hopes to achieve, he writes to his sister quite simply: to paint a good portrait. Then he packs and travels to Arles."
+      ],
+      "chapterText": [
+        "Vincent as a painter, the palette in his hand, the canvas beside him, the gaze fixed on us. The picture is made at the beginning of 1888, still in Paris, and is a conscious closing chord.",
+        "He wants to be less of a burden to Theo, and he wants to go south. Then he packs and travels to Arles.",
+        "On the palette lie the complementary colour pairs red and green, yellow and violet, blue and orange – precisely the colours the picture is painted with, such as the blue of his smock beside the orange-red of his beard."
       ],
       "fact": "The picture belongs to the Van Gogh Museum and was made in the winter of 1887/88, still before the departure for Arles. It is Vincent’s self-portrait as a craftsman: palette, brush, work.",
       "quote": {

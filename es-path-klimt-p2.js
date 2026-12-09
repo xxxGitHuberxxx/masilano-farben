@@ -276,7 +276,7 @@
     "mapLabel": "Kunstschau",
     "intro": [
       "En 1905 el llamado grupo de Klimt abandona la Secesión. El 1 de junio de 1908 Klimt inaugura la Kunstschau en un edificio provisional erigido por Josef Hoffmann en el solar del actual Konzerthaus. En el discurso festivo dice que ningún ámbito de la vida humana es demasiado insignificante para ofrecer espacio a las aspiraciones artísticas.",
-      "En la sala diseñada para Klimt cuelga, entre otras obras, «El beso» de 1907 a 1908. El Estado austriaco compra el cuadro para la Moderne Galerie, el actual Belvedere. En los mismos años nacen densas piezas de jardín y de pradera."
+      "En la sala diseñada para Klimt cuelga, entre otras obras, «El beso» (hacia 1907–1909). El Estado austriaco compra el cuadro para la Moderne Galerie, el actual Belvedere. En los mismos años nacen densas piezas de jardín y de pradera."
     ]
   },
   "klimtstoclet": {
@@ -430,10 +430,10 @@
   },
   "kiss": {
     "text": [
-      "Una pareja se abraza al borde de un prado de flores, envuelta en ropajes dorados. El cuadro se llama «El beso», es cuadrado y nace entre 1907 y 1908.",
+      "Una pareja se abraza al borde de un prado de flores, envuelta en ropajes dorados. El cuadro se llama «El beso», es cuadrado y nace aproximadamente entre 1907 y 1909.",
       "Se muestra en 1908 en la Kunstschau de Viena. El Estado austriaco lo compra allí para la Moderne Galerie, el actual Belvedere."
     ],
-    "fact": "Óleo sobre lienzo con pan de oro, 1907–1908. Österreichische Galerie Belvedere, Viena.",
+    "fact": "Óleo sobre lienzo con pan de oro, hacia 1907–1909. Österreichische Galerie Belvedere, Viena.",
     "quote": {
       "text": "…que ningún ámbito de la vida humana es demasiado insignificante o escaso para ofrecer espacio a las aspiraciones artísticas.",
       "cite": "Discurso inaugural de la Kunstschau, Viena, 1 de junio de 1908"
@@ -441,10 +441,15 @@
   },
   "kissdetail": {
     "text": [
-      "El recorte muestra las cabezas de la pareja de «El beso»: los rostros juntos, el oro del ropaje a su alrededor. El cuadro entero nace entre 1907 y 1908.",
-      "El 1 de junio de 1908 Klimt inaugura la Kunstschau en Viena. En el discurso festivo dice que ningún ámbito de la vida humana es demasiado insignificante para ofrecer espacio a las aspiraciones artísticas. «El beso» se muestra allí y el Estado lo adquiere."
+      "El recorte muestra las cabezas de la pareja de «El beso»: los rostros juntos, el oro del ropaje a su alrededor. El cuadro entero nace aproximadamente entre 1907 y 1909.",
+      "El 1 de junio de 1908 Klimt inaugura la Kunstschau en Viena. En el discurso festivo dice que ningún ámbito de la vida humana es demasiado insignificante para ofrecer espacio a las aspiraciones artísticas. «El beso» se muestra allí todavía inacabado, y el Estado lo adquiere."
     ],
-    "fact": "Óleo sobre lienzo con pan de oro, detalle, 1907–1908. Österreichische Galerie Belvedere, Viena.",
+    "chapterText": [
+      "El recorte muestra las cabezas de la pareja de «El beso»: los rostros juntos, el oro del ropaje a su alrededor. Klimt empieza probablemente el cuadro entero en 1907.",
+      "El 1 de junio de 1908 Klimt inaugura la Kunstschau en Viena. «El beso» se muestra allí, todavía inacabado y con el título «Los amantes», y el Estado lo adquiere.",
+      "Klimt trabaja con pan de oro, plata y platino auténticos y con colores de óleo y resina sobre lienzo imprimado."
+    ],
+    "fact": "Óleo sobre lienzo con pan de oro, detalle, hacia 1907–1909. Österreichische Galerie Belvedere, Viena.",
     "quote": {
       "text": "…que ningún ámbito de la vida humana es demasiado insignificante o escaso para ofrecer espacio a las aspiraciones artísticas.",
       "cite": "Discurso inaugural de la Kunstschau, Viena, 1 de junio de 1908"
@@ -452,7 +457,7 @@
   },
   "kgarden": {
     "text": [
-      "Un jardín campesino aparece como una densa alfombra de amapolas, campanillas y follaje, casi sin horizonte. El cuadro nace hacia 1905 a 1907.",
+      "Un jardín campesino aparece como una densa alfombra de amapolas, campanillas y follaje, casi sin horizonte. El cuadro nace aproximadamente entre 1905 y 1907.",
       "Pertenece a los mismos años que las demás piezas de jardín y «El beso». Se encuentra en colección privada."
     ],
     "fact": "Óleo sobre lienzo, hacia 1905–1907. Colección privada."
@@ -466,7 +471,7 @@
   },
   "ksunflower": {
     "text": [
-      "Un solo girasol alto se alza en un lecho denso, la mirada cerca de la planta, el horizonte desaparecido. El cuadro nace hacia 1907 a 1908.",
+      "Un solo girasol alto se alza en un lecho denso, la mirada cerca de la planta, el horizonte desaparecido. El cuadro nace aproximadamente entre 1907 y 1908.",
       "Pertenece al Belvedere de Viena. Como en los cuadros de jardín de estos años, la planta se convierte en un patrón ornamental."
     ],
     "fact": "Óleo sobre lienzo, hacia 1907–1908. Österreichische Galerie Belvedere, Viena."
@@ -524,6 +529,10 @@
     "text": [
       "Una mujer con un gran sombrero y una boa de plumas mira de lado hacia fuera del cuadro, el rostro cercano y claro sobre un fondo oscuro. El retrato nace en 1909.",
       "Se encuentra en colección privada. En el mismo año Klimt viaja a España y escribe desde Toledo a Emilie Flöge: «¡También el Greco es magnífico!»"
+    ],
+    "chapterText": [
+      "Una mujer con un gran sombrero y una boa de plumas mira de lado hacia fuera del cuadro, el rostro cercano y claro sobre un fondo oscuro. El retrato nace en 1909.",
+      "Se encuentra en colección privada. En el mismo año Klimt viaja a España y escribe desde Toledo a Emilie Flöge."
     ],
     "fact": "Óleo sobre lienzo, 1909. Colección privada.",
     "quote": {
@@ -659,7 +668,7 @@
   },
   "mada": {
     "text": [
-      "La joven Mäda Primavesi se alza con un vestido claro, de patrón floral, las piernas ligeramente abiertas, la mirada firme. El retrato nace hacia 1912 a 1913.",
+      "La joven Mäda Primavesi se alza con un vestido claro, de patrón floral, las piernas ligeramente abiertas, la mirada firme. El retrato nace aproximadamente entre 1912 y 1913.",
       "Pertenece al Metropolitan Museum of Art de Nueva York. Mäda es la hija de Otto y Eugenia Primavesi, importantes comitentes de Klimt; la familia también lo recibe en Winkelsdorf."
     ],
     "fact": "Óleo sobre lienzo, hacia 1912–1913. Metropolitan Museum of Art, Nueva York."
@@ -673,7 +682,7 @@
   },
   "eugenia": {
     "text": [
-      "Eugenia Primavesi está sentada con un vestido de patrón luminoso, el fondo ornamental y colorido. El retrato nace hacia 1913 a 1914.",
+      "Eugenia Primavesi está sentada con un vestido de patrón luminoso, el fondo ornamental y colorido. El retrato nace aproximadamente entre 1913 y 1914.",
       "Pertenece al Museo Municipal de Arte de Toyota. Eugenia y Otto Primavesi se cuentan entre los importantes comitentes de Klimt en estos años."
     ],
     "fact": "Óleo sobre lienzo, hacia 1913–1914. Museo Municipal de Arte de Toyota."
@@ -694,7 +703,7 @@
   },
   "dancer": {
     "text": [
-      "Una bailarina se alza con un ropaje colorido, pintado con soltura, el fondo ornamental, la postura erguida. El cuadro nace hacia 1916 a 1917.",
+      "Una bailarina se alza con un ropaje colorido, pintado con soltura, el fondo ornamental, la postura erguida. El cuadro nace aproximadamente entre 1916 y 1917.",
       "Pertenece a la Neue Galerie de Nueva York. También aquí se mezclan el retrato figurativo y el patrón plano de los años tardíos."
     ],
     "fact": "Óleo sobre lienzo, hacia 1916–1917. Neue Galerie, Nueva York."
@@ -745,6 +754,11 @@
     "text": [
       "Una mujer con un vestido blanco está sentada vuelta hacia el espectador, gran parte de la superficie permanece abierta. El retrato de los años 1917 a 1918 queda inacabado.",
       "Cuelga en el Belvedere de Viena. El 30 de diciembre de 1917 Klimt escribe desde Winkelsdorf a Emilie Flöge y le desea un «año nuevo de lo más, más feliz – como los dos lo necesitamos con tanta urgencia»."
+    ],
+    "chapterText": [
+      "Una mujer con un vestido blanco está sentada vuelta hacia el espectador, gran parte de la superficie permanece abierta. El retrato de los años 1917 a 1918 queda inacabado.",
+      "Cuelga en el Belvedere de Viena. El 30 de diciembre de 1917 Klimt escribe desde Winkelsdorf a Emilie Flöge.",
+      "El 11 de enero de 1918 Klimt sufre un derrame cerebral; muere el 6 de febrero de 1918 en Viena."
     ],
     "fact": "Óleo sobre lienzo, hacia 1917–1918, inacabado. Österreichische Galerie Belvedere, Viena.",
     "quote": {

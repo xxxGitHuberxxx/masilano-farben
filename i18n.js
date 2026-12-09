@@ -1715,6 +1715,29 @@
     return out;
   }
 
+  // Runde 6: Jahreszeile (Feld year) in der App-Sprache. Uebersetzt werden nur vollstaendig erkannte Formen:
+  // Jahr, Bereich (1907–1909, 1879/1880, 1891–92), um/ab/vor/nach, Monat + Jahr, «X oder Y», «wahrscheinlich …», «…, unvollendet».
+  // Woerter wie in den App-Texten (en c./from wie in den Stationen, es/fr/it wie applyMonths). Alles andere bleibt unveraendert.
+  const YEAR_WORDS = {
+    en: { um: 'c.', ab: 'from', vor: 'before', nach: 'after', oder: 'or', wahrscheinlich: 'probably', unvollendet: 'unfinished' },
+    es: { um: 'hacia', ab: 'desde', vor: 'antes de', nach: 'después de', oder: 'o', wahrscheinlich: 'probablemente', unvollendet: 'inacabado' },
+    fr: { um: 'vers', ab: 'à partir de', vor: 'avant', nach: 'après', oder: 'ou', wahrscheinlich: 'probablement', unvollendet: 'inachevé' },
+    it: { um: 'circa', ab: 'dal', vor: 'prima del', nach: 'dopo il', oder: 'o', wahrscheinlich: 'probabilmente', unvollendet: 'incompiuto' }
+  };
+  const YEAR_CORE = '(?:(?:um|ab|vor|nach) )?\\d{3,4}(?:[–/]\\d{2,4})?';
+  const YEAR_MON = '(?:Januar|Februar|März|April|Mai|Juni|Juli|August|September|Oktober|November|Dezember) \\d{4}';
+  const YEAR_RE = new RegExp('^(wahrscheinlich )?((?:' + YEAR_CORE + '|' + YEAR_MON + ')(?: oder ' + YEAR_CORE + ')?)(, unvollendet)?$');
+  function yearLoc(y, to) {
+    to = to || lang;
+    const w = YEAR_WORDS[to];
+    if (y == null || !w) return y;
+    const m = String(y).match(YEAR_RE);
+    if (!m) return y;
+    let core = m[2].replace(/(^| )(um|ab|vor|nach|oder) /g, function (_, a, k) { return a + w[k] + ' '; });
+    if (new RegExp(YEAR_MON).test(m[2])) core = applyMonths(core, to);
+    return (m[1] ? w.wahrscheinlich + ' ' : '') + core + (m[3] ? ', ' + w.unvollendet : '');
+  }
+
   function whenEn(s) { return applyMonths(s, 'en'); }
   function whenLoc(s) { return applyMonths(s, lang); }
 
@@ -1896,7 +1919,9 @@
   }
 
   function locPathWork(w) {
-    const de = { text: asArr(w && w.text), fact: w && w.fact, quote: w && w.quote, fallback: false };
+    // Runde 2 Zitat-Dopplung: chapterText = gekuerzter Text nur fuer das Kapitelblatt (mit Zitat darunter);
+    // text bleibt der Originaltext (Album/Info-Ansicht, Tagesbild-Teaser). Ohne chapterText gilt text.
+    const de = { text: asArr(w && w.text), chapterText: asArr(w && (w.chapterText || w.text)), fact: w && w.fact, quote: w && w.quote, fallback: false };
     if (!w) return de;
     if (lang === 'de') return de;
     const P = contentPack();
@@ -1917,6 +1942,7 @@
     if (e.text || e.fact || e.quote) {
       return {
         text: asArr(e.text || en.text || w.text),
+        chapterText: asArr(e.chapterText || en.chapterText || w.chapterText || e.text || en.text || w.text),
         fact: e.fact || en.fact || w.fact,
         quote: quoteFrom(e, lang === 'en' ? citeEn(w.quote && w.quote.cite) : (e.quote && e.quote.cite) || citeLoc(w.quote && w.quote.cite)),
         fallback: false
@@ -1927,6 +1953,7 @@
       const qCite = citeEn(w.quote && w.quote.cite);
       return {
         text: asArr(en.text || w.text),
+        chapterText: asArr(en.chapterText || w.chapterText || en.text || w.text),
         fact: en.fact || w.fact,
         quote: quoteFrom(en, qCite),
         fallback: lang !== 'en' && enHas
@@ -2220,7 +2247,7 @@
     langs: LANGS,
     names: LANG_NAMES,
     get lang() { return lang; },
-    t, loc, locStation, locPathWork, locChapter, sourceLine, citeEn, citeLoc, whenEn, whenLoc,
+    t, loc, locStation, locPathWork, locChapter, sourceLine, citeEn, citeLoc, whenEn, whenLoc, yearLoc,
     applyStatic, hasKey, lookup, setLang, detect, dict, contentPack, closeLangMenus,
     ensurePathTexts, pathTextsReady, PATHTEXT_FILES, ensurePathPack, pathPackReady, pathPackFiles, loadScriptOnce,
     ensureLateWorks, ensureWorksFor, lateWorksPending

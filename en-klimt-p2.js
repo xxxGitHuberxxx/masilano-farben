@@ -265,7 +265,7 @@
     "mapLabel": "Kunstschau",
     "intro": [
       "In 1905 the so-called Klimt Group leaves the Secession. On 1 June 1908 Klimt opens the Kunstschau in a temporary building erected by Josef Hoffmann on the site of today’s Konzerthaus. In the ceremonial address he says that no area of human life is too insignificant to offer room for artistic endeavour.",
-      "In the room designed for Klimt there hangs, among other works, “The Kiss” of 1907 to 1908. The Austrian state buys the picture for the Moderne Galerie, today’s Belvedere. In the same years dense garden and meadow pictures appear."
+      "In the room designed for Klimt there hangs, among other works, “The Kiss” (about 1907–1909). The Austrian state buys the picture for the Moderne Galerie, today’s Belvedere. In the same years dense garden and meadow pictures appear."
     ]
   },
   "klimtstoclet": {
@@ -418,10 +418,15 @@
   },
   "kissdetail": {
     "text": [
-      "The detail shows the heads of the couple from “The Kiss”: the faces close together, the gold of the robe around them. The whole picture dates from 1907 to 1908.",
-      "On 1 June 1908 Klimt opens the Kunstschau in Vienna. In the ceremonial address he says that no area of human life is too insignificant to offer room for artistic endeavour. “The Kiss” is shown there and bought by the state."
+      "The detail shows the heads of the couple from “The Kiss”: the faces close together, the gold of the robe around them. The whole picture dates from about 1907 to 1909.",
+      "On 1 June 1908 Klimt opens the Kunstschau in Vienna. In the ceremonial address he says that no area of human life is too insignificant to offer room for artistic endeavour. “The Kiss” is shown there, still unfinished, and bought by the state."
     ],
-    "fact": "Oil on canvas with gold leaf, detail, 1907–1908. Österreichische Galerie Belvedere, Vienna.",
+    "chapterText": [
+      "The detail shows the heads of the couple from “The Kiss”: the faces close together, the gold of the robe around them. Klimt probably begins the whole picture in 1907.",
+      "On 1 June 1908 Klimt opens the Kunstschau in Vienna. “The Kiss” is shown there, still unfinished and under the title “Lovers”, and bought by the state.",
+      "Klimt works with real gold leaf, silver and platinum and with oil-resin paints on primed canvas."
+    ],
+    "fact": "Oil on canvas with gold leaf, detail, about 1907–1909. Österreichische Galerie Belvedere, Vienna.",
     "quote": {
       "text": "…that no area of human life is too insignificant or slight to offer room for artistic endeavour.",
       "cite": "Address at the opening of the Kunstschau, Vienna, 1 June 1908"
@@ -494,6 +499,10 @@
     "text": [
       "A woman with a large hat and a feather boa looks sideways out of the picture, the face close and bright against a dark ground. The portrait dates from 1909.",
       "It is in a private collection. In the same year Klimt travels to Spain and writes to Emilie Flöge from Toledo: “Greco too is magnificent!”"
+    ],
+    "chapterText": [
+      "A woman with a large hat and a feather boa looks sideways out of the picture, the face close and bright against a dark ground. The portrait dates from 1909.",
+      "It is in a private collection. In the same year Klimt travels to Spain and writes to Emilie Flöge from Toledo."
     ],
     "fact": "Oil on canvas, 1909. Private collection.",
     "quote": {
@@ -716,6 +725,11 @@
       "A woman in a white dress sits turned toward the viewer, large parts of the surface remaining open. The portrait from the years 1917 to 1918 remains unfinished.",
       "It hangs in the Belvedere in Vienna. On 30 December 1917 Klimt writes to Emilie Flöge from Winkelsdorf and wishes her a “most, most happy New Year – as we both so urgently need it”."
     ],
+    "chapterText": [
+      "A woman in a white dress sits turned toward the viewer, large parts of the surface remaining open. The portrait from the years 1917 to 1918 remains unfinished.",
+      "It hangs in the Belvedere in Vienna. On 30 December 1917 Klimt writes to Emilie Flöge from Winkelsdorf.",
+      "On 11 January 1918 Klimt suffers a stroke; he dies on 6 February 1918 in Vienna."
+    ],
     "fact": "Oil on canvas, about 1917–1918, unfinished. Österreichische Galerie Belvedere, Vienna.",
     "quote": {
       "text": "…a greeting from the innermost heart, and [I] wish you a most, most happy New Year – as we both so urgently need it.",
@@ -724,10 +738,10 @@
   },
   "kiss": {
     "text": [
-      "A couple embrace at the edge of a flower meadow, wrapped in golden robes. The picture is called “The Kiss”, it is square, and it dates from 1907 to 1908.",
+      "A couple embrace at the edge of a flower meadow, wrapped in golden robes. The picture is called “The Kiss”, it is square, and it dates from about 1907 to 1909.",
       "It is shown in 1908 at the Vienna Kunstschau. The Austrian state buys it there for the Moderne Galerie, today’s Belvedere."
     ],
-    "fact": "Oil on canvas with gold leaf, 1907–1908. Österreichische Galerie Belvedere, Vienna.",
+    "fact": "Oil on canvas with gold leaf, about 1907–1909. Österreichische Galerie Belvedere, Vienna.",
     "quote": {
       "text": "…that no area of human life is too insignificant or slight to offer room for artistic endeavour.",
       "cite": "Address at the opening of the Kunstschau, Vienna, 1 June 1908"

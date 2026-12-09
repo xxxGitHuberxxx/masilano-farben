@@ -512,7 +512,7 @@ window.PATH_WORKS = (window.PATH_WORKS || []).concat([
  { id:'firststeps', title:'Erste Schritte, nach Millet', artist:'Vincent van Gogh', year:'1890',
    museum:'Metropolitan Museum of Art, New York',
    source:'Wikimedia Commons: «Vincent van Gogh - First Steps, after Millet.jpg», gemeinfrei (Public Domain)' },
- { id:'sowermillet', title:'Der Sämann, nach Millet', artist:'Vincent van Gogh', year:'1889',
+ { id:'sowermillet', title:'Der Sämann, nach Millet', artist:'Vincent van Gogh', year:'1890',
    museum:'Kröller-Müller Museum, Otterlo',
    source:'Wikimedia Commons: «Van Gogh - Der Sämann (nach Millet).jpeg», gemeinfrei (Public Domain)' },
  { id:'lazarus', title:'Die Auferweckung des Lazarus, nach Rembrandt', artist:'Vincent van Gogh', year:'1890',
@@ -1319,6 +1319,11 @@ window.PATHS = (window.PATHS || []).concat([
          'Vincent als Maler, die Palette in der Hand, die Leinwand neben ihm, der Blick fest auf uns. Das Bild entsteht Anfang 1888, noch in Paris, und ist ein bewusster Schlussakkord.',
          'Er will Theo weniger zur Last fallen, und er will in den Süden, «wo noch mehr Farbe ist und noch mehr Sonne». Was er zu erreichen hofft, schreibt er der Schwester ganz einfach: ein gutes Bildnis zu malen. Dann packt er und fährt nach Arles.'
        ],
+       chapterText: [
+         'Vincent als Maler, die Palette in der Hand, die Leinwand neben ihm, der Blick fest auf uns. Das Bild entsteht Anfang 1888, noch in Paris, und ist ein bewusster Schlussakkord.',
+         'Er will Theo weniger zur Last fallen, und er will in den Süden. Dann packt er und fährt nach Arles.',
+         'Auf der Palette liegen die Komplementärfarben Rot und Grün, Gelb und Violett, Blau und Orange – genau die Farben, mit denen das Bild gemalt ist, etwa das Blau des Kittels neben dem Orangerot des Bartes.'
+       ],
        quote: { text:'Wenn ich Theo nicht hätte, wäre es mir nicht möglich, mit meiner Arbeit zu meinem Recht zu kommen; aber da ich ihn zum Freund habe, glaube ich, dass ich noch vorankommen und es durchhalten kann. Mein Plan ist, sobald ich kann, eine Zeit in den Süden zu gehen, wo noch mehr Farbe ist und noch mehr Sonne. Was ich zu erreichen hoffe, ist, ein gutes Bildnis zu malen.', cite:'Brief 574, Paris, Ende Oktober 1887, an Willemien (Wil)' },
        fact: 'Das Bild gehört dem Van Gogh Museum und entstand im Winter 1887/88, noch vor der Abreise nach Arles. Es ist Vincents Selbstbildnis als Handwerker: Palette, Pinsel, Arbeit.' }
     ]
@@ -1564,6 +1569,11 @@ window.PATHS = (window.PATHS || []).concat([
           'Ein Zuave in blauer Uniform mit verblasstem Rotorange, die Mütze rot, der Blick fest. Vincent hat endlich ein Modell und beginnt mehr als ein Bildnis von ihm.',
           'Er beschreibt den jungen Mann als Burschen mit kleinem Gesicht, Stiernacken und Tigerauge. Die Farbe der Uniform ist hart, sagt er – ein gewöhnliches, schwer zu treffendes Blau.'
         ],
+        chapterText: [
+          'Ein Zuave in blauer Uniform mit verblasstem Rotorange, die Mütze rot, der Blick fest. Vincent hat endlich ein Modell und beginnt mehr als ein Bildnis von ihm.',
+          'Die Farbe der Uniform ist hart, sagt er – ein gewöhnliches, schwer zu treffendes Blau.',
+          'Den Kopf setzt er vor eine grün gestrichene Tür und die orangefarbenen Ziegel einer Mauer. Das Bild gehört dem Van Gogh Museum.'
+        ],
         quote: { text:'Endlich habe ich ein Modell – einen Zuaven – es ist ein Bursche mit kleinem Gesicht, Stiernacken und Tigerauge, und ich habe mit einem Bildnis begonnen und noch eines angefangen.', cite:'Brief 629, Arles, 21. Juni 1888, an Theo' },
         fact: 'Das Bild gehört dem Van Gogh Museum. Es ist die halbe Figur des Zuaven, gemalt im Juni 1888; eine sitzende Fassung entsteht zur selben Zeit.' },
       { pid:'mousme',
@@ -1595,8 +1605,13 @@ window.PATHS = (window.PATHS || []).concat([
         fact: 'Das Bild hängt im Musée d’Orsay in Paris und entsteht im September 1888.' },
       { pid:'milliet',
         text: [
-          'Paul-Eugène Milliet, Unterleutnant der Zuaven, in Uniform, vor einem Nachthimmel mit Sichelmond. Vincent gibt ihm Zeichenunterricht mit dem Perspektivrahmen.',
+          'Paul-Eugène Milliet, Unterleutnant der Zuaven, in Uniform, vor smaragdgrünem Grund mit Mond und Stern, dem Zeichen seines Regiments. Vincent gibt ihm Zeichenunterricht mit dem Perspektivrahmen.',
           'Milliet sitzt Modell und hilft später, Bilder nach Paris zu bringen. Das Bildnis hängt den Winter über in Vincents Schlafzimmer, neben dem Porträt von Boch.'
+        ],
+        chapterText: [
+          'Paul-Eugène Milliet, Unterleutnant der Zuaven, in Uniform: das rote Käppi vor smaragdgrünem Grund, oben rechts Mond und Stern, das Zeichen seines Regiments.',
+          'Milliet sitzt Modell und hilft später, Bilder nach Paris zu bringen. Das Bildnis hängt den Winter über in Vincents Schlafzimmer, neben dem Porträt von Boch.',
+          'Das Bild gehört dem Kröller-Müller Museum und entsteht Ende September 1888. Milliet zeigt Eifer beim Lernen und beginnt selbst zu zeichnen. Am 1. November 1888 soll er nach Guelma in Algerien aufbrechen.'
         ],
         quote: { text:'Ich kenne hier einen Unterleutnant der Zuaven namens Milliet. Ich gebe ihm Zeichenunterricht – mit meinem Perspektivrahmen.', cite:'Brief 628, Arles, um den 19. Juni 1888, an Emile Bernard' },
         fact: 'Das Bild gehört dem Kröller-Müller Museum und entsteht im September 1888.' },
@@ -1633,6 +1648,11 @@ window.PATHS = (window.PATHS || []).concat([
         text: [
           'Das Innere des Nachtcafés: blutrote Wände, ein grünes Billard, vier zitronengelbe Lampen, ein paar Gäste, die in den Ecken sitzen oder schlafen. Vincent hat drei Nächte dort gemalt und tagsüber geschlafen.',
           'Er will mit Rot und Grün die «schrecklichen menschlichen Leidenschaften» ausdrücken. Das Bild, sagt er, sei eines der hässlichsten, die er gemacht habe – und doch hält er es neben die Kartoffelesser.'
+        ],
+        chapterText: [
+          'Das Innere des Nachtcafés: blutrote Wände, ein grünes Billard, vier zitronengelbe Lampen, ein paar Gäste, die in den Ecken sitzen oder schlafen. Vincent hat drei Nächte dort gemalt und tagsüber geschlafen.',
+          'Das Bild, sagt er, sei eines der hässlichsten, die er gemacht habe – und doch hält er es neben die Kartoffelesser.',
+          'Im September malt er drei Nachtbilder: die Caféterrasse unter den Sternen, das Innere des Nachtcafés und den Sternenhimmel über der Rhône. Den Sternenhimmel malt er, wie er Theo schreibt, in der Nacht selbst, unter einer Gaslaterne.'
         ],
         quote: { text:'Oft scheint mir, dass die Nacht viel lebendiger und reicher gefärbt ist als der Tag. Ich habe versucht, mit dem Rot und dem Grün die schrecklichen menschlichen Leidenschaften auszudrücken. Der Saal ist blutrot und dumpfgelb, in der Mitte ein grünes Billard, vier zitronengelbe Lampen mit orangefarbenem und grünem Strahlenkranz.', cite:'Brief 676, Arles, 8. September 1888, an Theo' },
         fact: 'Das Bild gehört der Yale University Art Gallery in New Haven und entsteht im September 1888.' },
@@ -1823,6 +1843,11 @@ window.PATHS = (window.PATHS || []).concat([
           'Zwei hohe Zypressen füllen die Höhe der Leinwand, dunkelgrün und flammenartig, davor niedriges Gestrüpp, dahinter Hügel und ein heller Himmel. Vincent ringt um dieses schwierige Flaschengrün.',
           'Die Bäume beschäftigen ihn den ganzen Sommer. In den Linien, schreibt er, seien sie schön wie ein ägyptischer Obelisk.'
         ],
+        chapterText: [
+          'Zwei hohe Zypressen füllen die Höhe der Leinwand, dunkelgrün und flammenartig, davor niedriges Gestrüpp, dahinter Hügel und ein heller Himmel. Vincent ringt um dieses schwierige Flaschengrün.',
+          'Die Bäume beschäftigen ihn den ganzen Sommer.',
+          'Von den Zypressen entstehen zwei Studien; die Vordergründe arbeitet er mit pastosem Bleiweiss aus, das dem Boden Festigkeit gibt. Das Bild gehört dem Metropolitan Museum of Art in New York und entsteht im Juni 1889.'
+        ],
         quote: { text:'Die Zypressen lassen mich nicht los, ich möchte etwas aus ihnen machen wie die Sonnenblumenbilder, weil es mich wundert, dass man sie noch nicht so gemacht hat, wie ich sie sehe. In den Linien und Verhältnissen sind sie schön wie ein ägyptischer Obelisk.', cite:'Brief 783, Saint-Rémy-de-Provence, 25. Juni 1889, an Theo' },
         fact: 'Das Bild gehört dem Metropolitan Museum of Art in New York und entsteht im Juni 1889.' },
       { pid:'greenwheat',
@@ -1841,6 +1866,10 @@ window.PATHS = (window.PATHS || []).concat([
         text: [
           'Goldenes Weizenfeld, zwei Zypressen, rechts olivgrüne Büsche, hinten violette Hügel und ein Himmel voll weisser Wirbel. Das ist das typische Sommerbild aus Saint-Rémy: Feld, Baum und Berg zusammen.',
           'Anfang Juli schreibt er Theo von einer Leinwand mit Zypressen, Weizenähren, Mohn und blauem Himmel, die wie ein bunt karierter schottischer Stoff sei.'
+        ],
+        chapterText: [
+          'Goldenes Weizenfeld, zwei Zypressen, rechts olivgrüne Büsche, hinten violette Hügel und ein Himmel voll weisser Wirbel. Das ist das typische Sommerbild aus Saint-Rémy: Feld, Baum und Berg zusammen.',
+          'Sobald Vincent in Saint-Rémy ins offene Land darf, malt er die Weizenfelder vor den Alpilles und die Zypressen. Im Sommer 1889 zeichnet er dieses Bild nach und schickt das Blatt am 2. Juli an seinen Bruder Theo.'
         ],
         quote: { text:'Ich habe eine Leinwand mit Zypressen, ein paar Weizenähren, Mohnblumen, einem blauen Himmel, die wie ein bunt karierter schottischer Stoff ist.', cite:'Brief 784, Saint-Rémy-de-Provence, 2. Juli 1889, an Theo' },
         fact: 'Das Bild gehört dem Metropolitan Museum of Art in New York und entsteht im Juni 1889.' },
@@ -1892,6 +1921,11 @@ window.PATHS = (window.PATHS || []).concat([
         text: [
           'Eine grosse gelbe Sonne steht über den Oliven, der Himmel fast orange, der Boden in gebrochenem Ocker. Hier ist das Silber der Blätter in ein warmes Licht getaucht.',
           'Vincent schreibt, es ziehe ihn, mitten in Gold oder Silber zu arbeiten – aber es sei sehr schwierig, sehr schwierig.'
+        ],
+        chapterText: [
+          'Eine grosse gelbe Sonne steht über den Oliven, der Himmel fast orange, der Boden in gebrochenem Ocker. Hier ist das Silber der Blätter in ein warmes Licht getaucht.',
+          'Vincent schreibt, es ziehe ihn, mitten in Gold oder Silber zu arbeiten.',
+          'Die Olivenhaine vor den Hügeln werden für ihn ein eigenes Thema. Im Dezember 1889 malt er auch die Olivenernte: Menschen, die unter den Bäumen Oliven pflücken, an klaren, kalten Tagen im schönen Sonnenschein.'
         ],
         quote: { text:'Die Olivenbäume dagegen sind sehr eigen, und ich kämpfe darum, das zu treffen. Es ist Silber, bald bläulicher, bald grünlicher, bronzen, weisslich auf gelbem, rosa, violettem oder orangefarbenem Boden bis hin zu stumpfem rotem Ocker. Aber sehr schwierig, sehr schwierig.', cite:'Brief 806, Saint-Rémy-de-Provence, 28. September 1889, an Theo' },
         fact: 'Das Bild gehört dem Minneapolis Institute of Art und entsteht im November 1889.' },
@@ -1966,6 +2000,12 @@ window.PATHS = (window.PATHS || []).concat([
           'Ein Mann auf einem Pferd, ein Verletzter wird auf das Tier gehoben, die Farben heftig und klar. Vincent kündigt Theo an, er werde auch den barmherzigen Samariter von Delacroix kopieren.',
           'Wie bei der Pietà geht es ihm nicht um eine getreue Kopie der Vorlage, sondern um eine farbige Auslegung einer Szene, die er schätzt.'
         ],
+        chapterText: [
+          'Ein Mann auf einem Pferd, ein Verletzter wird auf das Tier gehoben, die Farben heftig und klar.',
+          'Wie bei der Pietà geht es ihm nicht um eine getreue Kopie der Vorlage, sondern um eine farbige Auslegung einer Szene, die er schätzt.',
+          'Die Vorlage ist ein Druck nach Delacroix. Das Bild entsteht im Mai 1890, kurz bevor Vincent Saint-Rémy verlässt.',
+          'Er arbeitet mit kräftigen Linien und welligem Pinselstrich.'
+        ],
         quote: { text:'Ich werde auch den barmherzigen Samariter von Delacroix kopieren.', cite:'Brief 805, Saint-Rémy-de-Provence, um den 20. September 1889, an Theo' },
         fact: 'Das Bild gehört dem Kröller-Müller Museum in Otterlo und entsteht im Mai 1890.' },
       { pid:'noonrest',
@@ -1986,8 +2026,13 @@ window.PATHS = (window.PATHS || []).concat([
           'Der Sämann schreitet über das Feld, der Arm ausholend, hinter ihm die Sonne. Vincent hat das Motiv seit Jahren bei sich – hier noch einmal nach Millet, in kräftigem Gelb und Violett.',
           'Er schreibt, er lege das Schwarz-Weiss von Delacroix oder Millet vor sich und improvisiere die Farbe darüber.'
         ],
+        chapterText: [
+          'Der Sämann schreitet über das Feld, der Arm ausholend, hinter ihm die Sonne. Vincent hat das Motiv seit Jahren bei sich – hier noch einmal nach Millet, in kräftigem Gelb und Violett.',
+          'Im September 1889 schreibt Vincent aus der Anstalt, dass er im Moment keine Modelle hat; beim Kopieren, sagt er, verliert er die Figur nicht aus den Augen.',
+          'Millets «Sämann» kennt Vincent aus einer Radierung von Lerat. Nach Angaben des Kröller-Müller Museums geht er in der Farbe weiter als Millet, der vor allem in erdigen, dunklen Tönen malte.'
+        ],
         quote: { text:'Ich lege das Schwarz-Weiss von Delacroix oder Millet oder nach ihnen als Motiv vor mich. Und dann improvisiere ich die Farbe darüber, natürlich nicht ganz als ich selbst, sondern indem ich Erinnerungen an ihre Bilder suche.', cite:'Brief 805, Saint-Rémy-de-Provence, um den 20. September 1889, an Theo' },
-        fact: 'Das Bild gehört dem Kröller-Müller Museum in Otterlo und entsteht im Oktober oder November 1889.' },
+        fact: 'Das Bild gehört dem Kröller-Müller Museum in Otterlo und entsteht im Januar 1890.' },
       { pid:'lazarus',
         text: [
           'Lazarus richtet sich aus dem Grab auf, in einem steilen Felsen, zwei Frauen zu den Seiten. Die Vorlage ist eine Radierung von Rembrandt, die Farben sind Vincents eigene: Gelb, Blau, ein grelles Weiss.',
@@ -2044,6 +2089,11 @@ window.PATHS = (window.PATHS || []).concat([
         text: [
           'Blühende Mandelzweige vor einem klaren, hellblauen Himmel: kein Boden, kein Horizont, nur Zweige und Blüten. Vincent malt das Bild für den neugeborenen Sohn seines Bruders.',
           'An die Schwester schreibt er, er habe für das Kind eine grosse himmelblaue Leinwand begonnen, auf der sich blühende Zweige abheben. Später hängt das Bild bei Theo und Jo über dem Klavier.'
+        ],
+        chapterText: [
+          'Blühende Mandelzweige vor einem klaren, hellblauen Himmel: kein Boden, kein Horizont, nur Zweige und Blüten. Vincent malt das Bild für den neugeborenen Sohn seines Bruders.',
+          'Später hängt das Bild bei Theo und Jo über dem Klavier.',
+          'Im Mai verlässt Vincent die Anstalt. Er fährt über Paris, sieht Theo, Jo und das Kind und reist weiter nach Auvers-sur-Oise.'
         ],
         quote: { text:'Aber schliesslich ist das Kind da – und wie ich es seiner Grossmutter schreibe, habe ich dieser Tage für ihn zu malen begonnen: eine grosse himmelblaue Leinwand, auf der sich blühende Zweige abheben.', cite:'Brief 856, Saint-Rémy-de-Provence, 19. Februar 1890, an Willemien (Wil)' },
         fact: 'Das Bild gehört dem Van Gogh Museum in Amsterdam. Vincent Willem, der Sohn von Theo und Jo, kommt am 31. Januar 1890 zur Welt.' },
@@ -2105,11 +2155,16 @@ window.PATHS = (window.PATHS || []).concat([
         fact: 'Das Bild gehört dem Musée d\'Orsay in Paris und entsteht im Juni 1890.' },
       { pid:'marguerite',
         text: [
-          'Marguerite Gachet, die Tochter des Arztes, sitzt im weissen Kleid am Klavier, die Wand hinter ihr grün. Vincent malt das hochformatige Bildnis mit sichtbarer Freude und nennt es schwierig.',
-          'Er schreibt Theo genau die Farben: das Kleid rosa, die Wand grün mit einem orangen Punkt, der Teppich rot mit einem grünen Punkt, das Klavier dunkelviolett. Heute hängt das Bild in Basel.'
+          'Marguerite Gachet, die Tochter des Arztes, sitzt im hellen Kleid am Klavier, die Wand hinter ihr grün. Vincent malt das hochformatige Bildnis mit sichtbarer Freude und nennt es schwierig.',
+          'Er schreibt Theo genau die Farben: das Kleid rosa, die Wand grün mit einem orangen Punkt, der Teppich rot mit einem grünen Punkt, das Klavier dunkelviolett. Heute hängt das Bild in Basel, und das Kleid wirkt fast weiss: Nach Martin Bailey, dem Autor von «Van Gogh’s Finale», sind Vincents besonders empfindliche Rottöne verblasst, und aus dem rosa Kleid ist ein Weiss mit bläulichem und violettem Stich geworden.'
+        ],
+        chapterText: [
+          'Marguerite Gachet, die Tochter des Arztes, sitzt im hellen Kleid am Klavier, die Wand hinter ihr grün. Vincent malt das hochformatige Bildnis mit sichtbarer Freude und nennt es schwierig.',
+          'Heute hängt das Bild in Basel, und das Kleid wirkt fast weiss. Vincents rote Farben sind besonders empfindlich; nach Martin Bailey, dem Autor von «Van Gogh’s Finale», ist das rosa Kleid zu einem Weiss mit bläulichem und violettem Stich verblasst.',
+          'Am 20. Mai 1890 trifft Vincent in Auvers-sur-Oise ein; Doktor Paul Gachet, selbst in seinen freien Stunden Maler, soll auf ihn achten. Marguerite Gachet ist damals 21 Jahre alt; am 22. Juni feiert die Familie ihren Geburtstag und den ihres Bruders, Vincent ist zum Mittagessen eingeladen, und noch in derselben Woche entsteht das Bildnis.'
         ],
         quote: { text:'Gestern und vorgestern habe ich das Bildnis der Fräulein Gachet gemalt, das du hoffentlich bald sehen wirst. Das Kleid ist rosa, die Wand im Grund grün mit einem orangen Punkt, der Teppich rot mit einem grünen Punkt, das Klavier dunkelviolett.', cite:'Brief 893, Auvers-sur-Oise, 28. Juni 1890, an Theo' },
-        fact: 'Das Bild gehört dem Kunstmuseum Basel und entsteht im Juni 1890. Marguerite Gachet ist damals neunzehn Jahre alt.' },
+        fact: 'Das Bild gehört dem Kunstmuseum Basel und entsteht im Juni 1890. Marguerite Gachet ist damals 21 Jahre alt.' },
       { pid:'chaponval',
         text: [
           'Strohdachhäuser aus Sandstein in Chaponval, einem Weiler bei Auvers, unter einem bewegten Himmel. Vincent hatte gleich nach der Ankunft die alten Chaumes gelobt, die selten werden.',
@@ -2127,6 +2182,10 @@ window.PATHS = (window.PATHS || []).concat([
         text: [
           'Strohdachhäuser in Cordeville, tief in Grün und Violett, der Weg vorn hell. Vincent malt die alten Dächer, von denen er hofft, dass ernsthafte Bilder davon die Kosten des Aufenthalts einbringen könnten.',
           'Kurz nach der Ankunft schreibt er von einer Studie alter Strohdächer, vorn ein blühendes Feld und Weizen, hinten ein Hügel.'
+        ],
+        chapterText: [
+          'Strohdachhäuser in Cordeville, tief in Grün und Violett, der Weg vorn hell. Vincent malt die alten Dächer, von denen er hofft, dass ernsthafte Bilder davon die Kosten des Aufenthalts einbringen könnten.',
+          'Am 20. Mai 1890 trifft Vincent in Auvers-sur-Oise ein, nördlich von Paris. 1905 wird es in der Van-Gogh-Retrospektive im Salon des Indépendants in Paris gezeigt und im selben Jahr in Amsterdam. Das Bild gehörte zur Sammlung von Doktor Paul Gachet und danach seinem Sohn; 1954 kam es als Schenkung in die staatlichen Sammlungen.',
         ],
         quote: { text:'Jetzt habe ich eine Studie von alten Strohdächern, im Vordergrund ein blühendes Erbsenfeld und Weizen, als Grund ein Hügel.', cite:'Brief 874, Auvers-sur-Oise, um den 21. Mai 1890, an Theo und Jo' },
         fact: 'Das Bild gehört dem Musée d\'Orsay in Paris und entsteht im Juni 1890.' }
