@@ -2543,3 +2543,8 @@ body.calm #album .albcard,body.calm .aslot.done{min-height:52px}
 
 /* v10.42r: shop preview hidden (SHOP_PREVIEW=false in app.js) */
 .no-shop #avShop, .no-shop #cShop, .no-shop #dShop, .no-shop #sShop, .no-shop .shop-mini, .no-shop .shop-entry, .no-shop #shopSheet { display: none !important; }
+
+/* Systemleisten 1051 (optional): seitliche Safe-Areas fuer Querformat; heute in der TWA wirkungslos (Insets = 0) */
+.apphead{padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.topbar{padding-left:max(8px,env(safe-area-inset-left,0px));padding-right:max(8px,env(safe-area-inset-right,0px))}
+.tabbar,.palwrap{padding-left:env(safe-area-inset-left,0px);padding-right:env(safe-area-inset-right,0px)}
