@@ -10,7 +10,18 @@ const knownIds = new Set(P.map(p => p.id).concat((window.STORY_WORKS || []).map(
 const ALL = P.concat((window.STORY_WORKS || []).filter(w => !P.some(p => p.id === w.id)))
   .concat((window.PATH_WORKS || []).filter(w => !knownIds.has(w.id)));
 const ALL_BASE = ALL.length - (window.PATH_WORKS || []).filter(w => !knownIds.has(w.id)).length;
-const byId = id => ALL.find(p => p.id === id);
+// v1050 (UX-Runde 7): byId ueber eine Map statt ALL.find (vorher linear bei ~3000 Werken, sehr oft aufgerufen).
+// Gleiches Ergebnis wie ALL.find: das erste Werk mit dieser id. Neuaufbau, sobald sich ALL veraendert.
+let byIdMap = null, byIdLen = -1;
+function byIdIndex(){
+  if (!byIdMap || byIdLen !== ALL.length) {
+    byIdMap = new Map();
+    for (let i = 0; i < ALL.length; i++) { const p = ALL[i]; if (p && !byIdMap.has(p.id)) byIdMap.set(p.id, p); }
+    byIdLen = ALL.length;
+  }
+  return byIdMap;
+}
+const byId = id => byIdIndex().get(id);
 // v10.43b: path works may arrive in chunks before the late file; restore the index order once it is known.
 let workOrderApplied = false;
 function applyWorkOrder(){
@@ -23,7 +34,7 @@ function applyWorkOrder(){
     const pa = pos.has(a[0].id) ? pos.get(a[0].id) : Infinity, pb = pos.has(b[0].id) ? pos.get(b[0].id) : Infinity;
     return pa === pb ? a[1] - b[1] : pa - pb;
   }).map(x => x[0]);
-  if (sorted.some((w, i) => w !== tail[i])) { ALL.length = ALL_BASE; sorted.forEach(w => ALL.push(w)); }
+  if (sorted.some((w, i) => w !== tail[i])) { ALL.length = ALL_BASE; sorted.forEach(w => ALL.push(w)); byIdMap = null; catMemoClear(); }
 }
 /* v10.42r unlock: null unless MASILANO_UNLOCK_CONFIG.enabled (default off = everything as before). */
 const UL = () => (window.MASILANO_UNLOCK && window.MASILANO_UNLOCK.enabled()) ? window.MASILANO_UNLOCK : null;
@@ -39,9 +50,11 @@ function ingestPathData(){
     seen.forEach(p => PATHS.push(p));
     window.PATHS = PATHS;
   }
+  const idx = byIdIndex();
+  catMemoClear();
   (window.PATH_WORKS || []).forEach(w => {
     if (!w || !w.id) return;
-    const existing = ALL.find(p => p.id === w.id);
+    const existing = idx.get(w.id);
     if (existing) {
       if (w.source && !existing.source) existing.source = w.source;
       if (w.title && !existing.title) existing.title = w.title;
@@ -52,6 +65,7 @@ function ingestPathData(){
     }
     knownIds.add(w.id);
     ALL.push(w);
+    if (byIdMap === idx && byIdLen === ALL.length - 1) { idx.set(w.id, w); byIdLen = ALL.length; }
   });
   applyWorkOrder();
 }
@@ -112,7 +126,7 @@ function loadTitles(){
     return Promise.resolve(window.MASILANO_TITLES);
   }
   if (titlesLoading) return titlesLoading;
-  const src = 'titles.js?v=1049';
+  const src = 'titles.js?v=1050';
   const boot = (I && I.loadScriptOnce) ? I.loadScriptOnce(src) : new Promise((res, rej) => {
     const s = document.createElement('script');
     s.src = src; s.onload = res; s.onerror = rej; document.head.appendChild(s);
@@ -124,7 +138,7 @@ function loadTitles(){
   return titlesLoading;
 }
 function assetPin(src){
-  return src.indexOf('?') >= 0 ? src : src + '?v=1049';
+  return src.indexOf('?') >= 0 ? src : src + '?v=1050';
 }
 function loadOnce(src){
   const url = assetPin(src);
@@ -145,7 +159,7 @@ function ensureLb(){
   lbLoading = loadOnce('nameparts.js').then(() => loadOnce('rankings.js')).then(() => {
     initRankings();
     return window.MASILANO_LB;
-  });
+  }, err => { lbLoading = null; throw err; });
   return lbLoading;
 }
 function ensureFaces(){
@@ -157,7 +171,7 @@ function ensureFaces(){
   facesLoading = loadOnce('zifferblaetter.js').then(() => {
     initFaces();
     return window.MASILANO_FACES;
-  });
+  }, err => { facesLoading = null; throw err; });
   return facesLoading;
 }
 function ensureMusic(){
@@ -352,22 +366,40 @@ function foldCat(s){
 function hayForCat(p){
   return foldCat([p.id, p.title, L(p,'title'), p.artist, L(p,'artist'), p.museum, L(p,'museum')].filter(Boolean).join(' '));
 }
+// v1050 (UX-Runde 7): Die Stichwoerter werden nur noch einmal gefaltet (vorher fuer jedes Werk x jedes Stichwort neu),
+// und Heuhaufen/Kategorielisten gelten fuer den laufenden Durchlauf (z. B. Trophaeen: sync + render). Ergebnis unveraendert.
+const CAT_KW_RE = {};
+function catKwRe(cat){
+  if (!(cat in CAT_KW_RE)) {
+    const kws = (CAT_KW[cat] || []).map(k => foldCat(k)).filter(k => k.length >= 3);
+    CAT_KW_RE[cat] = kws.length ? new RegExp(kws.map(k => k.replace(/[.*+?^$()|[\]\\{}]/g, '\\$&')).join('|')) : null;
+  }
+  return CAT_KW_RE[cat];
+}
+let catMemo = null;
+function catMemoClear(){ catMemo = null; }
+function catMemoGet(){
+  if (!catMemo) { catMemo = { hay: new Map(), ids: new Map() }; setTimeout(catMemoClear, 0); }
+  return catMemo;
+}
 function paintingInCat(p, cat){
   if (!p || !cat || cat === 'alle') return true;
   if (cat === 'paths') return !!pathOwning(p.id);
   if (cat === 'furdich') return forYouSet().has(p.id);
   const list = GAL_CATS[cat];
   if (list && list.indexOf(p.id) >= 0) return true;
-  const hay = hayForCat(p);
-  const kws = CAT_KW[cat] || [];
-  for (let i = 0; i < kws.length; i++) {
-    const k = foldCat(kws[i]);
-    if (k.length >= 3 && hay.indexOf(k) >= 0) return true;
-  }
-  return false;
+  const memo = catMemoGet();
+  let hay = memo.hay.get(p);
+  if (hay === undefined) { hay = hayForCat(p); memo.hay.set(p, hay); }
+  const re = catKwRe(cat);
+  return !!(re && re.test(hay));
 }
 function idsInCat(cat){
-  return uniqueWorks(ALL).filter(p => paintingInCat(p, cat)).map(p => p.id);
+  if (cat === 'furdich') return uniqueWorks(ALL).filter(p => paintingInCat(p, cat)).map(p => p.id);
+  const memo = catMemoGet();
+  let ids = memo.ids.get(cat);
+  if (!ids) { ids = uniqueWorks(ALL).filter(p => paintingInCat(p, cat)).map(p => p.id); memo.ids.set(cat, ids); }
+  return ids.slice();
 }
 function uniqueWorks(arr){
   const seen = new Set();
@@ -1614,20 +1646,31 @@ function showScreen(id){
     document.querySelectorAll('.tab-screen').forEach(s => s.classList.toggle('active', s.id === elId));
     document.querySelectorAll('.screen.flow').forEach(s => s.classList.remove('active'));
     syncTabBar();
-    if (tabId === 'heute') renderHeute();
-    if (tabId === 'wege') renderStoryEntry();
-    if (tabId === 'galerie') { placeFilterPanel(); requestAnimationFrame(() => renderGallery()); }
-    if (tabId === 'album') renderAlbum();
-    if (tabId === 'trophies') renderTrophies();
+    // v1050 (UX-Runde 7): Tab und Bereich schalten sofort um und werden zuerst gezeichnet; die schwere Darstellung
+    // laeuft danach (afterPaint). Leere Bereiche zeigen bis dahin ein Skeleton mit Spinner, oben laeuft ein Ladebalken.
+    const seq = ++uxSwitchSeq;
+    const run = fn => {
+      uxBusy(true);
+      afterPaint(() => {
+        const still = seq === uxSwitchSeq && currentTab === tabId && !document.body.classList.contains('tabless');
+        const done = () => { if (seq === uxSwitchSeq) uxBusy(false); };
+        let res;
+        try { if (still) res = fn(); } finally { if (res && typeof res.then === 'function') res.then(done, done); else done(); }
+      });
+    };
+    if (tabId === 'heute') run(renderHeute);
+    if (tabId === 'wege') run(renderStoryEntry);
+    if (tabId === 'galerie') { placeFilterPanel(); uxSkeleton($('#pager'), 'grid'); run(renderGallery); }
+    if (tabId === 'album') { uxSkeleton($('#albumBody'), 'grid'); run(renderAlbum); }
+    if (tabId === 'trophies') { uxSkeleton($('#trophiesBody'), 'grid'); run(renderTrophies); }
     if (tabId === 'galerie' || tabId === 'album' || tabId === 'trophies' || tabId === 'rankings') withLateWorks(refreshAfterLate);
     if (tabId === 'faces') {
-      const F = window.MASILANO_FACES;
-      if (F) F.renderHall($('#facesBody'));
+      if (!window.MASILANO_FACES) uxSkeleton($('#facesBody'), 'grid');
+      run(renderFacesTab);
     }
     if (tabId === 'rankings') {
-      const Lb = window.MASILANO_LB;
-      if (Lb && Lb.showPage) Lb.showPage();
-      else ensureLb().catch(() => {});
+      if (!(window.MASILANO_LB && window.MASILANO_LB.showPage)) uxSkeleton($('#rankingsBody'), 'list');
+      run(renderRankingsTab);
     }
     syncOverlayBack();
   } else {
@@ -1635,6 +1678,50 @@ function showScreen(id){
     document.querySelectorAll('.tab-screen').forEach(s => s.classList.remove('active'));
     document.querySelectorAll('.screen.flow').forEach(s => s.classList.toggle('active', s.id === id));
   }
+}
+let uxSwitchSeq = 0;
+function afterPaint(fn){ requestAnimationFrame(() => setTimeout(fn, 0)); }
+function uxBusy(on){ document.body.classList.toggle('ux-busy', !!on); }
+function uxSkeleton(el, kind){
+  if (!el || el.childElementCount) return;
+  el.innerHTML = '<div class="ux-skel ux-skel-' + (kind || 'list') + '" role="status" aria-live="polite"><div class="ux-skel-row"><span class="ux-spin" aria-hidden="true"></span><span class="ux-skel-tx">' + esc(t('uxLoading')) + '</span></div><div class="ux-skel-blocks" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div></div>';
+}
+function uxLoadError(el, retry){
+  if (!el) return;
+  el.innerHTML = '<div class="ux-err" role="alert"><p>' + esc(t('uxLoadErr')) + '</p><button type="button" class="btn ux-retry">' + esc(t('uxRetry')) + '</button></div>';
+  const b = el.querySelector('.ux-retry');
+  if (b) b.onclick = () => { el.innerHTML = ''; uxSkeleton(el, 'grid'); retry(); };
+}
+// v1050 (UX-Runde 7): «Ehre» blieb leer, wenn zifferblaetter.js noch nicht geladen war (Tab direkt oder Neustart auf
+// #zifferblaetter): showScreen zeichnete nur, wenn das Modul schon da war, und lud es nie nach. Jetzt: laden, dann zeichnen.
+function renderFacesTab(){
+  const box = $('#facesBody'); if (!box) return;
+  const F = window.MASILANO_FACES;
+  if (F) { F.renderHall(box); return; }
+  uxSkeleton(box, 'grid');
+  uxBusy(true);
+  return ensureFaces().then(F2 => {
+    uxBusy(false);
+    const on = currentTab === 'faces' && $('#faces') && $('#faces').classList.contains('active');
+    if (on && F2 && !box.querySelector('.zf-grid')) F2.renderHall(box);
+  }, () => {
+    uxBusy(false);
+    if (currentTab === 'faces') uxLoadError(box, renderFacesTab);
+  });
+}
+function renderRankingsTab(){
+  const Lb = window.MASILANO_LB;
+  if (Lb && Lb.showPage) { Lb.showPage(); return; }
+  const box = $('#rankingsBody');
+  uxBusy(true);
+  return ensureLb().then(() => {
+    uxBusy(false);
+    const L2 = window.MASILANO_LB;
+    if (box && box.querySelector('.ux-skel') && L2 && L2.showPage && currentTab === 'rankings') L2.showPage();
+  }, () => {
+    uxBusy(false);
+    if (currentTab === 'rankings') uxLoadError(box, renderRankingsTab);
+  });
 }
 function syncTabBar(){
   const bar = $('#tabbar'); if (!bar) return;
@@ -1674,7 +1761,13 @@ if (window.visualViewport) visualViewport.addEventListener('resize', onViewport)
 
 // ---------- story mode (Geschichten) ----------
 let storyCtx = null; // { story, idx, pid } while playing a chapter
-function isDone(id){ const s = loadSave(id); return !!(s && s.total && s.filled.length >= s.total); }
+let doneMemo = null;
+function isDone(id){
+  if (doneMemo && doneMemo.has(id)) return doneMemo.get(id);
+  const s = loadSave(id); const d = !!(s && s.total && s.filled.length >= s.total);
+  if (doneMemo) doneMemo.set(id, d);
+  return d;
+}
 function pctOf(id){ const s = loadSave(id); return s && s.total ? Math.floor(100 * s.filled.length / s.total) : 0; }
 function storyState(st){ try { return JSON.parse(localStorage.getItem(SKEY(st.id))) || { seen: [] }; } catch(e){ return { seen: [] }; } }
 function storySave(st, o){ try { localStorage.setItem(SKEY(st.id), JSON.stringify(o)); } catch(e){} }
@@ -2825,7 +2918,7 @@ function albumRewardHtml(album){
   const faces = album.faces.map(f => {
     const F = window.MASILANO_FACES;
     const loc = (f.n && (f.n[I.lang] || f.n.de)) || f.id;
-    return `<button type="button" class="albrface" data-face="${esc(f.id)}"><img src="img/faces/${esc(f.id)}.webp?v=1049" alt="" width="72" height="72" loading="lazy" decoding="async"><span><span class="fn">${esc(loc)}</span><span class="fa">${esc(unlocked ? t(albumFaceState(album) === 'claimed' ? 'albumFaceClaimed' : 'albumFaceReady') : t('albumFaceRemain', { n: remain }))}</span></span></button>`;
+    return `<button type="button" class="albrface" data-face="${esc(f.id)}"><img src="img/faces/${esc(f.id)}.webp?v=1050" alt="" width="72" height="72" loading="lazy" decoding="async"><span><span class="fn">${esc(loc)}</span><span class="fa">${esc(unlocked ? t(albumFaceState(album) === 'claimed' ? 'albumFaceClaimed' : 'albumFaceReady') : t('albumFaceRemain', { n: remain }))}</span></span></button>`;
   }).join('');
   return `<section class="albreward${unlocked ? ' done' : ''}"><div class="rk">${esc(unlocked ? t('albumRewardDoneK') : t('albumRewardK'))}</div><p class="rlead">${esc(unlocked ? t('albumRewardDoneLead') : t('albumRewardLead', { N: album.N }))}</p><div class="albrfaces">${faces}</div></section>`;
 }
@@ -2978,7 +3071,8 @@ function facesHost(){
       }
     },
     closeSheet: () => closeTopSheet(),
-    openPath: (path) => { pathCtx = { path }; storyCtx = null; showPath(path); }
+    openPath: (path) => { pathCtx = { path }; storyCtx = null; showPath(path); },
+    showWays: () => { S = null; pathCtx = null; storyCtx = null; hideSheets(); facesParent = null; rankingsParent = null; navigate({ kind: 'tab', tab: 'wege' }); showScreen('wege'); }
   };
 }
 function initFaces(){
@@ -3023,9 +3117,9 @@ function renderTrophies(){
   if (pick) pick.onclick = () => openTitlePicker();
   loadAchievements().then(A => {
     if (!A || !box) return;
-    A.sync({ toast: false });
     const hold = document.createElement('div');
-    A.render(hold);
+    doneMemo = new Map();
+    try { A.sync({ toast: false }); A.render(hold); } finally { doneMemo = null; }
     while (hold.firstChild) box.appendChild(hold.firstChild);
   }).catch(() => {});
 }
@@ -3880,14 +3974,14 @@ function loadShop(){
     if (!document.querySelector('link[data-shop-css]')) {
       const l = document.createElement('link');
       l.rel = 'stylesheet';
-      l.href = 'shop.css?v=1049';
+      l.href = 'shop.css?v=1050';
       l.setAttribute('data-shop-css', '1');
       document.head.appendChild(l);
     }
     const need = [];
-    if (!window.MASILANO_SHOP_CONFIG) need.push('shop-config.js?v=1049');
-    if (!window.MASILANO_SHOP_RES) need.push('shop-res.js?v=1049');
-    need.push('shop.js?v=1049');
+    if (!window.MASILANO_SHOP_CONFIG) need.push('shop-config.js?v=1050');
+    if (!window.MASILANO_SHOP_RES) need.push('shop-res.js?v=1050');
+    need.push('shop.js?v=1050');
     let i = 0;
     const next = () => {
       if (i >= need.length) {
@@ -3956,7 +4050,7 @@ bindShopEntries();
 let swReload = false;
 if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost' || location.hostname === '127.0.0.1')) {
   const hadCtrl = !!navigator.serviceWorker.controller;
-  navigator.serviceWorker.register('./sw.js?v=1049', { scope: './' }).catch(e => console.warn('SW', e));
+  navigator.serviceWorker.register('./sw.js?v=1050', { scope: './' }).catch(e => console.warn('SW', e));
   function requestSwReload(){
     if (!hadCtrl) return;           // first install: nothing to reload
     if (S) swReload = true; else location.reload();

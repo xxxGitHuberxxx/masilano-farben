@@ -2548,3 +2548,41 @@ body.calm #album .albcard,body.calm .aslot.done{min-height:52px}
 .apphead{padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
 .topbar{padding-left:max(8px,env(safe-area-inset-left,0px));padding-right:max(8px,env(safe-area-inset-right,0px))}
 .tabbar,.palwrap{padding-left:env(safe-area-inset-left,0px);padding-right:env(safe-area-inset-right,0px)}
+
+/* ===== v1050 (UX-Runde 7): aktiver Tab deutlich, sofortige Reaktion, Ladezustaende, Ehre-Leerzustand ===== */
+.tabbar::before{content:"";position:absolute;left:0;right:0;bottom:100%;height:10px;background:linear-gradient(180deg,rgba(12,22,44,0),#0c162c);pointer-events:none}
+.tab{color:#b3a58b;-webkit-tap-highlight-color:transparent;transition:color .12s ease}
+.tab .ticon{position:relative;width:52px;height:30px;border-radius:15px;transition:background-color .15s ease,box-shadow .15s ease,transform .12s ease}
+.tab .ticon svg{opacity:.62;filter:saturate(.7);transition:opacity .12s ease,filter .12s ease}
+.tab.on,.tab[aria-selected="true"]{color:#f6e4a8;font-weight:800}
+.tab.on .ticon,.tab[aria-selected="true"] .ticon{transform:none;background:rgba(232,197,107,.2);box-shadow:inset 0 0 0 1.5px rgba(232,197,107,.85),0 0 14px rgba(232,197,107,.32)}
+.tab.on .ticon svg,.tab[aria-selected="true"] .ticon svg{opacity:1;filter:none}
+.tab::after{content:"";position:absolute;top:0;left:50%;width:0;height:3px;border-radius:0 0 3px 3px;background:#e8c56b;transform:translateX(-50%);transition:width .15s ease;pointer-events:none}
+.tab.on::after,.tab[aria-selected="true"]::after{width:58%;box-shadow:0 0 10px rgba(232,197,107,.75)}
+.tab:active .ticon{transform:scale(.9);background:rgba(232,197,107,.14)}
+body.calm .tab .ticon{width:52px;height:32px}
+@media (max-width:380px){.tab .ticon,body.calm .tab .ticon{width:44px}}
+@media (prefers-reduced-motion:reduce){.tab,.tab .ticon,.tab .ticon svg,.tab::after{transition:none}}
+/* Ladebalken unter der Kopfleiste, solange ein Bereich aufgebaut wird */
+.apphead::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:2px;background:linear-gradient(90deg,transparent,#e8c56b,transparent);background-size:40% 100%;background-repeat:no-repeat;opacity:0;pointer-events:none}
+body.ux-busy .apphead::after{opacity:1;animation:uxbar .9s linear infinite}
+@keyframes uxbar{from{background-position:-40% 0}to{background-position:140% 0}}
+/* Skeleton mit Spinner fuer noch leere Bereiche */
+.ux-skel{padding:18px 16px 24px;color:#d2c4a8}
+.ux-skel-row{display:flex;align-items:center;justify-content:center;gap:10px;font-size:15px;margin:6px 0 18px}
+.ux-spin{width:20px;height:20px;border-radius:50%;border:2.5px solid rgba(232,197,107,.25);border-top-color:#e8c56b;animation:uxspin .8s linear infinite;flex:none}
+@keyframes uxspin{to{transform:rotate(360deg)}}
+.ux-skel-blocks{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.ux-skel-list .ux-skel-blocks{grid-template-columns:1fr}
+.ux-skel-blocks i{display:block;height:150px;border-radius:14px;background:linear-gradient(100deg,rgba(255,255,255,.05) 30%,rgba(232,197,107,.13) 50%,rgba(255,255,255,.05) 70%);background-size:300% 100%;animation:uxshim 1.3s ease-in-out infinite;box-shadow:inset 0 0 0 1px rgba(199,154,78,.22)}
+.ux-skel-list .ux-skel-blocks i{height:64px}
+@keyframes uxshim{from{background-position:100% 0}to{background-position:0 0}}
+@media (prefers-reduced-motion:reduce){.ux-spin,.ux-skel-blocks i,body.ux-busy .apphead::after{animation:none}}
+.ux-err{margin:24px 16px;padding:18px 16px;border-radius:16px;background:#f3ead6;color:#2b2722;text-align:center;box-shadow:inset 0 0 0 2px rgba(199,154,78,.6)}
+.ux-err p{margin:0 0 12px;font-size:15px;line-height:1.45}
+/* Ehre: Hinweis, solange noch kein Zifferblatt verliehen ist */
+.zf-empty{margin:4px 16px 22px;padding:18px 18px 20px;border-radius:18px;background:linear-gradient(180deg,#f6eedb,#efe2c4);color:#2b2722;text-align:center;box-shadow:inset 0 0 0 2px rgba(199,154,78,.75),0 6px 20px rgba(0,0,0,.28)}
+.zf-empty-ico{font-size:22px;line-height:1;color:#a8802e;margin-bottom:6px}
+.zf-empty-k{font-family:Georgia,serif;font-weight:400;font-size:21px;line-height:1.25;margin:0 0 8px;color:#3a2a10}
+.zf-empty-t{font-size:15px;line-height:1.5;margin:0 0 14px;color:#3d342a}
+.zf-empty-btn{min-height:44px}

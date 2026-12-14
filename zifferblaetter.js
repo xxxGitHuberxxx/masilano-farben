@@ -328,6 +328,16 @@
       appleHint:'Il dipinto come file immagine, ad esempio come sfondo o per il quadrante \u00abFoto\u00bb dell\u2019Apple Watch.' }
   };
   Object.keys(BETA_TX).forEach(function (l) { if (TX[l]) Object.assign(TX[l], BETA_TX[l]); });
+  /* v1050 (UX-Runde 7): Hinweis, solange noch kein Zifferblatt verliehen ist. Freischaltwege wie in state():
+     Lebensweg vollendet (alle Bilder des Wegs fertig) oder Sammelalbum dieses Malers vollstaendig. */
+  const EMPTY_TX = {
+    de: { emptyK:'Noch kein Zifferblatt verliehen', emptyT:'Hier sammelst du die Zifferblätter der grossen Maler. So schaltest du eines frei: Wähle unter «Wege» einen Lebensweg und male alle seine Bilder fertig, oder vervollständige das Sammelalbum dieses Malers. Danach steht sein Zifferblatt hier als «Verliehen».', emptyBtn:'Zu den Lebenswegen' },
+    en: { emptyK:'No watch face awarded yet', emptyT:'This is where you collect the great painters’ watch faces. How to unlock one: choose a life path under «Journeys» and finish all of its pictures, or complete that painter’s collection album. Its watch face then shows here as «Awarded».', emptyBtn:'Go to the life paths' },
+    fr: { emptyK:'Aucun cadran décerné pour l’instant', emptyT:'Ici, tu rassembles les cadrans des grands peintres. Pour en débloquer un : choisis un parcours de vie dans « Parcours » et termine tous ses tableaux, ou complète l’album de ce peintre. Son cadran apparaît alors ici comme « Décerné ».', emptyBtn:'Vers les parcours de vie' },
+    it: { emptyK:'Ancora nessun quadrante conferito', emptyT:'Qui raccogli i quadranti dei grandi pittori. Per sbloccarne uno: scegli un percorso di vita in «Percorsi» e completa tutti i suoi quadri, oppure completa l’album di quel pittore. Il suo quadrante comparirà qui come «Conferito».', emptyBtn:'Ai percorsi di vita' },
+    es: { emptyK:'Aún no se ha concedido ninguna esfera', emptyT:'Aquí reúnes las esferas de los grandes pintores. Para desbloquear una: elige un camino de vida en «Caminos» y termina todos sus cuadros, o completa el álbum de ese pintor. Su esfera aparecerá aquí como «Concedida».', emptyBtn:'Ir a los caminos de vida' }
+  };
+  Object.keys(EMPTY_TX).forEach(function (l) { if (TX[l]) Object.assign(TX[l], EMPTY_TX[l]); });
 
   let host = null;
   function lang(){ return (host && host.lang) || (window.I18N && window.I18N.lang) || 'de'; }
@@ -409,13 +419,22 @@
       '<span class="plaque zf-plaque"><span class="n">' + esc(loc(f.n)) + '</span><span class="a">' + esc(f.artist) + '</span></span>' +
       badge(f, st) + '</button>';
   }
+  function emptyHtml(P){
+    if (!P.emptyK || FACES.some(f => state(f).done)) return '';
+    return '<section class="zf-empty" role="note"><div class="zf-empty-ico" aria-hidden="true">✦</div><h2 class="zf-empty-k">' + esc(P.emptyK) + '</h2>' +
+      '<p class="zf-empty-t">' + esc(P.emptyT) + '</p>' +
+      (host && host.showWays ? '<button type="button" class="btn goldcta zf-empty-btn" data-zf="ways">' + esc(P.emptyBtn) + '</button>' : '') + '</section>';
+  }
   function renderHall(el){
     if (!el) return;
     const P = T();
     el.innerHTML = '<header class="zf-head"><p class="roomlab">' + esc(P.room) + '</p><h1 class="zf-title">' + esc(P.title) + '</h1>' +
       '<div class="orn" aria-hidden="true"></div><p class="zf-motto">' + esc(P.motto) + '</p><p class="zf-lead">' + esc(P.lead) + '</p></header>' +
+      emptyHtml(P) +
       '<div class="zf-grid">' + FACES.map(cardHtml).join('') + '</div><p class="zf-fine">' + esc(P.fine) + '</p>';
     el.querySelectorAll('.zf-card').forEach(b => { b.onclick = () => openFace(b.getAttribute('data-face')); });
+    const wb = el.querySelector('[data-zf="ways"]');
+    if (wb) wb.onclick = () => { if (host && host.showWays) host.showWays(); };
   }
   function entryHtml(){
     const P = T();
