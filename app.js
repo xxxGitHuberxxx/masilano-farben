@@ -3341,6 +3341,9 @@ function celebrateIfNeeded(){
 }
 function openSettings(){
   applyCalm();
+  // v1050 Fehlerbehebung (Abschlusspruefung): Musik-Schalter und Lautstaerke waren wirkungslos, solange kein Weg geoeffnet war
+  // (music.js wird sonst erst mit einem Weg geladen und bindet erst dann die Regler). Beim Oeffnen der Einstellungen laden.
+  ensureMusic().catch(() => {});
   const pn = $('#playerName'); if (pn) pn.value = loadPlayerName();
   revealSheet('#settings');
   const sw = $('#calmToggle'); if (sw) sw.focus();
