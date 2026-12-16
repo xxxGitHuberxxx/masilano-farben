@@ -9,7 +9,7 @@
       introReplayHint: 'Die kurze Einführung vom ersten Start.',
       introCardTitle: 'Meisterwerke – Malen nach Zahlen',
       introCardBody: 'Male über 3000 gemeinfreie Meisterwerke Feld für Feld nach. Folge den Lebenswegen der Künstlerinnen und Künstler und sammle Ehrenzifferblätter, Titel und Auszeichnungen.',
-      introCardNote: 'Das Video ist gerade nicht verfügbar (offline oder langsame Verbindung). Du verpasst nichts – du kannst es später in den Einstellungen ansehen.',
+      introCardNote: 'Das Intro ist gerade nicht verfügbar (offline oder langsame Verbindung). Du verpasst nichts – du kannst es später in den Einstellungen ansehen.',
       printsTitle: 'Kunstdrucke – in Vorbereitung',
       printsBody: 'Später möchten wir gedruckte Reproduktionen der Werke anbieten. In dieser Testphase gibt es keine Bestellung, keine Preise und keine Zahlung. Die App fragt keine Liefer- oder Zahlungsdaten ab.',
       close: 'Schliessen',
@@ -23,7 +23,7 @@
       introReplayHint: 'The short introduction from the first start.',
       introCardTitle: 'Masterpieces – Color by Number',
       introCardBody: 'Paint more than 3,000 public-domain masterpieces, field by field. Follow the artists’ life journeys and collect honorary watch faces, titles and awards.',
-      introCardNote: 'The video is not available right now (offline or slow connection). You are not missing anything – you can watch it later in Settings.',
+      introCardNote: 'The intro is not available right now (offline or slow connection). You are not missing anything – you can watch it later in Settings.',
       printsTitle: 'Art prints – in preparation',
       printsBody: 'Later we would like to offer printed reproductions of the works. During this test there is no ordering, no prices and no payment. The app does not ask for delivery or payment details.',
       close: 'Close',
@@ -38,7 +38,7 @@
       introReplayHint: 'La breve introducción del primer inicio.',
       introCardTitle: 'Obras maestras – Pintar por números',
       introCardBody: 'Pinta más de 3000 obras maestras de dominio público, campo a campo. Sigue la vida de los artistas y colecciona esferas de honor, títulos y distinciones.',
-      introCardNote: 'El vídeo no está disponible ahora (sin conexión o conexión lenta). Puedes verlo más tarde en Ajustes.',
+      introCardNote: 'La introducción no está disponible ahora (sin conexión o conexión lenta). Puedes verla más tarde en Ajustes.',
       printsTitle: 'Láminas artísticas – en preparación',
       printsBody: 'Más adelante queremos ofrecer reproducciones impresas. Durante esta prueba no hay pedidos, ni precios, ni pagos. La app no pide datos de entrega ni de pago.',
       close: 'Cerrar', betaTitle: 'Sobre esta beta',
@@ -50,7 +50,7 @@
       introReplayHint: 'La courte introduction du premier lancement.',
       introCardTitle: 'Chefs-d’œuvre – Peinture par numéros',
       introCardBody: 'Peins plus de 3000 chefs-d’œuvre du domaine public, case par case. Suis le parcours de vie des artistes et collectionne cadrans d’honneur, titres et distinctions.',
-      introCardNote: 'La vidéo n’est pas disponible pour le moment (hors ligne ou connexion lente). Tu peux la regarder plus tard dans les réglages.',
+      introCardNote: 'L’introduction n’est pas disponible pour le moment (hors ligne ou connexion lente). Tu peux la regarder plus tard dans les réglages.',
       printsTitle: 'Reproductions d’art – en préparation',
       printsBody: 'Plus tard, nous aimerions proposer des reproductions imprimées. Pendant ce test, il n’y a ni commande, ni prix, ni paiement. L’app ne demande aucune donnée de livraison ou de paiement.',
       close: 'Fermer', betaTitle: 'À propos de cette bêta',
@@ -62,7 +62,7 @@
       introReplayHint: 'La breve introduzione del primo avvio.',
       introCardTitle: 'Capolavori – Colora con i numeri',
       introCardBody: 'Dipingi oltre 3000 capolavori di pubblico dominio, campo per campo. Segui il percorso di vita degli artisti e colleziona quadranti d’onore, titoli e riconoscimenti.',
-      introCardNote: 'Il video non è disponibile ora (offline o connessione lenta). Puoi guardarlo più tardi nelle impostazioni.',
+      introCardNote: 'L’introduzione non è disponibile ora (offline o connessione lenta). Puoi guardarla più tardi nelle impostazioni.',
       printsTitle: 'Stampe d’arte – in preparazione',
       printsBody: 'In futuro vorremmo offrire riproduzioni stampate. Durante questo test non ci sono ordini, prezzi né pagamenti. L’app non chiede dati di consegna o di pagamento.',
       close: 'Chiudi', betaTitle: 'Informazioni su questa beta',
@@ -233,7 +233,21 @@
     o.id = 'betaIntro'; o.setAttribute('role', 'dialog'); o.setAttribute('aria-modal', 'true'); o.setAttribute('aria-label', t('introCardTitle'));
     /* Vollbild auch dann, wenn beta.css noch nicht geladen ist (allererster Start, langsames Netz) */
     o.style.cssText = 'position:fixed;top:0;left:0;right:0;bottom:0;width:100%;height:100%;z-index:10000;background:#101c34;display:flex;align-items:center;justify-content:center;overflow:hidden';
-    o.innerHTML = '<button type="button" class="bi-skip">' + esc(t('introSkip')) + '</button><div class="bi-stage"></div><div class="bi-bar"><i></i></div>';
+    o.innerHTML = '<button type="button" class="bi-skip">' + esc(t('introSkip')) + '</button>' +
+      '<div class="bi-stage"></div><div class="bi-bar"><i></i></div>';
+  /* Grundlayout des Intros auch dann, wenn beta.css fehlt (Spezifitaet 0 durch :where, beta.css hat immer Vorrang) */
+  if (!document.getElementById('betaIntroBase')) {
+    var fb = document.createElement('style'); fb.id = 'betaIntroBase';
+    fb.textContent = ':where(#betaIntro) .bi-skip{position:absolute;top:12px;right:12px;z-index:2;min-height:40px;padding:6px 12px;font-size:13px;color:rgba(241,230,207,.72);background:transparent;border:0;text-decoration:underline}' +
+      ':where(#betaIntro) .bi-stage{width:100%;height:100%;box-sizing:border-box;display:flex;align-items:center;justify-content:center;padding:56px 16px 28px}' +
+      ':where(#betaIntro) .bi-art{margin:0;display:flex;flex-direction:column;align-items:center;justify-content:center;max-width:100%;max-height:100%}' +
+      ':where(#betaIntro) .bi-frame{padding:7px;max-width:100%;line-height:0;background:#b08d4a}' +
+      ':where(#betaIntro) .bi-canvas{display:block;width:auto;height:auto;max-width:min(92vw,720px);max-height:66vh;background:#ece6da}' +
+      ':where(#betaIntro) .bi-bar{position:absolute;left:0;right:0;bottom:0;height:2px}' +
+      ':where(#betaIntro) .bi-cap{margin-top:18px;text-align:center;color:#f1e6cf;opacity:0;line-height:1.3}:where(#betaIntro).bi-done .bi-cap{opacity:1}' +
+      ':where(#betaIntro) .bi-cap-t{display:block;font-family:Georgia,serif;font-size:24px}:where(#betaIntro) .bi-cap-a{display:block;margin-top:4px;font-size:14px;color:#c9b58c}';
+    document.head.appendChild(fb);
+  }
     document.body.appendChild(o); document.body.classList.add('beta-intro-on');
     o.querySelector('.bi-skip').onclick = closeIntro;
     introState.painted = false; introState.stop = null;
