@@ -39,3 +39,16 @@ body.beta-intro-on { overflow: hidden; }
   .beta-intro .bi-cap-t { font-size: 20px; }
 }
 @media (prefers-reduced-motion: reduce) { .beta-intro .bi-cap { transition: none; } }
+/* v1051 Fehlerbehebung (Intro-Runde 8, Bildpruefung): Startkarte war im Querformat (z. B. 915x412) hoeher als der Bildschirm,
+   der Knopf «Los geht's» wurde unten abgeschnitten. Im Querformat Bild, Abstaende und Schrift kleiner; Karte hoechstens so hoch wie der Bildschirm. */
+@media (orientation: landscape) {
+  .beta-intro .bi-card { max-height: calc(100dvh - 16px); box-sizing: border-box; padding: 10px 16px 12px; display: flex; flex-direction: column; justify-content: center; }
+  .beta-intro .bi-card .bi-go { align-self: center; }
+  .beta-intro .bi-card .bi-poster { max-height: 34vh; max-height: 34dvh; object-fit: cover; }
+  .beta-intro .bi-card h2 { margin: 8px 0 4px; font-size: 19px; }
+  .beta-intro .bi-card p { margin: 0 0 8px; line-height: 1.35; font-size: 15px; }
+}
+@media (orientation: landscape) and (max-height: 380px) {
+  .beta-intro .bi-card .bi-poster { max-height: 28dvh; }
+  .beta-intro .bi-card p { font-size: 14px; }
+}

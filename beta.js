@@ -127,7 +127,7 @@
     introState.mode = 'card'; introState.reason = reason || '';
     if (introState.stop) { try { introState.stop(); } catch (e) {} introState.stop = null; }
     var box = o.querySelector('.bi-stage');
-    box.innerHTML = '<div class="bi-card"><img src="' + esc(IN.poster || '') + '" alt="" class="bi-poster" decoding="async">' +
+    box.innerHTML = '<div class="bi-card"><img src="' + esc(IN.poster || '') + '" alt="" class="bi-poster">' +
       '<h2>' + esc(t('introCardTitle')) + '</h2><p>' + esc(t('introCardBody')) + '</p>' +
       (reason && reason !== 'motion' && reason !== 'ended' ? '<p class="bi-note">' + esc(t('introCardNote')) + '</p>' : '') +
       '<button type="button" class="btn bi-go">' + esc(t('introStart')) + '</button></div>';
@@ -254,6 +254,8 @@
     var why = slowNet() || (reduceMotion() ? 'motion' : '');
     if (why && !force) { showCard(o, why); return; }
     if (navigator.onLine === false) { showCard(o, 'offline'); return; }
+    /* v1051 Fehlerbehebung: Bild der Startkarte schon waehrend des Intros laden, damit es beim Erscheinen der Karte sofort sichtbar ist (vorher kurz leere Flaeche) */
+    try { var pre = new Image(); pre.decoding = 'async'; pre.src = IN.poster || ''; } catch (e) {}
     startCanvasIntro(o);
   }
   function maybeIntro() {
