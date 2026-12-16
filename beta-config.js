@@ -11,7 +11,7 @@ window.MASILANO_BETA = {
      die frueher schon einen Code hatten. 'open' erst nach den Einzelfreigaben C1–C6. */
   ranking: 'paused',
   /* Intro beim ersten Start (Prototyp mit Platzhaltervideo aus echten Bildschirmaufnahmen). */
-  intro: { enabled: true, key: 'masilano.intro.v1', src: 'intro/intro-v1', poster: 'intro/poster.webp', maxWaitMs: 5000 },
+  intro: { enabled: true, key: 'masilano.intro.v1', src: 'intro/intro-v1', poster: 'data/irises-hero.webp', maxWaitMs: 5000 },
   /* Vorschlag (offene Entscheidung Andi): Werke, die der Motivregel widersprechen, im Beta-Build ausblenden.
      sorrow = Van Gogh «Sorrow» (Akt), fate = Franz Marc «Tierschicksale» (Untergang/Leiden der Tiere).
      Leere Liste = wie v1047. */

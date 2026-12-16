@@ -119,46 +119,128 @@
   function closeIntro() {
     var o = document.getElementById('betaIntro');
     if (!o) return;
-    var v = o.querySelector('video'); if (v) { try { v.pause(); v.removeAttribute('src'); while (v.firstChild) v.removeChild(v.firstChild); v.load(); } catch (e) {} }
+    if (introState.stop) { try { introState.stop(); } catch (e) {} }
     o.remove(); markIntro(); document.body.classList.remove('beta-intro-on');
     introState.mode = 'closed';
   }
   function showCard(o, reason) {
     introState.mode = 'card'; introState.reason = reason || '';
+    if (introState.stop) { try { introState.stop(); } catch (e) {} introState.stop = null; }
     var box = o.querySelector('.bi-stage');
     box.innerHTML = '<div class="bi-card"><img src="' + esc(IN.poster || '') + '" alt="" class="bi-poster" decoding="async">' +
       '<h2>' + esc(t('introCardTitle')) + '</h2><p>' + esc(t('introCardBody')) + '</p>' +
       (reason && reason !== 'motion' && reason !== 'ended' ? '<p class="bi-note">' + esc(t('introCardNote')) + '</p>' : '') +
       '<button type="button" class="btn bi-go">' + esc(t('introStart')) + '</button></div>';
     box.querySelector('.bi-go').onclick = closeIntro;
+    try { box.querySelector('.bi-go').focus({ preventScroll: true }); } catch (e) {}
+  }
+  /* v1051 (Intro-Runde 8): Intro als gemalte Leinwand statt Video.
+     Ursache des Vollbild-Fehlers: Das Platzhaltervideo intro-v1 wurde aus Playwright-Aufnahmen zusammengesetzt, deren
+     Seiteninhalt nur die obere linke Haelfte des 720x1560-Bildes fuellt; der Rest ist grau. Das Overlay selbst war immer
+     bildschirmfuellend. Die Leinwand wird per Layout (max-width/max-height, object-fit) in jeden Viewport eingepasst.
+     Motiv: Van Gogh, Schwertlilien (1889), vorhandener gemeinfreier Bestand (data/irises-*). */
+  var ART = { id: 'irises', title: { de: 'Schwertlilien', en: 'Irises', fr: 'Les Iris', it: 'Iris', es: 'Lirios' }, by: 'Vincent van Gogh \u00b7 1889' };
+  function loadImgP(src) { return new Promise(function (res, rej) { var i = new Image(); i.onload = function () { res(i); }; i.onerror = rej; i.src = src; }); }
+  function startCanvasIntro(o) {
+    introState.mode = 'canvas';
+    var stage = o.querySelector('.bi-stage');
+    stage.innerHTML = '<figure class="bi-art"><div class="bi-frame"><canvas class="bi-canvas" aria-hidden="true"></canvas></div>' +
+      '<figcaption class="bi-cap"><span class="bi-cap-t"></span><span class="bi-cap-a"></span></figcaption></figure>';
+    var cv = stage.querySelector('.bi-canvas'), cx = cv.getContext('2d');
+    var cap = stage.querySelector('.bi-cap');
+    cap.querySelector('.bi-cap-t').textContent = ART.title[lang()] || ART.title.de;
+    cap.querySelector('.bi-cap-a').textContent = ART.by;
+    var bar = o.querySelector('.bi-bar i');
+    var alive = true, raf = 0;
+    introState.stop = function () { alive = false; if (raf) cancelAnimationFrame(raf); };
+    var guard = setTimeout(function () { if (alive && introState.mode === 'canvas' && !introState.painted) showCard(o, 'slow'); }, IN.maxWaitMs || 5000);
+    Promise.all([
+      fetch('data/' + ART.id + '.json').then(function (r) { if (!r.ok) throw new Error('json'); return r.json(); }),
+      loadImgP('data/' + ART.id + '-map.png'),
+      loadImgP('data/' + ART.id + '-orig.jpg')
+    ]).then(function (a) {
+      if (!alive) return;
+      clearTimeout(guard);
+      var meta = a[0], mapImg = a[1], orig = a[2];
+      var w = meta.w, h = meta.h, R = meta.regions.length, N = w * h;
+      cv.width = w; cv.height = h;
+      var mc = document.createElement('canvas'); mc.width = w; mc.height = h;
+      var mx = mc.getContext('2d', { willReadFrequently: true }); mx.imageSmoothingEnabled = false; mx.drawImage(mapImg, 0, 0, w, h);
+      var md = mx.getImageData(0, 0, w, h).data;
+      var reg = new Uint16Array(N);
+      for (var i = 0, j = 0; i < N; i++, j += 4) reg[i] = md[j] | (md[j + 1] << 8);
+      var oc = document.createElement('canvas'); oc.width = w; oc.height = h;
+      var ox = oc.getContext('2d', { willReadFrequently: true }); ox.drawImage(orig, 0, 0, w, h);
+      var od = ox.getImageData(0, 0, w, h).data;
+      // Papier: sehr helle, warme Fassung des Originals (Umriss-Zeichnung)
+      var paper = new Uint8ClampedArray(N * 4);
+      for (var k = 0; k < N; k++) {
+        var q = k * 4, l = 0.299 * od[q] + 0.587 * od[q + 1] + 0.114 * od[q + 2];
+        var v = 214 + 0.16 * l;
+        paper[q] = v + 4; paper[q + 1] = v; paper[q + 2] = v - 10; paper[q + 3] = 255;
+      }
+      // Umrisse an Feldgrenzen
+      for (var y = 0; y < h; y++) for (var x = 0; x < w; x++) {
+        var ii = y * w + x, rr = reg[ii];
+        if ((x + 1 < w && reg[ii + 1] !== rr) || (y + 1 < h && reg[ii + w] !== rr)) { var qq = ii * 4; paper[qq] = 150; paper[qq + 1] = 142; paper[qq + 2] = 128; }
+      }
+      // Reihenfolge: Farbe fuer Farbe (wie beim Malen nach Zahlen), innerhalb einer Farbe raeumlich fortlaufend
+      var order = [];
+      for (var r = 0; r < R; r++) order.push(r);
+      var regs = meta.regions;
+      order.sort(function (p1, p2) { var c1 = regs[p1][0], c2 = regs[p2][0]; if (c1 !== c2) return c1 - c2; return (regs[p1][1] + regs[p1][2] * 0.35) - (regs[p2][1] + regs[p2][2] * 0.35); });
+      var rank = new Uint16Array(R); order.forEach(function (rid, n) { rank[rid] = n; });
+      var startOf = new Float32Array(R), alpha = new Float32Array(R), pix = [];
+      for (var rr2 = 0; rr2 < R; rr2++) pix.push([]);
+      for (var k2 = 0; k2 < N; k2++) if (reg[k2] < R) pix[reg[k2]].push(k2);
+      var T0 = 900, PAINT = 15000, FADE = 900;
+      for (var n2 = 0; n2 < R; n2++) startOf[order[n2]] = T0 + PAINT * n2 / R;
+      var img = cx.createImageData(w, h); img.data.set(paper);
+      cx.putImageData(img, 0, 0);
+      introState.painted = true;
+      var t0 = performance.now(), done = false;
+      var pending = [];
+      function frame(now) {
+        if (!alive) return;
+        var t = now - t0;
+        var changed = false;
+        for (var n = 0; n < R; n++) {
+          if (alpha[n] >= 1 || t < startOf[n]) continue;
+          var al = Math.min(1, (t - startOf[n]) / FADE);
+          al = al * al * (3 - 2 * al); // weiches Ein- und Ausblenden
+          alpha[n] = al; changed = true;
+          var list = pix[n], d = img.data;
+          for (var m = 0; m < list.length; m++) {
+            var p4 = list[m] * 4;
+            d[p4] = paper[p4] + (od[p4] - paper[p4]) * al;
+            d[p4 + 1] = paper[p4 + 1] + (od[p4 + 1] - paper[p4 + 1]) * al;
+            d[p4 + 2] = paper[p4 + 2] + (od[p4 + 2] - paper[p4 + 2]) * al;
+          }
+        }
+        if (changed) cx.putImageData(img, 0, 0);
+        var prog = Math.max(0, Math.min(1, (t - T0) / (PAINT + FADE)));
+        if (bar) bar.style.width = (100 * prog).toFixed(1) + '%';
+        if (t > T0 + PAINT + FADE + 200 && !done) { done = true; cx.drawImage(orig, 0, 0, w, h); o.classList.add('bi-done'); }
+        if (t > T0 + PAINT + FADE + 3400) { if (introState.mode === 'canvas') showCard(o, 'ended'); return; }
+        raf = requestAnimationFrame(frame);
+      }
+      raf = requestAnimationFrame(frame);
+    }).catch(function () { clearTimeout(guard); if (alive && document.getElementById('betaIntro')) showCard(o, 'error'); });
   }
   function openIntro(force) {
     if (document.getElementById('betaIntro')) return;
     var o = el('div', 'beta-intro');
     o.id = 'betaIntro'; o.setAttribute('role', 'dialog'); o.setAttribute('aria-modal', 'true'); o.setAttribute('aria-label', t('introCardTitle'));
+    /* Vollbild auch dann, wenn beta.css noch nicht geladen ist (allererster Start, langsames Netz) */
+    o.style.cssText = 'position:fixed;top:0;left:0;right:0;bottom:0;width:100%;height:100%;z-index:10000;background:#101c34;display:flex;align-items:center;justify-content:center;overflow:hidden';
     o.innerHTML = '<button type="button" class="bi-skip">' + esc(t('introSkip')) + '</button><div class="bi-stage"></div><div class="bi-bar"><i></i></div>';
     document.body.appendChild(o); document.body.classList.add('beta-intro-on');
     o.querySelector('.bi-skip').onclick = closeIntro;
+    introState.painted = false; introState.stop = null;
     var why = slowNet() || (reduceMotion() ? 'motion' : '');
     if (why && !force) { showCard(o, why); return; }
     if (navigator.onLine === false) { showCard(o, 'offline'); return; }
-    introState.mode = 'video';
-    var v = document.createElement('video');
-    v.muted = true; v.playsInline = true; v.setAttribute('playsinline', ''); v.setAttribute('muted', '');
-    v.preload = 'auto'; v.poster = IN.poster || ''; v.className = 'bi-video';
-    var s1 = document.createElement('source'); s1.src = (IN.src || '') + '.webm'; s1.type = 'video/webm; codecs="vp9"';
-    var s2 = document.createElement('source'); s2.src = (IN.src || '') + '.mp4'; s2.type = 'video/mp4';
-    v.appendChild(s1); v.appendChild(s2);
-    o.querySelector('.bi-stage').appendChild(v);
-    var bar = o.querySelector('.bi-bar i');
-    var started = false;
-    var guard = setTimeout(function () { if (!started && document.getElementById('betaIntro')) { try { v.pause(); } catch (e) {} showCard(o, 'slow'); } }, IN.maxWaitMs || 5000);
-    v.addEventListener('playing', function () { started = true; clearTimeout(guard); introState.reason = 'playing'; });
-    v.addEventListener('timeupdate', function () { if (v.duration) bar.style.width = (100 * v.currentTime / v.duration).toFixed(1) + '%'; });
-    v.addEventListener('ended', function () { showCard(o, 'ended'); });
-    v.addEventListener('error', function () { clearTimeout(guard); showCard(o, 'error'); }, true);
-    s2.addEventListener('error', function () { clearTimeout(guard); if (!started) showCard(o, 'error'); });
-    var pr = v.play(); if (pr && pr.catch) pr.catch(function () {});
+    startCanvasIntro(o);
   }
   function maybeIntro() {
     if (!IN.enabled || introSeen()) return;
