@@ -71,3 +71,26 @@ body.beta-intro-on { overflow: hidden; }
   .beta-intro .bi-canvas { max-height: 62vh; max-height: 62dvh; }
   .beta-intro .bi-cap { margin-top: 6px; }
 }
+/* v1051 Fehlerbehebung (Intro-Runde 8, grosse Systemschrift): Bei vergroesserter Systemschrift liegt «Los geht's» auf kleinen
+   Displays unterhalb des sichtbaren Kartenbereichs, und die Scrollbarkeit der Karte ist kaum erkennbar. Das Kartenbild traegt
+   line-height: 1, ohne dass sich dadurch etwas aendert; dort folgt die Einheit lh der tatsaechlich dargestellten Schriftgroesse
+   (17 px bei normaler Schrift, groesser bei Textzoom). --bi-gross ist deshalb bei normaler Schrift 0 und ab etwa 106 % Schrift 1.
+   Nur wenn --bi-gross 1 ist, wird das Kartenbild bei Bedarf verkleinert, damit mehr vom Inhalt und «Los geht's» in die Karte
+   passen, und nur solange unterhalb noch Inhalt folgt, zeigt ein dezenter Balken am rechten Kartenrand die Scrollbarkeit an.
+   Bei normaler Schriftgroesse ist --bi-gross 0, daher bleibt das Design dort unveraendert. */
+.beta-intro .bi-stage > .bi-card { container-type: scroll-state; position: relative; }
+.beta-intro .bi-card .bi-poster { line-height: 1; --bi-gross: max(0, sign(1lh - 18px)); }
+.beta-intro .bi-card .bi-poster { max-height: calc(42vh - var(--bi-gross, 0) * 12vh); max-height: calc(42dvh - var(--bi-gross, 0) * 12dvh); }
+@media (orientation: landscape) {
+  .beta-intro .bi-card .bi-poster { max-height: calc(34vh - var(--bi-gross, 0) * 14vh); max-height: calc(34dvh - var(--bi-gross, 0) * 14dvh); }
+}
+@media (orientation: landscape) and (max-height: 380px) {
+  .beta-intro .bi-card .bi-poster { max-height: calc(28dvh - var(--bi-gross, 0) * 12dvh); }
+}
+@media (orientation: portrait) and (max-width: 340px) {
+  .beta-intro .bi-card .bi-poster { max-height: calc(18vh - var(--bi-gross, 0) * 4vh); max-height: calc(18dvh - var(--bi-gross, 0) * 4dvh); }
+}
+.beta-intro .bi-card::after { content: ""; position: absolute; right: 5px; top: 16px; bottom: 16px; width: 4px; border-radius: 4px; background: rgba(138,106,42,.6); pointer-events: none; line-height: 1; opacity: 0; }
+@container scroll-state(scrollable: bottom) {
+  .beta-intro .bi-card::after { opacity: max(0, sign(1lh - 18px)); }
+}
