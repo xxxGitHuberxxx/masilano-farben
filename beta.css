@@ -52,3 +52,22 @@ body.beta-intro-on { overflow: hidden; }
   .beta-intro .bi-card .bi-poster { max-height: 28dvh; }
   .beta-intro .bi-card p { font-size: 14px; }
 }
+/* v1051 Fehlerbehebung (Intro-Runde 8, kleine Displays): Die Startkarte durfte hoeher werden als der Innenbereich der Buehne
+   und wurde dann mittig ueber die Innenabstaende hinaus geschoben. Auf 320x568 ragte sie unten etwa 2 px hinaus, und
+   «Ueberspringen» lag ueber ihrer oberen rechten Ecke; bei grosser Systemschrift (Textzoom) galt das auch fuer groessere
+   Geraete. Die Karte ist jetzt hoechstens so hoch wie der Innenbereich unterhalb von «Ueberspringen». Passt der Inhalt
+   bei sehr grosser Schrift nicht mehr hinein, laesst sich die Karte scrollen. Auf niedrigen Geraeten im Querformat
+   (Hoehe bis 380 px) beginnt die Startkarte erst unterhalb von «Ueberspringen». Auf sehr niedrigen Geraeten im
+   Querformat (Hoehe bis 380 px) ragte die Bildunterschrift bei grosser Schrift unten hinaus; dort sind Bild und Abstand
+   etwas kleiner. Bei normalen Groessen ohne vergroesserte Schrift aendert sich nichts. */
+.beta-intro .bi-stage > .bi-card { max-height: 100%; box-sizing: border-box; overflow-y: auto; overflow-x: hidden; }
+@media (orientation: portrait) and (max-width: 340px) {
+  .beta-intro .bi-card .bi-poster { max-height: 18vh; max-height: 18dvh; }
+}
+@media (orientation: landscape) and (max-height: 380px) {
+  .beta-intro .bi-stage:has(> .bi-card) { padding-top: calc(env(safe-area-inset-top) + 56px); }
+}
+@media (orientation: landscape) and (max-height: 380px) {
+  .beta-intro .bi-canvas { max-height: 62vh; max-height: 62dvh; }
+  .beta-intro .bi-cap { margin-top: 6px; }
+}
