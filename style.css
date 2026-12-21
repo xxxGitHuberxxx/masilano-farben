@@ -2586,3 +2586,14 @@ body.ux-busy .apphead::after{opacity:1;animation:uxbar .9s linear infinite}
 .zf-empty-k{font-family:Georgia,serif;font-weight:400;font-size:21px;line-height:1.25;margin:0 0 8px;color:#3a2a10}
 .zf-empty-t{font-size:15px;line-height:1.5;margin:0 0 14px;color:#3d342a}
 .zf-empty-btn{min-height:44px}
+
+/* Querformat-Korrektur: Auf flachen Handy-Querformaten sind obere Leiste und Farbpalette etwas kompakter (weiterhin gut antippbar),
+   damit die Malflaeche hoeher wird und das Gemaelde zwischen den Leisten groesser erscheint. Hochformat bleibt unveraendert. */
+@media (orientation: landscape) and (max-height: 520px) {
+  #paint .topbar { padding-top: calc(env(safe-area-inset-top) + 2px); padding-bottom: 3px; }
+  #paint .topbar .iconbtn { width: 40px; height: 40px; border-radius: 20px; }
+  #paint .pbar { margin-top: 2px; }
+  #paint .palwrap { padding-top: 3px; padding-bottom: calc(env(safe-area-inset-bottom) + 3px); }
+  #paint #palette { padding-top: 2px; padding-bottom: 2px; }
+  #paint .chip { width: 46px; height: 46px; }
+}

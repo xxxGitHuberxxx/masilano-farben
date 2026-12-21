@@ -1203,11 +1203,36 @@ function fillRegion(r, sx, sy){
 // ---------- view ----------
 function resize(){
   const st = $('#stage').getBoundingClientRect();
+  const ow = cw, oh = ch, oldFit = fitS;
   dpr = Math.min(window.devicePixelRatio || 1, 3); cw = st.width; ch = st.height;
   for (const c of [cv, fx]) { c.width = Math.round(cw * dpr); c.height = Math.round(ch * dpr); }
-  if (S) { fitS = Math.min(cw / S.pz.w, ch / S.pz.h) * 0.94; clampView(); draw(); }
+  if (S) {
+    fitS = fitScale();
+    // Groessenaenderung der Buehne (z. B. Drehen des Geraets): Ansicht an die neue Groesse anpassen
+    if (ow > 0 && oh > 0 && cw > 0 && ch > 0 && (Math.abs(cw - ow) > 0.5 || Math.abs(ch - oh) > 0.5)) adaptView(ow, oh, oldFit);
+    clampView(); draw();
+  }
 }
-function fitView(){ fitS = Math.min(cw / S.pz.w, ch / S.pz.h) * 0.94; view.s = fitS; view.tx = (cw - S.pz.w * fitS) / 2; view.ty = (ch - S.pz.h * fitS) / 2; }
+// Querformat-Korrektur: Einpass-Faktor wie bisher 0.94; nur auf flachen Handy-Querformaten etwas knapperer Rand (0.97),
+// damit das Gemaelde den Bereich zwischen oberer Leiste und Farbpalette besser ausfuellt.
+function fitScale(){
+  const m = (window.innerWidth > window.innerHeight && window.innerHeight <= 520) ? 0.97 : 0.94;
+  return Math.min(cw / S.pz.w, ch / S.pz.h) * m;
+}
+// Nach dem Drehen oder einer Groessenaenderung: war das Gemaelde eingepasst, wird es neu eingepasst und zentriert.
+// War hineingezoomt und es wurde nicht gedreht, bleibt die relative Vergroesserung und die Position erhalten (wie bisher).
+// Beim Drehen wird immer neu eingepasst und zentriert.
+function adaptView(ow, oh, oldFit){
+  if (anim && !anim.reveal) anim = null;
+  const turned = (ow > oh) !== (cw > ch);
+  if (turned || !(oldFit > 0) || Math.abs(view.s - oldFit) <= oldFit * 0.01) {
+    view.s = fitS; view.tx = (cw - S.pz.w * fitS) / 2; view.ty = (ch - S.pz.h * fitS) / 2;
+    return;
+  }
+  // Kein Drehen (z. B. Adressleiste): wie bisher Position belassen und relative Vergroesserung erhalten.
+  view.s = fitS * (view.s / oldFit);
+}
+function fitView(){ fitS = fitScale(); view.s = fitS; view.tx = (cw - S.pz.w * fitS) / 2; view.ty = (ch - S.pz.h * fitS) / 2; }
 const maxS = () => Math.max(fitS * 3, 7);
 function clampView(){
   if (!S) return;
@@ -1756,8 +1781,19 @@ function hideSheets(){ ['#story', '#chapter', '#chDone', '#pathFin', '#installHo
 $('#backBtn').onclick = goGallery;
 let galT = 0;
 function onViewport(){ if (S) resize(); else { clearTimeout(galT); galT = setTimeout(() => { placeFilterPanel(); }, 120); } }
-window.addEventListener('resize', onViewport);
-if (window.visualViewport) visualViewport.addEventListener('resize', onViewport);
+// Querformat-Korrektur: Nach Drehen/Groessenaenderung mehrfach nachmessen (Android/TWA aendert die Groesse teils verzoegert).
+let vpLate = [];
+function onViewportSoon(){
+  onViewport();
+  if (!S) return;
+  requestAnimationFrame(() => { if (S) resize(); });
+  vpLate.forEach(clearTimeout);
+  vpLate = [150, 400, 800].map(ms => setTimeout(() => { if (S) resize(); }, ms));
+}
+window.addEventListener('resize', onViewportSoon);
+window.addEventListener('orientationchange', onViewportSoon);
+if (window.visualViewport) visualViewport.addEventListener('resize', onViewportSoon);
+if (window.ResizeObserver) { try { new ResizeObserver(() => { if (S) resize(); }).observe($('#stage')); } catch (e) {} }
 
 // ---------- story mode (Geschichten) ----------
 let storyCtx = null; // { story, idx, pid } while playing a chapter
