@@ -2587,13 +2587,31 @@ body.ux-busy .apphead::after{opacity:1;animation:uxbar .9s linear infinite}
 .zf-empty-t{font-size:15px;line-height:1.5;margin:0 0 14px;color:#3d342a}
 .zf-empty-btn{min-height:44px}
 
-/* Querformat-Korrektur: Auf flachen Handy-Querformaten sind obere Leiste und Farbpalette etwas kompakter (weiterhin gut antippbar),
-   damit die Malflaeche hoeher wird und das Gemaelde zwischen den Leisten groesser erscheint. Hochformat bleibt unveraendert. */
+/* Querformat-Korrektur: Auf flachen Handy-Querformaten ist die obere Leiste etwas kompakter und die Farbpalette steht rechts.
+   Hochformat, Tablets und Desktop bleiben unveraendert. */
 @media (orientation: landscape) and (max-height: 520px) {
   #paint .topbar { padding-top: calc(env(safe-area-inset-top) + 2px); padding-bottom: 3px; }
-  #paint .topbar .iconbtn { width: 40px; height: 40px; border-radius: 20px; }
   #paint .pbar { margin-top: 2px; }
-  #paint .palwrap { padding-top: 3px; padding-bottom: calc(env(safe-area-inset-bottom) + 3px); }
-  #paint #palette { padding-top: 2px; padding-bottom: 2px; }
-  #paint .chip { width: 46px; height: 46px; }
+  /* Variante B: Die Farbpalette steht als schlanke, senkrecht scrollbare Leiste rechts; die Malflaeche links davon
+     bekommt fast die ganze Hoehe unter der kompakten oberen Leiste. Das Gemaelde wird dort komplett und zentriert eingepasst. */
+  #paint.active { display: grid; grid-template-columns: minmax(0, 1fr) calc(72px + env(safe-area-inset-right, 0px)); grid-template-rows: auto minmax(0, 1fr); }
+  #paint .topbar { grid-column: 1 / -1; grid-row: 1; }
+  #paint #stage { grid-column: 1; grid-row: 2; min-width: 0; min-height: 0; margin-left: env(safe-area-inset-left, 0px); }
+  #paint .palwrap {
+    grid-column: 2; grid-row: 2; min-height: 0;
+    padding: 4px env(safe-area-inset-right, 0px) calc(env(safe-area-inset-bottom, 0px) + 4px) 0;
+    display: flex; flex-direction: column;
+    background: #fbf8f3;
+    border-left: 1px solid #eadfcf;
+    box-shadow: -3px 0 10px rgba(60, 45, 25, .07);
+  }
+  #paint #palette {
+    flex: 1 1 auto; min-height: 0; width: 100%;
+    flex-direction: column; align-items: center; justify-content: safe center;
+    gap: 8px; padding: 8px 0;
+    overflow-x: hidden; overflow-y: auto;
+    scroll-snap-type: y proximity;
+    -webkit-overflow-scrolling: touch;
+  }
+  #paint .chip { width: 50px; height: 50px; }
 }
