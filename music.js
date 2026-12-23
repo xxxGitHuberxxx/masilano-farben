@@ -88,7 +88,7 @@
     const load = I && I.loadScriptOnce ? I.loadScriptOnce('music-' + name + '.js')
       : new Promise(function (resolve, reject) {
         const s = document.createElement('script');
-        s.src = 'music-' + name + '.js';
+        s.src = 'music-' + name + '.js?v=1054';
         s.onload = resolve;
         s.onerror = reject;
         document.head.appendChild(s);

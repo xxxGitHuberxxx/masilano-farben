@@ -1420,7 +1420,7 @@
     if (g && !_packSnap[g]) _packSnap[g] = snapPack(g);
     _scriptProm[src] = new Promise((resolve, reject) => {
       const s = document.createElement('script');
-      s.src = src;
+      s.src = src.indexOf('?') >= 0 ? src : (src + '?v=1054');
       s.async = true;
       s.onload = () => { try { mergePackCopies(g); } catch (e) {} resolve(src); };
       s.onerror = () => { delete _scriptProm[src]; try { s.remove(); } catch (e) {} reject(new Error('Failed to load ' + src)); };
