@@ -235,7 +235,7 @@
   EN.paths.pissarro = {
   "title": "The Life of Camille Pissarro",
   "life": "1830–1903",
-  "part": "Parts 1–2 · 1830–1903",
+  "part": "19 stations · 1830–1903",
   "subtitle": "From St. Thomas via Pontoise and Éragny to the Paris boulevards",
   "intro": "Travel with Camille Pissarro through his whole life: from his birth on St. Thomas in 1830 through Venezuela, Paris, Louveciennes, London and Pontoise and the eight Impressionist exhibitions to Éragny, to Neo-Impressionism with Seurat and Signac and back, to the city views from windows in Paris, Rouen, Dieppe and Le Havre, until his death on 13 November 1903.",
   "ending": [

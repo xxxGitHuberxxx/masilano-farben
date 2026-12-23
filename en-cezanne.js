@@ -209,7 +209,7 @@
   EN.paths.cezanne = {
   "title": "Paul Cézanne’s Life Journey",
   "life": "1839–1906",
-  "part": "Parts 1–2 · 1839–1906",
+  "part": "19 stations · 1839–1906",
   "subtitle": "From Aix to Paris and back to Provence, as far as the studio at Les Lauves",
   "intro": "Travel with Paul Cézanne through his whole life: from childhood in Aix-en-Provence and the friendship with Émile Zola, through the law studies, the Académie Suisse in Paris, the dark “couillarde” period, the turn with Camille Pissarro in Pontoise and Auvers, the exhibitions of 1874 and 1877, L’Estaque, Hortense Fiquet and their son Paul, the Jas de Bouffan and the year 1886 – to Montagne Sainte-Victoire, the card players, the apples and still lifes, the exhibition at Ambroise Vollard’s in 1895, the studio at Les Lauves and Cézanne’s death in Aix on 22 October 1906. Short stations, pictures to colour and voices from letters to Émile Bernard and to his son Paul. The bathers and violent early scenes are left aside.",
   "ending": [

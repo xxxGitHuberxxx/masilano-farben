@@ -387,7 +387,7 @@
   "name": "Pierre-Auguste Renoir",
   "title": "Pierre-Auguste Renoirs Lebensweg",
   "life": "1841–1919",
-  "part": "Teil 1 · 1841–1881",
+  "part": "19 Stationen · 1841–1919",
   "subtitle": "Von Limoges zum Déjeuner des canotiers",
   "cover": "rnpromenade",
   "intro": "Pierre-Auguste Renoir wird am 25. Februar 1841 in Limoges geboren. Mit der Familie kommt er nach Paris, lernt als Porzellanmaler und trifft im Atelier Gleyre Monet, Bazille und Sisley. Dieser erste Teil folgt ihm bis zum «Déjeuner des canotiers» um 1881.",

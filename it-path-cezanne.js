@@ -228,7 +228,7 @@
   P.paths.cezanne = {
   "title": "Il percorso di vita di Paul Cézanne",
   "life": "1839–1906",
-  "part": "Parti 1–2 · 1839–1906",
+  "part": "19 stazioni · 1839–1906",
   "subtitle": "Da Aix a Parigi e di nuovo in Provenza, fino allo studio di Les Lauves",
   "intro": "Viaggia con Paul Cézanne attraverso tutta la sua vita: dall’infanzia ad Aix-en-Provence e dall’amicizia con Émile Zola, passando per gli studi di diritto, l’Académie Suisse a Parigi, il periodo scuro detto «couillarde», la svolta con Camille Pissarro a Pontoise e ad Auvers, le mostre del 1874 e del 1877, L’Estaque, Hortense Fiquet e il figlio Paul, il Jas de Bouffan e l’anno 1886 – fino alla montagna Sainte-Victoire, ai giocatori di carte, alle mele e alle nature morte, alla mostra presso Ambroise Vollard nel 1895, allo studio di Les Lauves e alla morte di Cézanne ad Aix il 22 ottobre 1906. Stazioni brevi, quadri da colorare e voci da lettere a Émile Bernard e al figlio Paul. I bagnanti e le scene violente della giovinezza restano da parte.",
   "ending": [

@@ -2949,7 +2949,7 @@ window.FR = {
   "paths": {
     "vangogh": {
       "title": "Le parcours de vie de Van Gogh",
-      "part": "Parties 1–4 · 1880–1890",
+      "part": "29 stations · 1880–1890",
       "subtitle": "Des mineurs jusqu’à Auvers",
       "intro": "Voyage avec Vincent van Gogh à travers les années où il devient peintre : du dessinateur pauvre du bassin houiller belge, en passant par Les Mangeurs de pommes de terre, l’académie d’Anvers et les années claires auprès de Theo à Paris, jusqu’au Sud – à Arles, à l’asile de Saint-Rémy et au dernier atelier d’Auvers-sur-Oise. De brèves stations, des tableaux à peindre et des voix tirées de ses lettres à Theo, à sa sœur Willemien et à des amis. Le parcours de vie couvre 1880 à 1890 – 207 œuvres, ouvertes à jouer dans cette version d’essai.",
       "ending": [
@@ -2961,7 +2961,7 @@ window.FR = {
     },
     "monet": {
       "title": "Le parcours de vie de Monet",
-      "part": "Parties 1–3 · 1856–1926",
+      "part": "24 stations · 1856–1926",
       "subtitle": "Du Havre aux nymphéas de l’Orangerie",
       "intro": "Voyage avec Claude Monet à travers toute sa vie de peintre : des caricatures du Havre, en passant par Camille, Londres, Zaandam et Argenteuil, la gare Saint-Lazare, Vétheuil, la côte, la Riviera, Belle-Île et la Creuse, jusqu’à Giverny – aux meules et aux peupliers, à la cathédrale de Rouen, en Norvège, sur la Tamise et à Venise, et enfin au jardin d’eau et aux grandes décorations de nymphéas. De brèves stations, des tableaux à peindre et des voix tirées de ses lettres.",
       "ending": [
@@ -2973,7 +2973,7 @@ window.FR = {
     },
     "hokusai": {
       "title": "Le parcours de vie de Hokusai",
-      "part": "Parties 1–2 · 1760–1849",
+      "part": "17 stations · 1760–1849",
       "subtitle": "D’Edo aux derniers tableaux d’Obuse",
       "intro": "Voyage avec Katsushika Hokusai à travers toute sa vie : de l’enfance à Edo et de l’apprentissage chez Katsukawa Shunshō, en passant par de nouveaux noms, les surimono et les « Trente-six vues du mont Fuji », jusqu’aux chutes et aux ponts des provinces, aux fleurs et aux oiseaux, aux « Cent vues du Fuji », aux images de poètes et enfin aux peintures tardives d’Obuse. De brèves stations, des tableaux à peindre et une voix tirée de sa postface de 1834. Hokusai meurt en 1849 à Edo.",
       "ending": [

@@ -228,7 +228,7 @@
   P.paths.klimt = {
   "title": "Il percorso di vita di Klimt",
   "life": "1862–1918",
-  "part": "Parti 1–2 · 1862–1918",
+  "part": "18 stazioni · 1862–1918",
   "subtitle": "Da Baumgarten agli ultimi quadri",
   "intro": "Viaggia con Gustav Klimt attraverso tutta la sua vita: dall’infanzia a Baumgarten e dalla Scuola di arti applicate alla Künstler-Compagnie, al Burgtheater e al Kunsthistorisches Museum, alla morte del padre e del fratello nel 1892, alla Secessione e al Fregio di Beethoven, fino agli anni d’oro, alla Kunstschau del 1908, al fregio Stoclet, a Emilie Flöge, ai paesaggi dell’Attersee e del lago di Garda, ai ritratti colorati tardi e a «Morte e vita». Stazioni brevi, quadri da colorare e voci documentate: cartoline e una lettera ad Emilie Flöge, e il discorso della Kunstschau. Klimt muore a Vienna il 6 febbraio 1918.",
   "ending": [

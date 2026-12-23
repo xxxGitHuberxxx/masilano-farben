@@ -653,6 +653,50 @@ body.calm .swlabel{font-size:16px}
   .xpvol{flex:1 1 100%}
 }
 
+/* v1053: einklappbares Musikfenster im Lebensweg, Wiedergabeleiste und klar erkennbare Lautstaerke */
+.xpbar{position:relative;touch-action:pan-x;transition:padding .22s ease}
+.xpcontrols{flex-wrap:nowrap}
+.xpmusic{min-width:0}
+.xpfoldbtn{flex:none;width:44px;height:44px;border:0;border-radius:50%;background:#f3ebdf;color:#6a4a22;display:flex;align-items:center;justify-content:center;padding:0;cursor:pointer;align-self:flex-start}
+.xpfoldbtn svg,.xpgriptext svg{width:22px;height:22px;display:block;transition:transform .22s ease}
+.xpfoldbtn:focus-visible,.xpgrip:focus-visible{outline:2px solid #c79a4e;outline-offset:2px}
+.xpdetails{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:2px 18px;align-items:end;overflow:hidden}
+.xpdetails .xpnote,.xpdetails .xpcredit{grid-column:1 / -1}
+.xpseek{display:flex;flex-direction:column;gap:2px;min-width:0}
+.xpseekhead{display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:13px;color:#5c4a32;margin-top:8px}
+.xpseeklabel,.xpvolhead{display:flex;align-items:center;gap:6px;font-weight:600}
+.xpplayicon,.xpvolicon{width:17px;height:17px;flex:none;color:#6a4a22}
+.xptime{font-variant-numeric:tabular-nums;white-space:nowrap;color:#6a4a22}
+.xpseek input{width:100%;height:32px;accent-color:#152a5c;margin:0}
+.xpvol{min-width:0;flex:none}
+.xpvolhead{font-size:13px;color:#5c4a32;margin-top:8px}
+.xpvolpct{margin-left:auto;font-variant-numeric:tabular-nums;color:#6a4a22;font-weight:600}
+.xpvol input{margin:0}
+.xpgrip{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;width:100%;min-height:36px;margin:6px 0 -6px;padding:4px 0 2px;border:0;background:transparent;color:#8a7761;cursor:pointer;touch-action:none}
+.xpgripbar{display:block;width:44px;height:5px;border-radius:3px;background:#d5c6af}
+.xpgriptext{display:flex;align-items:center;gap:4px;font-size:12px;letter-spacing:.01em}
+.xpgriptext svg{width:16px;height:16px}
+.xpbar.xp-collapsed{padding-top:6px;padding-bottom:6px}
+.xpbar.xp-collapsed .xpdetails,.xpbar.xp-collapsed .xplabel,.xpbar.xp-collapsed .xpkind,.xpbar.xp-collapsed .xpgriptext{display:none}
+.xpbar.xp-collapsed .xptitle{margin-top:0;font-size:14px;line-height:1.25;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.xpbar.xp-collapsed .xpfoldbtn svg{transform:rotate(180deg)}
+.xpbar.xp-collapsed .xpgrip{min-height:14px;margin:0 0 -4px;padding:4px 0 2px}
+.xpbar.xp-dragging{transition:none}
+body.calm .xpfoldbtn{width:52px;height:52px}
+body.calm .xpbar.xp-collapsed .xptitle{font-size:16px}
+@media (max-width:520px){
+  .xpcontrols{gap:10px}
+  .xpdetails{grid-template-columns:minmax(0,1fr);gap:0}
+  .xpvol{flex:none}
+}
+@media (max-height:480px) and (orientation:landscape){
+  .xpbar{padding-top:4px;padding-bottom:4px}
+  .xpdetails{grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:0 18px;max-height:42vh;overflow-y:auto}
+  .xpnote{margin-top:6px}
+  .xpgrip{min-height:28px;margin-top:2px}
+}
+@media (prefers-reduced-motion:reduce){.xpbar,.xpfoldbtn svg{transition:none}}
+
 /* v10.4 home / gallery: colorful, airy, artful */
 .pc .lv.path{background:#c79a4e;color:#152a5c}
 .pc .lv.mittel{background:#c79a4e;color:#152a5c}

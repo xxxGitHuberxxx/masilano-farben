@@ -413,7 +413,7 @@
   "name": "Utagawa Hiroshige",
   "title": "Utagawa Hiroshiges Lebensweg",
   "life": "1797–1858",
-  "part": "Teil 1 · 1797–1835",
+  "part": "19 Stationen · 1797–1858",
   "subtitle": "Von Edo auf den Tōkaidō, zu den 53 Stationen und nach Ōmi",
   "cover": "hgtk45",
   "intro": "Reise mit Utagawa Hiroshige durch die erste Hälfte seines Weges: von der Kindheit in der Feuerwehr von Yayosu in Edo über die Lehre bei Toyohiro, die frühen Ansichten der östlichen Hauptstadt in der Serie «Tōto meisho», die überlieferte Tōkaidō-Reise von 1832 und die Hōeidō-Serie der 53 Stationen bis zu den acht Ansichten von Ōmi in der Mitte der 1830er Jahre. Kurze Stationen und Holzschnitte zum Ausmalen. Dieser erste Teil reicht bis um 1835.",

@@ -450,7 +450,7 @@
   window.PATH_WORKS = (window.PATH_WORKS || []).concat(works);
   var path = (window.PATHS || []).filter(function (p) { return p.id === 'cezanne'; })[0];
   if (!path) return;
-  path.part = "Teil 1–2 · 1839–1906";
+  path.part = "19 Stationen · 1839–1906";
   path.subtitle = "Von Aix nach Paris und zurück in die Provence, bis zum Atelier in Les Lauves";
   path.intro = "Reise mit Paul Cézanne durch sein ganzes Leben: von der Kindheit in Aix-en-Provence und der Freundschaft mit Émile Zola über das Jurastudium, die Académie Suisse in Paris, die dunkle «couillarde»-Zeit, die Wende mit Camille Pissarro in Pontoise und Auvers, die Ausstellungen von 1874 und 1877, L’Estaque, Hortense Fiquet und den Sohn Paul, den Jas de Bouffan und das Jahr 1886 – bis zur Montagne Sainte-Victoire, den Kartenspielern, den Äpfeln und Stillleben, der Ausstellung bei Ambroise Vollard 1895, dem Atelier in Les Lauves und Cézannes Tod in Aix am 22. Oktober 1906. Kurze Stationen, Bilder zum Ausmalen und Stimmen aus Briefen an Émile Bernard und an den Sohn Paul. Die Badenden und gewalttätigen frühen Szenen bleiben ausgespart.";
   path.ending = [

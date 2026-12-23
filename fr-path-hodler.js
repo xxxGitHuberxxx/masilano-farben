@@ -211,7 +211,7 @@
   P.paths.hodler = {
   "title": "Le parcours de vie de Ferdinand Hodler",
   "life": "1853–1918",
-  "part": "Parties 1–2 · 1853–1918",
+  "part": "19 stations · 1853–1918",
   "subtitle": "De Berne à Genève, vers les lacs et jusqu’au mont Blanc",
   "intro": "Voyage avec Ferdinand Hodler à travers toute sa vie : de l’enfance à Berne et de la perte précoce de sa famille, en passant par l’apprentissage chez Ferdinand Sommer à Thoune, la formation chez Barthélemy Menn à Genève, le voyage à Madrid, le réalisme des années 1880 et le tournant symboliste autour de « La Nuit » – que nous mentionnons seulement dans le récit de l’étape – jusqu’aux paysages parallélistes du lac de Thoune et du Léman, aux peintures murales de Iéna et de Hanovre et aux derniers regards depuis le Quai du Mont-Blanc. De courtes étapes, des tableaux à colorier et une voix tirée d’une lettre de 1907. Hodler meurt à Genève le 19 mai 1918.",
   "ending": [

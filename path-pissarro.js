@@ -379,7 +379,7 @@
   "name": "Camille Pissarro",
   "title": "Camille Pissarros Lebensweg",
   "life": "1830–1903",
-  "part": "Teil 1 · 1830–1884",
+  "part": "19 Stationen · 1830–1903",
   "subtitle": "Von St. Thomas zu den Impressionisten-Ausstellungen",
   "cover": "pxjallais",
   "intro": "Camille Pissarro wird am 10. Juli 1830 in Charlotte Amalie auf St. Thomas geboren, damals Dänisch-Westindien. Mit Fritz Melbye geht er nach Venezuela, 1855 nach Paris. Dieser Weg folgt ihm über Louveciennes, die Londoner Jahre und Pontoise bis zur Schwelle von Éragny um 1884.",

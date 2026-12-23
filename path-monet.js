@@ -386,7 +386,7 @@
   "name": "Claude Monet",
   "title": "Monets Lebensweg",
   "life": "1840–1926",
-  "part": "Teil 1 · 1856–1874",
+  "part": "24 Stationen · 1856–1926",
   "subtitle": "Von Le Havre bis zur ersten Impressionisten-Ausstellung",
   "cover": "sunrise",
   "intro": "Reise mit Claude Monet durch die Jahre, in denen er zum Impressionisten wird: von den Karikaturen in Le Havre und den ersten Landschaften mit Boudin über Paris, Fontainebleau und Camille, über die Seine mit Renoir, das Exil in London und die Mühlen von Zaandam bis nach Argenteuil – zum Sonnenaufgang im Hafen und zur ersten Impressionisten-Ausstellung 1874. Kurze Stationen, Bilder zum Ausmalen und Stimmen aus seinen Briefen an Bazille und Pissarro. Dieser erste Teil umfasst 1856 bis 1874.",

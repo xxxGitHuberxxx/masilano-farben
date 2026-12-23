@@ -215,7 +215,7 @@
   P.paths.hiroshige = {
   "title": "El camino de vida de Utagawa Hiroshige",
   "life": "1797–1858",
-  "part": "Partes 1–2 · 1797–1858",
+  "part": "19 estaciones · 1797–1858",
   "subtitle": "De Edo por el Tōkaidō y la Kisokaidō, a las provincias y las Cien vistas de Edo",
   "intro": "Viaja con Utagawa Hiroshige por toda su vida: desde la infancia en el cuerpo de bomberos de Yayosu en Edo, pasando por el aprendizaje con Toyohiro, las primeras vistas de la capital oriental, el viaje al Tōkaidō de 1832 según la tradición y la serie Hōeidō de las 53 estaciones, las ocho vistas de Ōmi, la Kisokaidō desde hacia 1835, los lugares famosos de las más de sesenta provincias y las Cien vistas famosas de Edo, hasta la muerte de Hiroshige en Edo el 12 de octubre de 1858. Estaciones breves y xilografías para pintar.",
   "ending": [

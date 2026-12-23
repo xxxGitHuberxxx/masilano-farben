@@ -1,4 +1,4 @@
-// Van Goghs Lebensweg, Teil 1–4 (1880–1890). Texts: de-CH, no sharp s.
+// Van Goghs Lebensweg, 29 Stationen (1880–1890). Texts: de-CH, no sharp s.
 // Letter quotes: self-translated from the original Dutch/French of the 2009 edition
 // (official letter numbers and dates). Originals are public domain; modern translations were not copied.
 window.PATH_WORKS = (window.PATH_WORKS || []).concat([
@@ -601,7 +601,7 @@ window.PATHS = (window.PATHS || []).concat([
   name: 'Vincent van Gogh',
   title: 'Van Goghs Lebensweg',
   life: '1853–1890',
-  part: 'Teil 1–4 · 1880–1890',
+  part: '29 Stationen · 1880–1890',
   subtitle: 'Von den Bergleuten bis nach Auvers',
   cover: 'almond',
   musicPack: 'vangogh',

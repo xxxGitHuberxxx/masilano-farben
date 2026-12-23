@@ -441,7 +441,7 @@
   window.PATH_WORKS = (window.PATH_WORKS || []).concat(works);
   var path = (window.PATHS || []).filter(function (p) { return p.id === 'hodler'; })[0];
   if (!path) return;
-  path.part = "Teil 1–2 · 1853–1918";
+  path.part = "19 Stationen · 1853–1918";
   path.subtitle = "Von Bern nach Genf, zu den Seen und zum Mont Blanc";
   path.intro = "Reise mit Ferdinand Hodler durch sein ganzes Leben: von der Kindheit in Bern und dem frühen Verlust der Familie über die Lehre bei Ferdinand Sommer in Thun, die Ausbildung bei Barthélemy Menn in Genf, die Reise nach Madrid, den Realismus der 1880er Jahre und den symbolistischen Durchbruch um «Die Nacht» – die wir nur in der Stationsgeschichte erwähnen – bis zu den parallelistischen Landschaften vom Thuner- und vom Genfersee, den Wandbildern in Jena und Hannover und den letzten Blicken vom Quai du Mont-Blanc. Kurze Stationen, Bilder zum Ausmalen und eine Stimme aus einem Brief von 1907. Hodler stirbt am 19. Mai 1918 in Genf.";
   path.ending = [

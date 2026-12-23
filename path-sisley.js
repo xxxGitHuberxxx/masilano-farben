@@ -403,7 +403,7 @@
   "name": "Sisley",
   "title": "Alfred Sisleys Lebensweg",
   "life": "1839–1899",
-  "part": "Teil 1 · 1839–1880",
+  "part": "19 Stationen · 1839–1899",
   "subtitle": "Von Paris nach Veneux-Nadon",
   "cover": "syterrace",
   "intro": "Alfred Sisley wird am 30. Oktober 1839 in Paris geboren, als Sohn britischer Eltern. Dieser Weg folgt ihm von der Handelslehre in London und dem Atelier Gleyre mit Monet, Renoir und Bazille über die frühen Bilder in Fontainebleau und Marlotte, die Familie mit Eugénie, den Krieg von 1870/71 und die Jahre in Louveciennes und Marly bis zur Flut von 1876 und zum Umzug an den Loing 1880.",

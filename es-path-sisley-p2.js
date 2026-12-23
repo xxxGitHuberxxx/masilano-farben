@@ -276,7 +276,7 @@
   P.paths = P.paths || {};
   P.paths.sisley = {
   "title": "El camino de vida de Alfred Sisley",
-  "part": "Partes 1–2 · 1839–1899",
+  "part": "19 estaciones · 1839–1899",
   "subtitle": "De París a Moret-sur-Loing",
   "intro": "Acompaña a Alfred Sisley a lo largo de toda su vida: desde su nacimiento en París en 1839, pasando por el taller de Gleyre, Louveciennes, Marly y la inundación de 1876, hasta los años junto al Sena y el Loing cerca de Moret, la iglesia de Moret, el viaje a Gales en 1897 y su muerte en 1899.",
   "ending": [

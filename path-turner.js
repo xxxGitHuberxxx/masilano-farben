@@ -355,7 +355,7 @@
   "name": "J. M. W. Turner",
   "title": "J. M. W. Turners Lebensweg",
   "life": "1775–1851",
-  "part": "Teil 1 · 1775–1819",
+  "part": "19 Stationen · 1775–1851",
   "subtitle": "Von Covent Garden über die Alpen an den Rhein",
   "cover": "tufishermen",
   "intro": "Joseph Mallord William Turner wird am 23. April 1775 in der Maiden Lane 21 in Covent Garden geboren, als Sohn eines Barbiers, und am 14. Mai in der Kirche St. Paul in Covent Garden getauft. Dieser Weg folgt ihm von den Royal Academy Schools und den frühen Aquarellen über das erste Ölbild 1796, die Aufnahme in die Royal Academy 1802 und die erste Reise auf den Kontinent bis an die Schwelle der Italienreise 1819.",

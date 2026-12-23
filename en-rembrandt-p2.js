@@ -245,7 +245,7 @@
   EN.paths.rembrandt = {
   "title": "The Life of Rembrandt",
   "life": "1606–1669",
-  "part": "Parts 1–2 · 1606–1669",
+  "part": "19 stations · 1606–1669",
   "subtitle": "From the mill in Leiden to the Westerkerk",
   "intro": "Travel with Rembrandt Harmenszoon van Rijn through his whole life: from his birth in Leiden in 1606, through his training, his success in Amsterdam, Saskia and the Night Watch, to Titus, Hendrickje, the insolvency, the Rozengracht, the Syndics, the late self-portraits and his death in 1669.",
   "ending": [

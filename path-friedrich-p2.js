@@ -439,7 +439,7 @@
   window.PATH_WORKS = (window.PATH_WORKS || []).concat(works);
   var path = (window.PATHS || []).filter(function (p) { return p.id === 'friedrich'; })[0];
   if (!path) return;
-  path.part = "Teil 1–2 · 1774–1840";
+  path.part = "19 Stationen · 1774–1840";
   path.subtitle = "Von Greifswald nach Dresden";
   path.intro = "Caspar David Friedrich wird am 5. September 1774 in Greifswald geboren. Der Weg folgt ihm von der Kindheit an der Ostsee und der Akademie in Kopenhagen nach Dresden, zu Rügen, dem Tetschener Altar und dem Mönch am Meer. Danach geht es weiter mit der Heirat mit Caroline 1818, den Kindern, dem Wanderer, dem Eismeer, den Mondbetrachtern und dem Riesengebirge bis zu den stillen späten Jahren und seinem Tod 1840 in Dresden.";
   path.ending = [

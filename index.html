@@ -6,8 +6,8 @@
 <meta name="theme-color" content="#101c34">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <title>Meisterwerke – Malen nach Zahlen</title>
-<link rel="stylesheet" href="style.css?v=1052">
-<link rel="stylesheet" href="beta.css?v=1052">
+<link rel="stylesheet" href="style.css?v=1053">
+<link rel="stylesheet" href="beta.css?v=1053">
 <link rel="preload" href="fonts/GreatVibes.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
 <link rel="icon" href="icons/favicon-32.png" type="image/png" sizes="32x32">
@@ -223,13 +223,29 @@
         <div id="musicKind" class="xpkind"></div>
         <div id="musicTitle" class="xptitle"></div>
       </div>
+      <button type="button" id="musicFoldBtn" class="xpfoldbtn" aria-expanded="true" aria-controls="xpDetails" data-i18n-aria="musicCollapseAria" aria-label="Musikfenster einklappen">
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 15l6-6 6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </button>
+    </div>
+    <div id="xpDetails" class="xpdetails">
+      <div class="xpseek">
+        <div class="xpseekhead">
+          <span class="xpseeklabel"><svg class="xpplayicon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 4.5v15l12-7.5z" fill="currentColor"/></svg><span data-i18n="musicSeek">Wiedergabe</span></span>
+          <span class="xptime" aria-hidden="true"><span id="musicPos">0:00</span> / <span id="musicDur">0:00</span></span>
+        </div>
+        <input type="range" id="musicSeek" min="0" max="1000" value="0" step="1" data-i18n-aria="musicSeekAria" aria-label="Wiedergabeposition der Musik">
+      </div>
       <label class="xpvol">
-        <span data-i18n="musicVol">Lautstärke</span>
+        <span class="xpvolhead"><svg class="xpvolicon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5H4z" fill="currentColor"/><path d="M15.5 8.5a5 5 0 0 1 0 7M18 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span data-i18n="musicVol">Lautstärke</span><span id="musicVolPct" class="xpvolpct">40 %</span></span>
         <input type="range" id="musicVol" min="0" max="100" value="40" data-i18n-aria="musicVolAria" aria-label="Lautstärke der Hintergrundmusik">
       </label>
+      <p id="musicNote" class="xpnote"></p>
+      <p id="musicCredit" class="xpcredit"></p>
     </div>
-    <p id="musicNote" class="xpnote"></p>
-    <p id="musicCredit" class="xpcredit"></p>
+    <button type="button" id="musicGrip" class="xpgrip" aria-expanded="true" aria-controls="xpDetails" data-i18n-aria="musicCollapseAria" aria-label="Musikfenster einklappen">
+      <span class="xpgripbar" aria-hidden="true"></span>
+      <span class="xpgriptext"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 15l6-6 6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span data-i18n="musicCollapseHint">Nach oben schieben zum Einklappen</span></span>
+    </button>
   </div>
   <div class="chscroll">
     <header id="pathHead" class="chhead"></header>
@@ -550,12 +566,12 @@
   </div>
 </div>
 
-<script src="beta-config.js?v=1052"></script>
-<script src="beta-save.js?v=1052"></script>
-<script src="paintings.js?v=1052"></script>
-<script src="story.js?v=1052"></script>
-<script src="path-index.js?v=1052"></script>
-<script src="beta-prune.js?v=1052"></script>
+<script src="beta-config.js?v=1053"></script>
+<script src="beta-save.js?v=1053"></script>
+<script src="paintings.js?v=1053"></script>
+<script src="story.js?v=1053"></script>
+<script src="path-index.js?v=1053"></script>
+<script src="beta-prune.js?v=1053"></script>
 <script data-src="path-vangogh.js"></script>
 <script data-src="music-vangogh.js"></script>
 <script data-src="path-monet.js"></script>
@@ -731,12 +747,12 @@
 <script data-src="es-content.js"></script>
 <script data-src="fr-content.js"></script>
 <script data-src="it-content.js"></script>
-<script src="i18n.js?v=1052"></script>
-<script src="levels.js?v=1052"></script>
-<script src="unlock-config.js?v=1052"></script>
-<script src="unlock.js?v=1052"></script>
-<script src="app.js?v=1052"></script>
-<script src="beta.js?v=1052"></script>
+<script src="i18n.js?v=1053"></script>
+<script src="levels.js?v=1053"></script>
+<script src="unlock-config.js?v=1053"></script>
+<script src="unlock.js?v=1053"></script>
+<script src="app.js?v=1053"></script>
+<script src="beta.js?v=1053"></script>
 <script>
 /* v10.28: if a mixed cache leaves raw i18n keys in the UI, restore markup fallbacks. */
 (function(){

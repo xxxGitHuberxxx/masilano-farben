@@ -514,7 +514,7 @@
   var path = (window.PATHS || []).filter(function (p) { return p.id === 'hokusai'; })[0];
   if (!path) return;
 
-  path.part = "Teil 1–2 · 1760–1849";
+  path.part = "17 Stationen · 1760–1849";
   path.subtitle = "Von Edo bis zu den letzten Bildern in Obuse";
   path.intro = "Reise mit Katsushika Hokusai durch sein ganzes Leben: von der Kindheit in Edo und der Lehre bei Katsukawa Shunshō über neue Namen, Surimono und die «Sechsunddreissig Ansichten des Berges Fuji» bis zu den Wasserfällen und Brücken der Provinzen, zu Blumen und Vögeln, zu den «Hundert Ansichten des Fuji», zu den Dichterbildern und schliesslich zu den späten Malereien in Obuse. Kurze Stationen, Bilder zum Ausmalen und eine Stimme aus seiner Nachschrift von 1834. Hokusai stirbt 1849 in Edo.";
   path.ending = [

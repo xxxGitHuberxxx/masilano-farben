@@ -188,7 +188,7 @@
   P.paths.turner = {
   "title": "Il percorso di vita di J. M. W. Turner",
   "life": "1775–1851",
-  "part": "Parti 1–2 · 1775–1851",
+  "part": "19 stazioni · 1775–1851",
   "subtitle": "Da Covent Garden, per Venezia e il Rigi, a Chelsea",
   "intro": "Viaggia con J. M. W. Turner per tutta la sua vita: dalla nascita a Covent Garden nel 1775, attraverso la Royal Academy, il Galles, le Alpi e il Reno, fino ai viaggi in Italia, a Petworth, all’incendio del Parlamento, a Venezia, alla Fighting Temeraire, agli acquerelli svizzeri e a Pioggia, vapore e velocità, fino alla sua morte il 19 dicembre 1851 a Chelsea.",
   "ending": [

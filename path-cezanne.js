@@ -405,7 +405,7 @@
   "name": "Paul Cézanne",
   "title": "Paul Cézannes Lebensweg",
   "life": "1839–1906",
-  "part": "Teil 1 · 1839–1886",
+  "part": "19 Stationen · 1839–1906",
   "subtitle": "Von Aix nach Paris, zu Pissarro und zurück in die Provence",
   "cover": "czbay85",
   "intro": "Reise mit Paul Cézanne durch die erste Hälfte seines Weges: von der Kindheit in Aix-en-Provence und der Freundschaft mit Émile Zola über das Jurastudium, die Académie Suisse in Paris, die dunkle «couillarde»-Zeit, die Wende mit Camille Pissarro in Pontoise und Auvers, die Ausstellungen von 1874 und 1877, L’Estaque, Hortense Fiquet und den Sohn Paul, den Jas de Bouffan bis zum Jahr 1886 – dem Roman «L’Œuvre», der Heirat und dem Tod des Vaters. Kurze Stationen und Bilder zum Ausmalen. Die Badenden und gewalttätigen frühen Szenen bleiben ausgespart. Dieser erste Teil reicht bis 1886.",

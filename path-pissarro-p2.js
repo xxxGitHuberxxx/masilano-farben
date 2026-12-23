@@ -455,7 +455,7 @@
   window.PATH_WORKS = (window.PATH_WORKS || []).concat(works);
   var path = (window.PATHS || []).filter(function (p) { return p.id === 'pissarro'; })[0];
   if (!path) return;
-  path.part = "Teil 1–2 · 1830–1903";
+  path.part = "19 Stationen · 1830–1903";
   path.subtitle = "Von St. Thomas über Pontoise und Éragny zu den Pariser Boulevards";
   path.intro = "Reise mit Camille Pissarro durch sein ganzes Leben: von der Geburt auf St. Thomas 1830 über Venezuela, Paris, Louveciennes, London und Pontoise und die acht Impressionisten-Ausstellungen nach Éragny, zum Neoimpressionismus mit Seurat und Signac und zurück, zu den Stadtbildern aus den Fenstern von Paris, Rouen, Dieppe und Le Havre, bis zu seinem Tod am 13. November 1903.";
   path.ending = [

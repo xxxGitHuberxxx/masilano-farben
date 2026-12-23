@@ -449,7 +449,7 @@
   var path = (window.PATHS || []).filter(function (p) { return p.id === 'monet'; })[0];
   if (!path) return;
 
-  path.part = "Teil 1–3 · 1856–1926";
+  path.part = "24 Stationen · 1856–1926";
   path.subtitle = "Von Le Havre bis zu den Seerosen der Orangerie";
   path.intro = "Reise mit Claude Monet durch sein ganzes Malerleben: von den Karikaturen in Le Havre über Camille, London, Zaandam und Argenteuil, über den Bahnhof Saint-Lazare, Vétheuil, die Küste, die Riviera, Belle-Île und die Creuse bis nach Giverny – zu den Getreideschobern und Pappeln, zur Kathedrale von Rouen, nach Norwegen, an die Themse und nach Venedig, und schliesslich zum Wassergarten und den grossen Seerosendekorationen. Kurze Stationen, Bilder zum Ausmalen und Stimmen aus seinen Briefen.";
   path.ending = [

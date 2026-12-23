@@ -217,7 +217,7 @@
   P.paths = P.paths || {};
   P.paths.rembrandt = {
   "title": "Il percorso di vita di Rembrandt",
-  "part": "Parti 1–2 · 1606–1669",
+  "part": "19 stazioni · 1606–1669",
   "subtitle": "Dal mulino di Leida alla Westerkerk",
   "intro": "Accompagna Rembrandt Harmenszoon van Rijn per tutta la sua vita: dalla nascita a Leida nel 1606, attraverso gli anni di apprendistato, il successo ad Amsterdam, Saskia e la Ronda di notte, fino a Titus, Hendrickje, il fallimento, la Rozengracht, i sindaci, gli ultimi autoritratti e la sua morte nel 1669.",
   "ending": [

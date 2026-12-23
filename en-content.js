@@ -1860,7 +1860,7 @@ window.EN = {
   "paths": {
     "vangogh": {
       "title": "Van Gogh’s Life Journey",
-      "part": "Parts 1–4 · 1880–1890",
+      "part": "29 stations · 1880–1890",
       "subtitle": "From the miners to Auvers",
       "intro": "Travel with Vincent van Gogh through the years in which he becomes a painter: from the poor draughtsman in the Belgian coal country, by way of the Potato Eaters, the academy in Antwerp and the bright years with Theo in Paris, down to the south – to Arles, to the asylum of Saint-Rémy and to the last studio in Auvers-sur-Oise. Short stations, pictures to colour, and voices from his letters to Theo, to his sister Willemien and to friends. The life journey covers 1880 to 1890 – 207 works, open to play in this test version.",
       "ending": [

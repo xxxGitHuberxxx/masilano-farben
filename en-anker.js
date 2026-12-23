@@ -210,7 +210,7 @@
   EN.paths.anker = {
   "title": "Albert Anker’s Life Journey",
   "life": "1831–1910",
-  "part": "Parts 1–2 · 1831–1910",
+  "part": "18 stations · 1831–1910",
   "subtitle": "From Ins to Paris and back to Ins",
   "intro": "Travel with Albert Anker through his whole life: from childhood in Ins and school years in Neuchâtel, through theology studies, training with Charles Gleyre in Paris, family and the years on the Grand Council, to the Gotthelf illustrations, the watercolours after the stroke of 1901 and his death in Ins on 16 July 1910. Short stations, pictures to colour and documented voices from letters and a diary.",
   "ending": [

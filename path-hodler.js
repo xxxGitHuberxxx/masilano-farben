@@ -403,7 +403,7 @@
   "name": "Ferdinand Hodler",
   "title": "Ferdinand Hodlers Lebensweg",
   "life": "1853–1918",
-  "part": "Teil 1 · Bis um 1900",
+  "part": "19 Stationen · Bis um 1900",
   "subtitle": "Von Bern nach Genf, nach Madrid und zum Durchbruch",
   "cover": "hevordes",
   "intro": "Reise mit Ferdinand Hodler durch die erste Hälfte seines Weges: von der Kindheit in Bern und dem frühen Verlust der Familie über die Lehre bei Ferdinand Sommer in Thun, die Ausbildung bei Barthélemy Menn in Genf, die Reise nach Madrid, den Realismus der 1880er Jahre und den symbolistischen Durchbruch um «Die Nacht» – die wir nur in der Stationsgeschichte erwähnen – bis zur Anerkennung um 1900. Kurze Stationen und Bilder zum Ausmalen. Dieser erste Teil reicht bis um 1900.",

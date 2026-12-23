@@ -480,7 +480,7 @@
   window.PATH_WORKS = (window.PATH_WORKS || []).concat(works);
   var path = (window.PATHS || []).filter(function (p) { return p.id === 'hiroshige'; })[0];
   if (!path) return;
-  path.part = "Teil 1–2 · 1797–1858";
+  path.part = "19 Stationen · 1797–1858";
   path.subtitle = "Von Edo auf den Tōkaidō und die Kisokaidō, zu den Provinzen und den Hundert Ansichten von Edo";
   path.intro = "Reise mit Utagawa Hiroshige durch sein ganzes Leben: von der Kindheit in der Feuerwehr von Yayosu in Edo über die Lehre bei Toyohiro, die frühen Ansichten der östlichen Hauptstadt, die überlieferte Tōkaidō-Reise von 1832 und die Hōeidō-Serie der 53 Stationen, die acht Ansichten von Ōmi, die Kisokaidō ab etwa 1835, die berühmten Orte der über sechzig Provinzen und die Hundert berühmten Ansichten von Edo bis zu Hiroshiges Tod in Edo am 12. Oktober 1858. Kurze Stationen und Holzschnitte zum Ausmalen.";
   path.ending = [

@@ -142,6 +142,12 @@
         fadeTo(targetGain(), fadeMs());
       } catch (e) {}
     });
+    ['timeupdate', 'loadedmetadata', 'durationchange', 'seeked', 'play', 'pause'].forEach(function (ev) {
+      audio.addEventListener(ev, function () {
+        if (ev === 'loadedmetadata' && pendingSeek != null) applyPendingSeek();
+        updateSeekUi();
+      });
+    });
     audio.addEventListener('error', function () {
       if (!usingFallback && currentFile) {
         usingFallback = true;
@@ -230,6 +236,7 @@
       return;
     }
     const change = file !== currentFile;
+    if (change) pendingSeek = null;
     currentFile = file;
     usingFallback = false;
     if (!enabled || !gesture || !pathActive || !file) {
@@ -277,6 +284,7 @@
     renderBar(tr);
     if (tr && pathActive) switchFile(tr.file);
     else if (!tr && audio) stopAudio();
+    if (tr && (!audio || !audio.src || audio.src.indexOf(tr.file + '.') === -1)) preloadMeta(tr.file);
   }
 
   function firstStationId(path) {
@@ -294,6 +302,7 @@
       return Promise.resolve(null);
     }
     showBarPending();
+    setCollapsed(false); // v1053: beim Oeffnen des Lebenswegs ist das Musikfenster aufgeklappt
     return ensurePack(path).then(function (pack) {
       if (currentPath !== path) return pack;
       if (!pack) { pathActive = false; hideBar(); return pack; }
@@ -317,19 +326,24 @@
     const root = document.querySelector('#path .chscroll');
     const nodes = document.querySelectorAll('#pathList .pstat');
     if (!root || !nodes.length || !window.IntersectionObserver) return;
-    io = new IntersectionObserver(function (entries) {
-      let best = null, br = 0;
-      entries.forEach(function (en) {
-        if (en.isIntersecting && en.intersectionRatio >= br) {
-          br = en.intersectionRatio;
-          best = en.target;
-        }
-      });
-      if (!best || br < 0.28) return;
+    // v1053: Massstab ist der sichtbare Anteil des Lesebereichs (nicht der Anteil der Station).
+    // Vorher gewann die Station mit dem groessten Anteil an sich selbst und brauchte >= 28 % davon;
+    // lange Stationen, die hoeher als etwa das 3,5-Fache des Lesebereichs sind, erreichten das nie,
+    // sodass die Musik der vorigen Station stehen blieb (z. B. Station 3, 4, 6, 8, 10-12).
+    io = new IntersectionObserver(function () {
       if (Date.now() < ioLockUntil) return;
+      const rr = root.getBoundingClientRect();
+      if (!rr.height) return;
+      let best = null, bv = 0;
+      nodes.forEach(function (n) {
+        const r = n.getBoundingClientRect();
+        const vis = Math.min(r.bottom, rr.bottom) - Math.max(r.top, rr.top);
+        if (vis > bv) { bv = vis; best = n; }
+      });
+      if (!best || bv < rr.height * 0.28) return;
       const id = best.getAttribute('data-station');
       if (id && id !== currentStation) setStation(currentPath, id, { fromObserver: true });
-    }, { root: root, threshold: [0.28, 0.45, 0.6, 0.8] });
+    }, { root: root, threshold: [0, 0.05, 0.1, 0.15, 0.2, 0.28, 0.45, 0.6, 0.8, 1] });
     nodes.forEach(function (n) { io.observe(n); });
   }
   function disconnectIo() {
@@ -359,6 +373,7 @@
     const title = document.getElementById('musicTitle');
     const note = document.getElementById('musicNote');
     const credit = document.getElementById('musicCredit');
+    updateSeekUi();
     if (!tr) {
       if (kind) kind.textContent = '';
       if (title) title.textContent = '';
@@ -388,9 +403,193 @@
     const v1 = document.getElementById('musicVol');
     const v2 = document.getElementById('setMusicVol');
     const pct = Math.round(volume * 100);
+    const vp = document.getElementById('musicVolPct');
+    if (vp) vp.textContent = pct + ' %';
+    const vi = document.querySelector('#xpBar .xpvolicon');
+    if (vi) vi.classList.toggle('muted', pct === 0);
     if (v1 && document.activeElement !== v1) v1.value = String(pct);
     if (v2 && document.activeElement !== v2) v2.value = String(pct);
   }
+
+
+  // ---- v1053: Wiedergabeleiste (Fortschritt, vor-/zurueckspulen) ----
+  let pendingSeek = null; // Sekunden, falls die Dauer noch nicht bekannt ist
+  let seekActive = false;
+  function fmtTime(sec) {
+    if (!isFinite(sec) || sec < 0) sec = 0;
+    sec = Math.floor(sec);
+    const m = Math.floor(sec / 60), s = sec % 60;
+    return m + ':' + (s < 10 ? '0' : '') + s;
+  }
+  // Chrome meldet fuer die Opus-Dateien die Dauer Infinity; dann gilt die bekannte Spieldauer der Datei.
+  const KNOWN_DUR = {
+    'chorale.opus': 120.0, 'chorale.m4a': 120.0,
+    'traeumerei.opus': 120.0, 'traeumerei.m4a': 120.0,
+    'bach-em.opus': 120.8, 'bach-em.m4a': 120.8,
+    'nocturne-op9.opus': 120.0, 'nocturne-op9.m4a': 120.0,
+    'gymnopedie.opus': 120.0, 'gymnopedie.m4a': 120.0,
+    'tannhauser.opus': 118.0, 'tannhauser.m4a': 118.0,
+    'berceuse.opus': 120.0, 'berceuse.m4a': 120.0,
+    'nocturne-op15.opus': 120.0, 'nocturne-op15.m4a': 120.0,
+    'nocturne-op72.opus': 120.0, 'nocturne-op72.m4a': 120.0
+  };
+  function seekDuration() {
+    const a = audio;
+    if (!a || !currentFile) return 0;
+    if (isFinite(a.duration) && a.duration > 0) return a.duration;
+    if (!a.src || a.readyState < 1) return 0;
+    const m = a.src.match(/music\/([^\/?#]+\.(?:opus|m4a))/);
+    return (m && KNOWN_DUR[m[1]]) || 0;
+  }
+  function updateSeekUi() {
+    const seek = document.getElementById('musicSeek');
+    const pos = document.getElementById('musicPos');
+    const durEl = document.getElementById('musicDur');
+    const dur = seekDuration();
+    let cur = 0;
+    if (audio && currentFile) cur = pendingSeek != null ? pendingSeek : (audio.currentTime || 0);
+    if (dur && cur > dur) cur = dur;
+    if (pos) pos.textContent = fmtTime(cur);
+    if (durEl) durEl.textContent = fmtTime(dur);
+    if (!seek) return;
+    seek.disabled = !currentFile;
+    if (!seekActive) seek.value = String(dur ? Math.round(cur / dur * 1000) : 0);
+    seek.setAttribute('aria-valuetext', fmtTime(cur) + ' / ' + fmtTime(dur));
+  }
+  function seekTo(sec) {
+    if (!currentFile) return;
+    const a = getAudio();
+    const dur = seekDuration();
+    if (!dur) {
+      // Noch keine Metadaten: Quelle laden und Position danach setzen.
+      pendingSeek = Math.max(0, sec);
+      if (!a.src || a.src.indexOf(currentFile + '.') === -1) {
+        usingFallback = false;
+        a.src = srcFor(currentFile, false);
+      }
+      try { a.preload = 'metadata'; a.load(); } catch (e) {}
+      updateSeekUi();
+      return;
+    }
+    pendingSeek = null;
+    sec = Math.max(0, Math.min(dur, sec));
+    if (sec >= dur - 0.05) sec = 0; // ganz am Ende: sauber von vorn
+    try {
+      if (typeof a.fastSeek === 'function' && Math.abs((a.currentTime || 0) - sec) > 5) a.fastSeek(sec);
+      else a.currentTime = sec;
+    } catch (e) { try { a.currentTime = sec; } catch (e2) {} }
+    updateSeekUi();
+  }
+  // v1053: Dauer fuer die Wiedergabeleiste laden, ohne Ton zu starten (nur Metadaten).
+  let metaFile = null;
+  function preloadMeta(file) {
+    if (!file || metaFile === file) return;
+    if (audio && audio.src && audio.src.indexOf(file + '.') !== -1) return;
+    metaFile = file;
+    try {
+      const a = getAudio();
+      if (!a.paused) return;
+      usingFallback = false;
+      a.preload = 'metadata';
+      a.src = srcFor(file, false);
+      a.load();
+    } catch (e) {}
+  }
+  function applyPendingSeek() {
+    if (pendingSeek == null) return;
+    const v = pendingSeek;
+    pendingSeek = null;
+    seekTo(v);
+  }
+  function seekFromSlider(commit) {
+    const seek = document.getElementById('musicSeek');
+    if (!seek) return;
+    const dur = seekDuration();
+    const ratio = Math.max(0, Math.min(1, (+seek.value) / 1000));
+    if (!dur) { updateSeekUi(); return; }
+    const sec = ratio <= 0.015 ? 0 : ratio * dur; // ganz links = sauber von vorn
+    if (commit) { seekActive = false; seekTo(sec); }
+    else {
+      // waehrend des Ziehens nur die Anzeige mitfuehren
+      const pos = document.getElementById('musicPos');
+      if (pos) pos.textContent = fmtTime(sec);
+    }
+  }
+
+  // ---- v1053: Musikfenster ein- und ausklappen ----
+  let collapsed = false;
+  function setCollapsed(on) {
+    collapsed = !!on;
+    const bar = document.getElementById('xpBar');
+    if (!bar) return;
+    bar.classList.toggle('xp-collapsed', collapsed);
+    const det = document.getElementById('xpDetails');
+    if (det) det.setAttribute('aria-hidden', collapsed ? 'true' : 'false');
+    ['musicFoldBtn', 'musicGrip'].forEach(function (id) {
+      const el = document.getElementById(id);
+      if (!el) return;
+      el.setAttribute('aria-expanded', collapsed ? 'false' : 'true');
+      const key = collapsed ? 'musicExpandAria' : 'musicCollapseAria';
+      el.setAttribute('data-i18n-aria', key);
+      el.setAttribute('aria-label', t(key));
+    });
+    const grip = document.getElementById('musicGrip');
+    const gt = grip && grip.querySelector('.xpgriptext span');
+    if (gt && !collapsed) gt.textContent = t('musicCollapseHint');
+  }
+  function toggleCollapsed() { setCollapsed(!collapsed); }
+
+  function bindPanel() {
+    const bar = document.getElementById('xpBar');
+    if (!bar || bar.__xpBound) return;
+    bar.__xpBound = true;
+    ['musicFoldBtn', 'musicGrip'].forEach(function (id) {
+      const el = document.getElementById(id);
+      if (el) el.addEventListener('click', function (e) {
+        if (swipeSuppressClick) { swipeSuppressClick = false; e.preventDefault(); return; }
+        toggleCollapsed();
+      });
+    });
+    // Tipp auf die kompakte Leiste (ausser auf den Schalter) klappt wieder auf.
+    bar.addEventListener('click', function (e) {
+      if (!collapsed) return;
+      if (swipeSuppressClick) { swipeSuppressClick = false; return; }
+      if (e.target.closest && e.target.closest('#musicToggle, #musicFoldBtn, #musicGrip, input')) return;
+      setCollapsed(false);
+    });
+    const seek = document.getElementById('musicSeek');
+    if (seek) {
+      seek.addEventListener('pointerdown', function () { seekActive = true; gesture = true; });
+      seek.addEventListener('input', function () { seekActive = true; seekFromSlider(false); });
+      seek.addEventListener('change', function () { seekFromSlider(true); });
+      seek.addEventListener('pointerup', function () { setTimeout(function () { if (seekActive) seekFromSlider(true); }, 0); });
+      seek.addEventListener('pointercancel', function () { seekActive = false; updateSeekUi(); });
+      seek.addEventListener('blur', function () { if (seekActive) seekFromSlider(true); });
+    }
+    // Wischgeste: nach oben = einklappen, nach unten = aufklappen.
+    let sw = null;
+    bar.addEventListener('pointerdown', function (e) {
+      if (e.target.closest && e.target.closest('input')) { sw = null; return; }
+      if (e.pointerType === 'mouse' && e.button !== 0) return;
+      sw = { id: e.pointerId, x: e.clientX, y: e.clientY, t: Date.now(), done: false };
+    });
+    bar.addEventListener('pointermove', function (e) {
+      if (!sw || sw.id !== e.pointerId || sw.done) return;
+      const dy = e.clientY - sw.y, dx = e.clientX - sw.x;
+      if (Math.abs(dy) > 28 && Math.abs(dy) > Math.abs(dx) * 1.3) {
+        sw.done = true;
+        swipeSuppressClick = true;
+        if (dy < 0 && !collapsed) setCollapsed(true);
+        else if (dy > 0 && collapsed) setCollapsed(false);
+        setTimeout(function () { swipeSuppressClick = false; }, 400);
+      }
+    });
+    function endSwipe(e) { if (sw && sw.id === e.pointerId) sw = null; }
+    bar.addEventListener('pointerup', endSwipe);
+    bar.addEventListener('pointercancel', endSwipe);
+    bar.addEventListener('pointerleave', endSwipe);
+  }
+  let swipeSuppressClick = false;
 
   function bind() {
     if (bound) { syncUi(); return; }
@@ -425,6 +624,8 @@
       v2.addEventListener('input', volInput);
       v2.addEventListener('change', volInput);
     }
+    bindPanel();
+    updateSeekUi();
     syncUi();
   }
 
@@ -452,6 +653,9 @@
     packOf: packOf,
     packName: packName,
     register: register,
+    setCollapsed: setCollapsed,
+    collapsed: function () { return collapsed; },
+    seekTo: seekTo,
     get audio() { return audio; },
     ON_KEY: ON_KEY,
     VOL_KEY: VOL_KEY

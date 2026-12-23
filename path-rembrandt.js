@@ -387,7 +387,7 @@
   "name": "Rembrandt",
   "title": "Rembrandts Lebensweg",
   "life": "1606–1669",
-  "part": "Teil 1 · 1606–1642",
+  "part": "19 Stationen · 1606–1669",
   "subtitle": "Von der Mühle in Leiden bis zur Nachtwache",
   "cover": "rbself29",
   "intro": "Rembrandt Harmenszoon van Rijn wird am 15. Juli 1606 in Leiden geboren, als Sohn eines Müllers. Dieser Weg folgt ihm von der Lateinschule und der Lehre bei Swanenburgh und Lastman über die Werkstatt mit Jan Lievens und die frühen Selbstbildnisse, den Umzug nach Amsterdam und die Heirat mit Saskia bis zum Haus in der Breestraat und zur Nachtwache 1642.",

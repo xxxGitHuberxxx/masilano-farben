@@ -411,7 +411,7 @@
   "name": "Gustav Klimt",
   "title": "Klimts Lebensweg",
   "life": "1862–1918",
-  "part": "Teil 1 · Bis zum Beethovenfries",
+  "part": "18 Stationen · Bis zum Beethovenfries",
   "subtitle": "Von Baumgarten bis zur Secession",
   "cover": "pallas",
   "intro": "Reise mit Gustav Klimt durch die erste Hälfte seines Weges: von der Kindheit in Baumgarten und der Kunstgewerbeschule über die Künstler-Compagnie mit dem Bruder Ernst und Franz Matsch, die Bilder im Burgtheater und im Kunsthistorischen Museum, den Tod des Vaters und des Bruders 1892, die Gründung der Secession und die ersten Landschaften bis zum Beethovenfries von 1902. Kurze Stationen, Bilder zum Ausmalen und zwei überlieferte Stimmen: eine Ansichtskarte an Emilie Flöge und der «Kommentar zu einem nicht existierenden Selbstporträt». Dieser erste Teil reicht bis um 1902.",

@@ -417,7 +417,7 @@
   var path = (window.PATHS || []).filter(function (p) { return p.id === 'monet'; })[0];
   if (!path) return;
 
-  path.part = "Teil 1–2 · 1856–1890";
+  path.part = "24 Stationen · 1856–1926";
   path.subtitle = "Von Le Havre bis zu den Getreideschobern von Giverny";
   path.intro = "Reise mit Claude Monet durch die Jahre, in denen er zum Impressionisten wird und die Serie entdeckt: von den Karikaturen in Le Havre über Camille, London, Zaandam und Argenteuil, über den Bahnhof Saint-Lazare, Vétheuil, die normannische Küste, die Riviera, Belle-Île und die Creuse bis nach Giverny – zu den Getreideschobern und den Pappeln an der Epte. Kurze Stationen, Bilder zum Ausmalen und Stimmen aus seinen Briefen. Dieser Teil umfasst 1856 bis 1890.";
   path.ending = [

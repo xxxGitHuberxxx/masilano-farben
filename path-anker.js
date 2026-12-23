@@ -395,7 +395,7 @@
   "name": "Albert Anker",
   "title": "Albert Ankers Lebensweg",
   "life": "1831–1910",
-  "part": "Teil 1 · Bis in die 1880er Jahre",
+  "part": "18 Stationen · Bis in die 1880er Jahre",
   "subtitle": "Von Ins nach Paris und wieder nach Ins",
   "cover": "schulexamen",
   "intro": "Reise mit Albert Anker durch die erste Hälfte seines Weges: von der Kindheit in Ins und den Schuljahren in Neuchâtel über das Theologiestudium in Bern und Halle, die Lehre bei Charles Gleyre in Paris, die Heirat, die Goldmedaille von 1866, die Fayencen für Théodore Deck und die Jahre im Grossen Rat bis zu den Kinder- und Dorfbildern der 1880er Jahre. Kurze Stationen, Bilder zum Ausmalen und zwei überlieferte Stimmen: ein Brief an den Schulfreund Auguste Bachelin und eine Nachricht an seine Frau aus Murten. Dieser erste Teil reicht bis um 1888.",

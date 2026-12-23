@@ -211,7 +211,7 @@
   EN.paths.hiroshige = {
   "title": "Utagawa Hiroshige’s Life Journey",
   "life": "1797–1858",
-  "part": "Parts 1–2 · 1797–1858",
+  "part": "19 stations · 1797–1858",
   "subtitle": "From Edo onto the Tōkaidō and the Kisokaidō, to the provinces and the Hundred Views of Edo",
   "intro": "Travel with Utagawa Hiroshige through his whole life: from childhood in the fire brigade of Yayosu in Edo, through the apprenticeship with Toyohiro, the early views of the eastern capital, the traditional account of the Tōkaidō journey of 1832 and the Hōeidō series of the 53 Stations, the Eight Views of Ōmi, the Kisokaidō from about 1835, the famous places of the Sixty-odd Provinces and the One Hundred Famous Views of Edo, to Hiroshige’s death in Edo on 12 October 1858. Short stations and woodcuts to colour.",
   "ending": [

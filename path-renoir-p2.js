@@ -455,7 +455,7 @@
   window.PATH_WORKS = (window.PATH_WORKS || []).concat(works);
   var path = (window.PATHS || []).filter(function (p) { return p.id === 'renoir'; })[0];
   if (!path) return;
-  path.part = "Teil 1–2 · 1841–1919";
+  path.part = "19 Stationen · 1841–1919";
   path.subtitle = "Von Limoges über Chatou, Algerien und Italien nach Cagnes-sur-Mer";
   path.intro = "Reise mit Pierre-Auguste Renoir durch sein ganzes Leben: von der Geburt in Limoges 1841 und der Lehre als Porzellanmaler über das Atelier Gleyre, die Freundschaft mit Monet, Bazille und Sisley, die Grenouillère und die Impressionisten-Ausstellungen bis zum «Déjeuner des canotiers», dann nach Algerien und Italien, zur Heirat mit Aline Charigot, zu den Söhnen Pierre, Jean und Claude, nach Essoyes und Les Collettes in Cagnes-sur-Mer, bis zu Renoirs Tod am 3. Dezember 1919.";
   path.ending = [

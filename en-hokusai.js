@@ -215,7 +215,7 @@
   EN.paths.hokusai = {
   "title": "Hokusai’s Life Journey",
   "life": "1760–1849",
-  "part": "Parts 1–2 · 1760–1849",
+  "part": "17 stations · 1760–1849",
   "subtitle": "From Edo to the last pictures in Obuse",
   "intro": "Travel with Katsushika Hokusai through his whole life: from childhood in Edo and his apprenticeship with Katsukawa Shunshō, through new names, surimono and the “Thirty-six Views of Mount Fuji”, to the waterfalls and bridges of the provinces, to birds and flowers, to the “One Hundred Views of Mount Fuji”, to the poet pictures and finally to the late paintings in Obuse. Short stations, pictures to colour, and a voice from his postscript of 1834. Hokusai dies in 1849 in Edo.",
   "ending": [

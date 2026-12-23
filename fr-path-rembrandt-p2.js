@@ -260,7 +260,7 @@
   P.paths = P.paths || {};
   P.paths.rembrandt = {
   "title": "Le parcours de vie de Rembrandt",
-  "part": "Parties 1–2 · 1606–1669",
+  "part": "19 stations · 1606–1669",
   "subtitle": "Du moulin de Leyde à la Westerkerk",
   "intro": "Accompagne Rembrandt Harmenszoon van Rijn tout au long de sa vie : de sa naissance à Leyde en 1606, en passant par les années d’apprentissage, le succès à Amsterdam, Saskia et la Ronde de nuit, jusqu’à Titus, Hendrickje, la faillite, la Rozengracht, les syndics, les derniers autoportraits et sa mort en 1669.",
   "ending": [

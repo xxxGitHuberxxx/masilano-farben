@@ -244,7 +244,7 @@
   EN.paths.hodler = {
   "title": "Ferdinand Hodler’s Life Journey",
   "life": "1853–1918",
-  "part": "Parts 1–2 · 1853–1918",
+  "part": "19 stations · 1853–1918",
   "subtitle": "From Bern to Geneva, to the lakes and to Mont Blanc",
   "intro": "Travel with Ferdinand Hodler through his whole life: from childhood in Bern and the early loss of his family, through the apprenticeship with Ferdinand Sommer in Thun, the training with Barthélemy Menn in Geneva, the journey to Madrid, the realism of the 1880s and the Symbolist breakthrough around “The Night” – which we mention only in the station story – to the parallelist landscapes of Lake Thun and Lake Geneva, the murals in Jena and Hanover, and the last views from the Quai du Mont-Blanc. Short stations, pictures to colour and a voice from a letter of 1907. Hodler dies in Geneva on 19 May 1918.",
   "ending": [

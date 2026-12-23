@@ -214,7 +214,7 @@
   P.paths.anker = {
   "title": "Le chemin de vie d’Albert Anker",
   "life": "1831–1910",
-  "part": "Parties 1–2 · 1831–1910",
+  "part": "18 stations · 1831–1910",
   "subtitle": "D’Ins à Paris et de retour à Ins",
   "intro": "Parcours toute la vie d’Albert Anker : l’enfance à Ins et les années d’école à Neuchâtel, les études de théologie, la formation chez Charles Gleyre à Paris, la famille et les années au Grand Conseil, jusqu’aux illustrations de Gotthelf, aux aquarelles après l’attaque cérébrale de 1901 et à la mort à Ins le 16 juillet 1910. Des stations brèves, des tableaux à colorier et des voix documentées, tirées de lettres et d’un journal.",
   "ending": [

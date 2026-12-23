@@ -425,7 +425,7 @@
   window.PATH_WORKS = (window.PATH_WORKS || []).concat(works);
   var path = (window.PATHS || []).filter(function (p) { return p.id === 'klimt'; })[0];
   if (!path) return;
-  path.part = "Teil 1–2 · 1862–1918";
+  path.part = "18 Stationen · 1862–1918";
   path.subtitle = "Von Baumgarten bis zu den letzten Bildern";
   path.intro = "Reise mit Gustav Klimt durch sein ganzes Leben: von der Kindheit in Baumgarten und der Kunstgewerbeschule über die Künstler-Compagnie, das Burgtheater und das Kunsthistorische Museum, den Tod des Vaters und des Bruders 1892, die Secession und den Beethovenfries bis zur goldenen Zeit, zur Kunstschau 1908, zum Stoclet-Fries, zu Emilie Flöge, zu den Landschaften am Attersee und am Gardasee, zu den späten bunten Bildnissen und zu «Tod und Leben». Kurze Stationen, Bilder zum Ausmalen und überlieferte Stimmen: Ansichtskarten und ein Brief an Emilie Flöge sowie die Festrede zur Kunstschau. Klimt stirbt am 6. Februar 1918 in Wien.";
   path.ending = [

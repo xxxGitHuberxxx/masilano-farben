@@ -200,7 +200,7 @@
   EN.paths.renoir = {
   "title": "The Life of Pierre-Auguste Renoir",
   "life": "1841–1919",
-  "part": "Parts 1–2 · 1841–1919",
+  "part": "19 stations · 1841–1919",
   "subtitle": "From Limoges via Chatou, Algeria and Italy to Cagnes-sur-Mer",
   "intro": "Travel with Pierre-Auguste Renoir through his whole life: from his birth in Limoges in 1841 and his training as a porcelain painter, through Gleyre’s studio, the friendship with Monet, Bazille and Sisley, La Grenouillère and the Impressionist exhibitions to the Luncheon of the Boating Party, then to Algeria and Italy, his marriage to Aline Charigot, his sons Pierre, Jean and Claude, Essoyes and Les Collettes at Cagnes-sur-Mer, until Renoir’s death on 3 December 1919.",
   "ending": [

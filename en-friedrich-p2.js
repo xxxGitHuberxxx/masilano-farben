@@ -241,7 +241,7 @@
   EN.paths.friedrich = {
   "title": "The Life of Caspar David Friedrich",
   "life": "1774–1840",
-  "part": "Parts 1–2 · 1774–1840",
+  "part": "19 stations · 1774–1840",
   "subtitle": "From Greifswald to Dresden",
   "intro": "Caspar David Friedrich was born in Greifswald on 5 September 1774. The journey follows him from his childhood on the Baltic and the academy in Copenhagen to Dresden, Rügen, the Tetschen Altar and Monk by the Sea. It then continues with his marriage to Caroline in 1818, the children, the Wanderer, the Sea of Ice, the moon watchers and the Giant Mountains, to the quiet late years and his death in Dresden in 1840.",
   "ending": [

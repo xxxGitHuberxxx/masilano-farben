@@ -463,7 +463,7 @@
   window.PATH_WORKS = (window.PATH_WORKS || []).concat(works);
   var path = (window.PATHS || []).filter(function (p) { return p.id === 'sisley'; })[0];
   if (!path) return;
-  path.part = "Teil 1–2 · 1839–1899";
+  path.part = "19 Stationen · 1839–1899";
   path.subtitle = "Von Paris nach Moret-sur-Loing";
   path.intro = "Begleite Alfred Sisley durch sein ganzes Leben: von der Geburt in Paris 1839 über das Atelier Gleyre, Louveciennes, Marly und die Flut von 1876 bis zu den Jahren an Seine und Loing bei Moret, der Kirche von Moret, der Reise nach Wales 1897 und seinem Tod 1899.";
   path.ending = [

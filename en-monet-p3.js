@@ -236,7 +236,7 @@
   EN.paths = EN.paths || {};
   EN.paths.monet = Object.assign(EN.paths.monet || {}, {
   "title": "Monet’s Life Journey",
-  "part": "Parts 1–3 · 1856–1926",
+  "part": "24 stations · 1856–1926",
   "subtitle": "From Le Havre to the water lilies of the Orangerie",
   "intro": "Travel with Claude Monet through his whole life as a painter: from the caricatures in Le Havre, by way of Camille, London, Zaandam and Argenteuil, the Gare Saint-Lazare, Vétheuil, the coast, the Riviera, Belle-Île and the Creuse, to Giverny – to the haystacks and poplars, Rouen Cathedral, Norway, the Thames and Venice, and finally to the water garden and the great water-lily decorations. Short stations, pictures to colour, and voices from his letters.",
   "ending": [

@@ -404,7 +404,7 @@
   "name": "Katsushika Hokusai",
   "title": "Hokusais Lebensweg",
   "life": "1760–1849",
-  "part": "Teil 1 · Bis zu den 36 Ansichten",
+  "part": "17 Stationen · Bis zu den 36 Ansichten",
   "subtitle": "Von Edo bis zur Grossen Welle",
   "cover": "wave",
   "intro": "Reise mit Katsushika Hokusai durch die erste Hälfte seines Weges: von der Kindheit in Edo und der Lehre bei Katsukawa Shunshō über neue Namen, Surimono und frühe Ansichten der Stadt bis zu den «Sechsunddreissig Ansichten des Berges Fuji» – zur Grossen Welle und zum Roten Fuji. Kurze Stationen, Bilder zum Ausmalen und eine Stimme aus seiner eigenen Nachschrift. Dieser erste Teil reicht bis um 1832.",

@@ -211,7 +211,7 @@
   P.paths.hodler = {
   "title": "El camino de vida de Ferdinand Hodler",
   "life": "1853–1918",
-  "part": "Partes 1–2 · 1853–1918",
+  "part": "19 estaciones · 1853–1918",
   "subtitle": "De Berna a Ginebra, a los lagos y hasta el Mont Blanc",
   "intro": "Viaja con Ferdinand Hodler por toda su vida: desde la infancia en Berna y la pérdida temprana de la familia, pasando por el aprendizaje con Ferdinand Sommer en Thun, la formación con Barthélemy Menn en Ginebra, el viaje a Madrid, el realismo de la década de 1880 y el giro simbolista en torno a «La noche» –que mencionamos solo en la historia de la estación– hasta los paisajes paralelistas del lago de Thun y del lago Lemán, los murales de Jena y Hannover y las últimas miradas desde el Quai du Mont-Blanc. Estaciones breves, cuadros para pintar y una voz de una carta de 1907. Hodler muere en Ginebra el 19 de mayo de 1918.",
   "ending": [

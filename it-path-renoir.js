@@ -206,7 +206,7 @@
   P.paths = P.paths || {};
   P.paths.renoir = {
   "title": "Il cammino di vita di Pierre-Auguste Renoir",
-  "part": "Parti 1–2 · 1841–1919",
+  "part": "19 stazioni · 1841–1919",
   "subtitle": "Da Limoges a Cagnes-sur-Mer, passando per Chatou, l’Algeria e l’Italia",
   "intro": "Viaggia con Pierre-Auguste Renoir attraverso tutta la sua vita: dalla nascita a Limoges nel 1841 e dall’apprendistato come pittore di porcellane, passando per l’atelier di Gleyre, l’amicizia con Monet, Bazille e Sisley, la Grenouillère e le mostre impressioniste fino alla «Colazione dei canottieri»; poi l’Algeria e l’Italia, il matrimonio con Aline Charigot, i figli Pierre, Jean e Claude, Essoyes e Les Collettes a Cagnes-sur-Mer, fino alla morte il 3 dicembre 1919.",
   "ending": [

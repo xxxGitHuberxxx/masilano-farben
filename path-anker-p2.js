@@ -440,7 +440,7 @@
   window.PATH_WORKS = (window.PATH_WORKS || []).concat(works);
   var path = (window.PATHS || []).filter(function (p) { return p.id === 'anker'; })[0];
   if (!path) return;
-  path.part = "Teil 1–2 · 1831–1910";
+  path.part = "18 Stationen · 1831–1910";
   path.subtitle = "Von Ins nach Paris und zurück nach Ins";
   path.intro = "Reise mit Albert Anker durch sein ganzes Leben: von der Kindheit in Ins und den Schuljahren in Neuchâtel über das Theologiestudium, die Lehre bei Charles Gleyre in Paris, die Familie und die Jahre im Grossen Rat bis zu den Gotthelf-Illustrationen, den Aquarellen nach dem Schlaganfall von 1901 und dem Tod in Ins am 16. Juli 1910. Kurze Stationen, Bilder zum Ausmalen und überlieferte Stimmen aus Briefen und einem Tagebuch.";
   path.ending = [

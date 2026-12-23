@@ -204,7 +204,7 @@
   P.paths = P.paths || {};
   P.paths.pissarro = {
   "title": "Il cammino di vita di Camille Pissarro",
-  "part": "Parti 1–2 · 1830–1903",
+  "part": "19 stazioni · 1830–1903",
   "subtitle": "Da St. Thomas, attraverso Pontoise ed Éragny, ai viali di Parigi",
   "intro": "Viaggia con Camille Pissarro per tutta la sua vita: dalla nascita a St. Thomas nel 1830, attraverso il Venezuela, Parigi, Louveciennes, Londra e Pontoise e le otto mostre impressioniste, fino a Éragny, al neoimpressionismo con Seurat e Signac e al ritorno, alle vedute di città dipinte dalle finestre di Parigi, Rouen, Dieppe e Le Havre, fino alla morte il 13 novembre 1903.",
   "ending": [

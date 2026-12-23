@@ -471,7 +471,7 @@
   window.PATH_WORKS = (window.PATH_WORKS || []).concat(works);
   var path = (window.PATHS || []).filter(function (p) { return p.id === 'rembrandt'; })[0];
   if (!path) return;
-  path.part = "Teil 1–2 · 1606–1669";
+  path.part = "19 Stationen · 1606–1669";
   path.subtitle = "Von der Mühle in Leiden bis zur Westerkerk";
   path.intro = "Begleite Rembrandt Harmenszoon van Rijn durch sein ganzes Leben: von der Geburt in Leiden 1606 über die Lehrjahre, den Erfolg in Amsterdam, Saskia und die Nachtwache bis zu Titus, Hendrickje, dem Konkurs, der Rozengracht, den Staalmeesters, den späten Selbstbildnissen und seinem Tod 1669.";
   path.ending = [

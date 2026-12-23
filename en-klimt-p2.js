@@ -239,7 +239,7 @@
   EN.paths.klimt = {
   "title": "Klimt’s Life Journey",
   "life": "1862–1918",
-  "part": "Parts 1–2 · 1862–1918",
+  "part": "18 stations · 1862–1918",
   "subtitle": "From Baumgarten to the last pictures",
   "intro": "Travel with Gustav Klimt through his whole life: from childhood in Baumgarten and the Kunstgewerbeschule, through the Künstler-Compagnie, the Burgtheater and the Kunsthistorisches Museum, the deaths of his father and brother in 1892, the Secession and the Beethoven Frieze, to the golden years, the Kunstschau of 1908, the Stoclet Frieze, Emilie Flöge, the landscapes at the Attersee and Lake Garda, the late colourful portraits and “Death and Life”. Short stations, pictures to colour, and documented voices: postcards and a letter to Emilie Flöge, and the address at the Kunstschau. Klimt dies in Vienna on 6 February 1918.",
   "ending": [

@@ -215,7 +215,7 @@
   P.paths.hiroshige = {
   "title": "Le parcours de vie d’Utagawa Hiroshige",
   "life": "1797–1858",
-  "part": "Parties 1–2 · 1797–1858",
+  "part": "19 stations · 1797–1858",
   "subtitle": "D’Edo sur le Tōkaidō et le Kisokaidō, vers les provinces et les Cent vues d’Edo",
   "intro": "Voyage avec Utagawa Hiroshige à travers toute sa vie : de l’enfance dans le corps des pompiers de Yayosu à Edo, en passant par l’apprentissage chez Toyohiro, les premières vues de la capitale de l’Est, le voyage sur le Tōkaidō de 1832 selon la tradition et la série Hōeidō des 53 stations, les huit vues d’Ōmi, le Kisokaidō à partir de 1835 environ, les lieux célèbres des plus de soixante provinces et les Cent vues célèbres d’Edo, jusqu’à la mort de Hiroshige à Edo le 12 octobre 1858. Des stations courtes et des gravures sur bois à colorier.",
   "ending": [

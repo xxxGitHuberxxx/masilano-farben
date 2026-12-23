@@ -217,7 +217,7 @@
   EN.paths.sisley = {
   "title": "The Life of Alfred Sisley",
   "life": "1839–1899",
-  "part": "Parts 1–2 · 1839–1899",
+  "part": "19 stations · 1839–1899",
   "subtitle": "From Paris to Moret-sur-Loing",
   "intro": "Travel with Alfred Sisley through his whole life: from his birth in Paris in 1839, through Gleyre’s studio, Louveciennes, Marly and the flood of 1876, to the years on the Seine and the Loing near Moret, the church at Moret, the journey to Wales in 1897 and his death in 1899.",
   "ending": [

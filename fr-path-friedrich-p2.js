@@ -254,7 +254,7 @@
   P.paths = P.paths || {};
   P.paths.friedrich = {
   "title": "Le parcours de vie de Caspar David Friedrich",
-  "part": "Parties 1–2 · 1774–1840",
+  "part": "19 stations · 1774–1840",
   "subtitle": "De Greifswald à Dresde",
   "intro": "Caspar David Friedrich naît à Greifswald le 5 septembre 1774. Le parcours le suit de l’enfance au bord de la Baltique et de l’académie de Copenhague jusqu’à Dresde, Rügen, l’autel de Tetschen et Le Moine au bord de la mer. Il continue ensuite avec le mariage avec Caroline en 1818, les enfants, le Voyageur, La Mer de glace, les contemplateurs de la lune et les monts des Géants, jusqu’aux calmes dernières années et à sa mort à Dresde en 1840.",
   "ending": [

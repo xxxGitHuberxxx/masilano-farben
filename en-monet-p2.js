@@ -219,7 +219,7 @@
   EN.paths = EN.paths || {};
   EN.paths.monet = Object.assign(EN.paths.monet || {}, {
   "title": "Monet’s Life Journey",
-  "part": "Parts 1–2 · 1856–1890",
+  "part": "24 stations · 1856–1926",
   "subtitle": "From Le Havre to the haystacks at Giverny",
   "intro": "Travel with Claude Monet through the years in which he becomes an Impressionist and discovers the series: from the caricatures in Le Havre, by way of Camille, London, Zaandam and Argenteuil, the Gare Saint-Lazare, Vétheuil, the Normandy coast, the Riviera, Belle-Île and the Creuse, to Giverny – to the haystacks and the poplars on the Epte. Short stations, pictures to colour, and voices from his letters. This part covers 1856 to 1890.",
   "ending": [

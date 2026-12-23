@@ -415,7 +415,7 @@
   window.PATH_WORKS = (window.PATH_WORKS || []).concat(works);
   var path = (window.PATHS || []).filter(function (p) { return p.id === 'turner'; })[0];
   if (!path) return;
-  path.part = "Teil 1–2 · 1775–1851";
+  path.part = "19 Stationen · 1775–1851";
   path.subtitle = "Von Covent Garden über Venedig und die Rigi nach Chelsea";
   path.intro = "Reise mit J. M. W. Turner durch sein ganzes Leben: von der Geburt in Covent Garden 1775 über die Royal Academy, Wales, die Alpen und den Rhein zu den Reisen nach Italien, nach Petworth, zum Brand des Parlaments, nach Venedig, zur Fighting Temeraire, zu den Schweizer Aquarellen und zu Regen, Dampf und Geschwindigkeit, bis zu seinem Tod am 19. Dezember 1851 in Chelsea.";
   path.ending = [

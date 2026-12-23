@@ -411,7 +411,7 @@
   "name": "Friedrich",
   "title": "Caspar David Friedrichs Lebensweg",
   "life": "1774–1840",
-  "part": "Teil 1 · 1774–1817",
+  "part": "19 Stationen · 1774–1840",
   "subtitle": "Von Greifswald nach Dresden",
   "cover": "cfmonk",
   "intro": "Caspar David Friedrich wird am 5. September 1774 in Greifswald geboren. Dieser Weg folgt ihm von der Kindheit an der Ostsee und der Akademie in Kopenhagen über Dresden, die Wanderungen auf Rügen und im Harz, die Sepiazeichnungen und den Weimarer Preis 1805, den Tetschener Altar und den Mönch am Meer bis zu den Bildern der Befreiungskriege um 1817.",

@@ -183,7 +183,7 @@
   EN.paths.turner = {
   "title": "The Life of J. M. W. Turner",
   "life": "1775–1851",
-  "part": "Parts 1–2 · 1775–1851",
+  "part": "19 stations · 1775–1851",
   "subtitle": "From Covent Garden via Venice and the Rigi to Chelsea",
   "intro": "Travel with J. M. W. Turner through his whole life: from his birth in Covent Garden in 1775 through the Royal Academy, Wales, the Alps and the Rhine to the journeys to Italy, to Petworth, the burning of Parliament, Venice, the Fighting Temeraire, the Swiss watercolours and Rain, Steam and Speed, until his death in Chelsea on 19 December 1851.",
   "ending": [
