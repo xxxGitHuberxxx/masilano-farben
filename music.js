@@ -88,7 +88,7 @@
     const load = I && I.loadScriptOnce ? I.loadScriptOnce('music-' + name + '.js')
       : new Promise(function (resolve, reject) {
         const s = document.createElement('script');
-        s.src = 'music-' + name + '.js?v=1054';
+        s.src = 'music-' + name + '.js?v=1055';
         s.onload = resolve;
         s.onerror = reject;
         document.head.appendChild(s);
@@ -400,11 +400,18 @@
   function syncUi() {
     setSwitch(document.getElementById('musicToggle'), enabled);
     setSwitch(document.getElementById('setMusicToggle'), enabled);
+    setSwitch(document.getElementById('paintMusicToggle'), enabled);
     const v1 = document.getElementById('musicVol');
     const v2 = document.getElementById('setMusicVol');
     const pct = Math.round(volume * 100);
     const vp = document.getElementById('musicVolPct');
     if (vp) vp.textContent = pct + ' %';
+    const pvp = document.getElementById('paintMusicVolPct');
+    if (pvp) pvp.textContent = pct + ' %';
+    const pvi = document.querySelector('#paintMusic .xpvolicon');
+    if (pvi) pvi.classList.toggle('muted', pct === 0);
+    const pv = document.getElementById('paintMusicVol');
+    if (pv && document.activeElement !== pv) pv.value = String(pct);
     const vi = document.querySelector('#xpBar .xpvolicon');
     if (vi) vi.classList.toggle('muted', pct === 0);
     if (v1 && document.activeElement !== v1) v1.value = String(pct);
@@ -441,10 +448,15 @@
     const m = a.src.match(/music\/([^\/?#]+\.(?:opus|m4a))/);
     return (m && KNOWN_DUR[m[1]]) || 0;
   }
+  // v1055: dieselbe Wiedergabeleiste gibt es auch im Malbildschirm (paintMusicSeek).
+  const SEEK_IDS = [['musicSeek', 'musicPos', 'musicDur'], ['paintMusicSeek', 'paintMusicPos', 'paintMusicDur']];
   function updateSeekUi() {
-    const seek = document.getElementById('musicSeek');
-    const pos = document.getElementById('musicPos');
-    const durEl = document.getElementById('musicDur');
+    SEEK_IDS.forEach(function (ids) { updateSeekUiOne(ids[0], ids[1], ids[2]); });
+  }
+  function updateSeekUiOne(seekId, posId, durId) {
+    const seek = document.getElementById(seekId);
+    const pos = document.getElementById(posId);
+    const durEl = document.getElementById(durId);
     const dur = seekDuration();
     let cur = 0;
     if (audio && currentFile) cur = pendingSeek != null ? pendingSeek : (audio.currentTime || 0);
@@ -501,8 +513,8 @@
     pendingSeek = null;
     seekTo(v);
   }
-  function seekFromSlider(commit) {
-    const seek = document.getElementById('musicSeek');
+  function seekFromSlider(commit, seek) {
+    if (!seek) seek = document.getElementById('musicSeek');
     if (!seek) return;
     const dur = seekDuration();
     const ratio = Math.max(0, Math.min(1, (+seek.value) / 1000));
@@ -511,8 +523,8 @@
     if (commit) { seekActive = false; seekTo(sec); }
     else {
       // waehrend des Ziehens nur die Anzeige mitfuehren
-      const pos = document.getElementById('musicPos');
-      if (pos) pos.textContent = fmtTime(sec);
+      const posIds = ['musicPos', 'paintMusicPos'];
+      posIds.forEach(function (pid) { const pos = document.getElementById(pid); if (pos) pos.textContent = fmtTime(sec); });
     }
   }
 
@@ -557,15 +569,7 @@
       if (e.target.closest && e.target.closest('#musicToggle, #musicFoldBtn, #musicGrip, input')) return;
       setCollapsed(false);
     });
-    const seek = document.getElementById('musicSeek');
-    if (seek) {
-      seek.addEventListener('pointerdown', function () { seekActive = true; gesture = true; });
-      seek.addEventListener('input', function () { seekActive = true; seekFromSlider(false); });
-      seek.addEventListener('change', function () { seekFromSlider(true); });
-      seek.addEventListener('pointerup', function () { setTimeout(function () { if (seekActive) seekFromSlider(true); }, 0); });
-      seek.addEventListener('pointercancel', function () { seekActive = false; updateSeekUi(); });
-      seek.addEventListener('blur', function () { if (seekActive) seekFromSlider(true); });
-    }
+    bindSeek(document.getElementById('musicSeek'));
     // Wischgeste: nach oben = einklappen, nach unten = aufklappen.
     let sw = null;
     bar.addEventListener('pointerdown', function (e) {
@@ -590,6 +594,79 @@
     bar.addEventListener('pointerleave', endSwipe);
   }
   let swipeSuppressClick = false;
+
+  function bindSeek(seek) {
+    if (!seek || seek.__seekBound) return;
+    seek.__seekBound = true;
+    seek.addEventListener('pointerdown', function () { seekActive = true; gesture = true; });
+    seek.addEventListener('input', function () { seekActive = true; seekFromSlider(false, seek); });
+    seek.addEventListener('change', function () { seekFromSlider(true, seek); });
+    seek.addEventListener('pointerup', function () { setTimeout(function () { if (seekActive) seekFromSlider(true, seek); }, 0); });
+    seek.addEventListener('pointercancel', function () { seekActive = false; updateSeekUi(); });
+    seek.addEventListener('blur', function () { if (seekActive) seekFromSlider(true, seek); });
+  }
+
+  // ---- v1055: Musiksteuerung im Malbildschirm (alle Bilder aller Lebenswege mit Musik) ----
+  let paintSeq = 0;
+  let paintShown = false;
+  function paintPanel() { return document.getElementById('paintMusic'); }
+  function showPaintPanel(on) {
+    paintShown = !!on;
+    const el = paintPanel();
+    const paint = document.getElementById('paint');
+    if (el) { el.hidden = !on; el.classList.toggle('hidden', !on); }
+    if (paint) paint.classList.toggle('paint-music', !!on);
+  }
+  function renderPaintPanel(tr) {
+    const title = document.getElementById('paintMusicTitle');
+    if (title) title.textContent = tr ? locField(tr.title) : '';
+    syncUi();
+    updateSeekUi();
+  }
+  function bindPaintPanel() {
+    const pt = document.getElementById('paintMusicToggle');
+    if (pt && !pt.__bound) { pt.__bound = true; pt.addEventListener('click', function () { setEnabled(!enabled); }); }
+    const pv = document.getElementById('paintMusicVol');
+    if (pv && !pv.__bound) {
+      pv.__bound = true;
+      pv.addEventListener('input', function (e) { setVolume((+e.target.value) / 100); });
+      pv.addEventListener('change', function (e) { setVolume((+e.target.value) / 100); });
+    }
+    bindSeek(document.getElementById('paintMusicSeek'));
+  }
+  // Beim Oeffnen eines Bildes: path = Lebensweg des Bildes (oder null), stationId = Station des Bildes.
+  // Ohne Lebensweg-Musik bleibt der Bereich ausgeblendet; eine noch laufende Weg-Musik wird dann beendet.
+  function enterPaint(path, stationId) {
+    const seq = ++paintSeq;
+    bindPaintPanel();
+    if (!path || !packName(path)) {
+      showPaintPanel(false);
+      if (pathActive) leavePath();
+      return Promise.resolve(null);
+    }
+    return ensurePack(path).then(function (pack) {
+      if (seq !== paintSeq) return pack;
+      const sid = stationId || (currentPath === path && currentStation) || firstStationId(path);
+      const tr = pack ? trackFor(path, sid) : null;
+      if (!pack || !tr) {
+        showPaintPanel(false);
+        if (!pack && pathActive && currentPath !== path) leavePath();
+        return pack;
+      }
+      currentPath = path;
+      pathActive = true;
+      disconnectIo(); // im Malbildschirm gibt es kein Scrollen durch Stationen
+      setStation(path, sid);
+      showPaintPanel(true);
+      renderPaintPanel(tr);
+      return pack;
+    });
+  }
+  function leavePaint() {
+    paintSeq++;
+    showPaintPanel(false);
+  }
+  function paintPanelVisible() { return paintShown; }
 
   function bind() {
     if (bound) { syncUi(); return; }
@@ -625,12 +702,14 @@
       v2.addEventListener('change', volInput);
     }
     bindPanel();
+    bindPaintPanel();
     updateSeekUi();
     syncUi();
   }
 
   function refresh() {
     if (pathActive && currentPath) renderBar(trackFor(currentPath, currentStation));
+    if (paintShown && currentPath) renderPaintPanel(trackFor(currentPath, currentStation));
     syncUi();
   }
 
@@ -656,6 +735,9 @@
     setCollapsed: setCollapsed,
     collapsed: function () { return collapsed; },
     seekTo: seekTo,
+    enterPaint: enterPaint,
+    leavePaint: leavePaint,
+    paintPanelVisible: paintPanelVisible,
     get audio() { return audio; },
     ON_KEY: ON_KEY,
     VOL_KEY: VOL_KEY

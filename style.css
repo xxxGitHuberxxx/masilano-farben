@@ -2659,3 +2659,49 @@ body.ux-busy .apphead::after{opacity:1;animation:uxbar .9s linear infinite}
   }
   #paint .chip { width: 50px; height: 50px; }
 }
+
+/* v1055: Musiksteuerung im Malbildschirm fuer alle Bilder aller Lebenswege mit Musik.
+   Hochformat (und grosse Bildschirme): eigene kompakte Zeile direkt unter der oberen Leiste mit Titel und Fortschritt.
+   Flaches Handy-Querformat: eigenes Panel links neben der Leinwand, als Gegenstueck zur Farbpalette rechts (Variante B).
+   Ohne Lebensweg-Musik bleibt der Bereich ausgeblendet (hidden) und das Layout unveraendert. */
+.pmusic{flex:none;display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:0 16px;align-items:end;background:#fffdf9;border-bottom:1px solid #eadfce;padding:4px 12px 6px;z-index:2}
+.pmusic[hidden]{display:none!important}
+.pmhead{grid-column:1 / -1;display:flex;align-items:center;gap:10px;min-width:0}
+.pmusic .switch{position:relative;flex:none;display:flex;align-items:center;width:auto;min-height:44px;padding:0 4px 0 56px;background:transparent}
+.pmusic .switch::before{content:"";position:absolute;left:0;top:6px;width:52px;height:32px;border-radius:16px;background:#d8cfc3}
+.pmusic .switch .knob{position:absolute;top:7px;left:3px;background:#fff}
+.pmusic .switch[aria-checked="true"]::before{background:#6a4a22}
+.pmusic .switch[aria-checked="true"] .knob{transform:translateX(20px)}
+.pmusic .switch:focus-visible{outline:2px solid #c79a4e;outline-offset:2px;border-radius:16px}
+.pmusic .swlabel{font-size:14px;font-weight:600;color:#2b2722;white-space:nowrap}
+.pminfo{flex:1;min-width:0}
+.pmlabel{font-size:11px;letter-spacing:.04em;text-transform:uppercase;color:#8a7761;line-height:1.2}
+.pmtitle{font-family:Georgia,serif;font-size:14px;line-height:1.25;color:#2b2722;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pmseek,.pmvol{display:flex;flex-direction:column;gap:0;min-width:0}
+.pmusic .xpseekhead,.pmusic .xpvolhead{margin-top:2px;font-size:12px}
+.pmseek input{width:100%;height:30px;accent-color:#152a5c;margin:0}
+.pmvol input{width:100%;height:30px;accent-color:#6a4a22;margin:0}
+body.calm .pmusic .switch,body.calm .pmseek input,body.calm .pmvol input{min-height:52px}
+body.calm .pmtitle{font-size:16px}
+@media (max-width:340px){.pmusic{grid-template-columns:minmax(0,1fr)}}
+
+@media (orientation: landscape) and (max-height: 520px) {
+  #paint.paint-music.active{grid-template-columns:calc(184px + env(safe-area-inset-left, 0px)) minmax(0, 1fr) calc(72px + env(safe-area-inset-right, 0px))}
+  #paint.paint-music #stage{grid-column:2;grid-row:2;margin-left:0}
+  #paint.paint-music .palwrap{grid-column:3;grid-row:2}
+  #paint.paint-music #paintMusic{
+    grid-column:1;grid-row:2;min-height:0;min-width:0;
+    display:flex;flex-direction:column;justify-content:center;gap:4px;
+    padding:8px 10px 8px calc(10px + env(safe-area-inset-left, 0px));
+    border-bottom:0;border-right:1px solid #eadfce;
+    overflow-x:hidden;overflow-y:auto;
+  }
+  #paint.paint-music .pmhead{flex-direction:column;align-items:flex-start;gap:4px}
+  #paint.paint-music .pminfo{width:100%}
+  #paint.paint-music .pmtitle{white-space:normal;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+  #paint.paint-music .pmseek,#paint.paint-music .pmvol{width:100%}
+  #paint.paint-music .xpseekhead,#paint.paint-music .xpvolhead{margin-top:4px}
+}
+@media (orientation: landscape) and (max-height: 520px) and (max-width: 760px) {
+  #paint.paint-music.active{grid-template-columns:calc(164px + env(safe-area-inset-left, 0px)) minmax(0, 1fr) calc(72px + env(safe-area-inset-right, 0px))}
+}

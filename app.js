@@ -126,7 +126,7 @@ function loadTitles(){
     return Promise.resolve(window.MASILANO_TITLES);
   }
   if (titlesLoading) return titlesLoading;
-  const src = 'titles.js?v=1054';
+  const src = 'titles.js?v=1055';
   const boot = (I && I.loadScriptOnce) ? I.loadScriptOnce(src) : new Promise((res, rej) => {
     const s = document.createElement('script');
     s.src = src; s.onload = res; s.onerror = rej; document.head.appendChild(s);
@@ -138,7 +138,7 @@ function loadTitles(){
   return titlesLoading;
 }
 function assetPin(src){
-  return src.indexOf('?') >= 0 ? src : src + '?v=1054';
+  return src.indexOf('?') >= 0 ? src : src + '?v=1055';
 }
 function loadOnce(src){
   const url = assetPin(src);
@@ -1090,6 +1090,24 @@ const LINE = u32(150, 150, 158), WHITE = u32(255, 255, 255), HL = u32(196, 200, 
 function u32(r, g, b){ return (255 << 24 | b << 16 | g << 8 | r) >>> 0; }
 function lum(c){ return 0.299 * c[0] + 0.587 * c[1] + 0.114 * c[2]; }
 
+// v1055: Musiksteuerung im Malbildschirm. Massgeblich ist der Lebensweg, zu dem das Bild gehoert,
+// und die Station dieses Bildes; music.js zeigt den Bereich nur, wenn es fuer diese Station Musik gibt.
+function paintMusicTarget(p){
+  if (!p) return null;
+  if (pathCtx && pathCtx.path && pathCtx.pid === p.id && pathCtx.step && pathCtx.step.st) return { path: pathCtx.path, sid: pathCtx.step.st.id };
+  const owner = pathOwning(p.id);
+  if (!owner) return null;
+  const step = pathSteps(owner).find(s => s.pid === p.id);
+  return { path: owner, sid: step && step.st ? step.st.id : null };
+}
+function syncPaintMusic(p){
+  const tg = paintMusicTarget(p);
+  withMusic(M => {
+    if (!M.enterPaint) return;
+    if (!S || S.p !== p || !$('#paint').classList.contains('active')) return;
+    M.enterPaint(tg && tg.path, tg && tg.sid);
+  });
+}
 async function openPainting(p, opts){
   if (p && payLocked(p.id)) {
     if (opts && opts.noRoute && !document.querySelector('.screen.active, .tab-screen.active')) goGallery();
@@ -1117,6 +1135,7 @@ async function openPainting(p, opts){
   const colLeft = pz.colCount.slice();
   for (let i = 0; i < pz.R; i++) if (filled[i]) colLeft[pz.rc[i]]--;
   S = { p, pz, filled, colLeft, nFilled: filled.reduce((a, b) => a + b, 0), sel: 0, done: false };
+  syncPaintMusic(p);
   S.sel = Math.max(0, colLeft.findIndex(v => v > 0));
   palU32 = pz.meta.palette.map(c => u32(c[0], c[1], c[2]));
   buf.width = pz.w; buf.height = pz.h;
@@ -1662,6 +1681,11 @@ function showScreen(id){
   const tabId = id === 'gallery' ? 'galerie' : id;
   const isTab = TABS.includes(tabId);
   const wasPath = $('#path') && $('#path').classList.contains('active');
+  const wasPaint = $('#paint') && $('#paint').classList.contains('active');
+  // v1055: Malbildschirm verlassen (zurueck in den Lebensweg oder zu einem Tab): Musikbereich im Malbildschirm ausblenden.
+  if (wasPaint && id !== 'paint' && window.MASILANO_MUSIC && window.MASILANO_MUSIC.leavePaint) window.MASILANO_MUSIC.leavePaint();
+  // v1055: Vom Malbildschirm direkt zu einem Tab (ohne Lebensweg): Weg-Musik beenden wie beim Verlassen des Lebenswegs.
+  if (wasPaint && !wasPath && id !== 'paint' && isTab && window.MASILANO_MUSIC) window.MASILANO_MUSIC.leavePath();
   if (wasPath && id !== 'path' && isTab && window.MASILANO_MUSIC) window.MASILANO_MUSIC.leavePath();
   if (isTab) {
     currentTab = tabId;
@@ -2954,7 +2978,7 @@ function albumRewardHtml(album){
   const faces = album.faces.map(f => {
     const F = window.MASILANO_FACES;
     const loc = (f.n && (f.n[I.lang] || f.n.de)) || f.id;
-    return `<button type="button" class="albrface" data-face="${esc(f.id)}"><img src="img/faces/${esc(f.id)}.webp?v=1054" alt="" width="72" height="72" loading="lazy" decoding="async"><span><span class="fn">${esc(loc)}</span><span class="fa">${esc(unlocked ? t(albumFaceState(album) === 'claimed' ? 'albumFaceClaimed' : 'albumFaceReady') : t('albumFaceRemain', { n: remain }))}</span></span></button>`;
+    return `<button type="button" class="albrface" data-face="${esc(f.id)}"><img src="img/faces/${esc(f.id)}.webp?v=1055" alt="" width="72" height="72" loading="lazy" decoding="async"><span><span class="fn">${esc(loc)}</span><span class="fa">${esc(unlocked ? t(albumFaceState(album) === 'claimed' ? 'albumFaceClaimed' : 'albumFaceReady') : t('albumFaceRemain', { n: remain }))}</span></span></button>`;
   }).join('');
   return `<section class="albreward${unlocked ? ' done' : ''}"><div class="rk">${esc(unlocked ? t('albumRewardDoneK') : t('albumRewardK'))}</div><p class="rlead">${esc(unlocked ? t('albumRewardDoneLead') : t('albumRewardLead', { N: album.N }))}</p><div class="albrfaces">${faces}</div></section>`;
 }
@@ -4013,14 +4037,14 @@ function loadShop(){
     if (!document.querySelector('link[data-shop-css]')) {
       const l = document.createElement('link');
       l.rel = 'stylesheet';
-      l.href = 'shop.css?v=1054';
+      l.href = 'shop.css?v=1055';
       l.setAttribute('data-shop-css', '1');
       document.head.appendChild(l);
     }
     const need = [];
-    if (!window.MASILANO_SHOP_CONFIG) need.push('shop-config.js?v=1054');
-    if (!window.MASILANO_SHOP_RES) need.push('shop-res.js?v=1054');
-    need.push('shop.js?v=1054');
+    if (!window.MASILANO_SHOP_CONFIG) need.push('shop-config.js?v=1055');
+    if (!window.MASILANO_SHOP_RES) need.push('shop-res.js?v=1055');
+    need.push('shop.js?v=1055');
     let i = 0;
     const next = () => {
       if (i >= need.length) {
@@ -4089,7 +4113,7 @@ bindShopEntries();
 let swReload = false;
 if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost' || location.hostname === '127.0.0.1')) {
   const hadCtrl = !!navigator.serviceWorker.controller;
-  navigator.serviceWorker.register('./sw.js?v=1054', { scope: './' }).catch(e => console.warn('SW', e));
+  navigator.serviceWorker.register('./sw.js?v=1055', { scope: './' }).catch(e => console.warn('SW', e));
   function requestSwReload(){
     if (!hadCtrl) return;           // first install: nothing to reload
     if (S) swReload = true; else location.reload();

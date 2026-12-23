@@ -6,8 +6,8 @@
 <meta name="theme-color" content="#101c34">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <title>Meisterwerke – Malen nach Zahlen</title>
-<link rel="stylesheet" href="style.css?v=1054">
-<link rel="stylesheet" href="beta.css?v=1054">
+<link rel="stylesheet" href="style.css?v=1055">
+<link rel="stylesheet" href="beta.css?v=1055">
 <link rel="preload" href="fonts/GreatVibes.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
 <link rel="icon" href="icons/favicon-32.png" type="image/png" sizes="32x32">
@@ -201,6 +201,29 @@
     <button id="backBtn" class="iconbtn" data-i18n-aria="back" aria-label="Zurück">‹</button>
     <div class="ttl"><div id="pTitle"></div><div class="pbar"><div id="pFill"></div></div></div>
     <button id="hintBtn" class="iconbtn hint" data-i18n-aria="hint" aria-label="Tipp">💡</button>
+  </div>
+  <div id="paintMusic" class="pmusic" hidden>
+    <div class="pmhead">
+      <button type="button" id="paintMusicToggle" class="switch" role="switch" aria-checked="false" data-i18n-aria="musicToggleAria" aria-label="Hintergrundmusik ein- oder ausschalten">
+        <span class="knob" aria-hidden="true"></span>
+        <span class="swlabel" data-i18n="musicOff">Musik aus</span>
+      </button>
+      <div class="pminfo">
+        <div class="pmlabel" data-i18n="musicNoteLabel">Musik dieser Station</div>
+        <div id="paintMusicTitle" class="pmtitle"></div>
+      </div>
+    </div>
+    <div class="pmseek">
+      <div class="xpseekhead">
+        <span class="xpseeklabel"><svg class="xpplayicon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 4.5v15l12-7.5z" fill="currentColor"/></svg><span data-i18n="musicSeek">Wiedergabe</span></span>
+        <span class="xptime" aria-hidden="true"><span id="paintMusicPos">0:00</span> / <span id="paintMusicDur">0:00</span></span>
+      </div>
+      <input type="range" id="paintMusicSeek" min="0" max="1000" value="0" step="1" data-i18n-aria="musicSeekAria" aria-label="Wiedergabeposition der Musik">
+    </div>
+    <label class="pmvol">
+      <span class="xpvolhead"><svg class="xpvolicon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5H4z" fill="currentColor"/><path d="M15.5 8.5a5 5 0 0 1 0 7M18 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span data-i18n="musicVol">Lautstärke</span><span id="paintMusicVolPct" class="xpvolpct">40 %</span></span>
+      <input type="range" id="paintMusicVol" min="0" max="100" value="40" data-i18n-aria="musicVolAria" aria-label="Lautstärke der Hintergrundmusik">
+    </label>
   </div>
   <div id="stage"><canvas id="cv"></canvas><canvas id="fx"></canvas><div id="toast"></div></div>
   <div class="palwrap"><div id="palette"></div></div>
@@ -566,12 +589,12 @@
   </div>
 </div>
 
-<script src="beta-config.js?v=1054"></script>
-<script src="beta-save.js?v=1054"></script>
-<script src="paintings.js?v=1054"></script>
-<script src="story.js?v=1054"></script>
-<script src="path-index.js?v=1054"></script>
-<script src="beta-prune.js?v=1054"></script>
+<script src="beta-config.js?v=1055"></script>
+<script src="beta-save.js?v=1055"></script>
+<script src="paintings.js?v=1055"></script>
+<script src="story.js?v=1055"></script>
+<script src="path-index.js?v=1055"></script>
+<script src="beta-prune.js?v=1055"></script>
 <script data-src="path-vangogh.js"></script>
 <script data-src="music-vangogh.js"></script>
 <script data-src="path-monet.js"></script>
@@ -747,12 +770,12 @@
 <script data-src="es-content.js"></script>
 <script data-src="fr-content.js"></script>
 <script data-src="it-content.js"></script>
-<script src="i18n.js?v=1054"></script>
-<script src="levels.js?v=1054"></script>
-<script src="unlock-config.js?v=1054"></script>
-<script src="unlock.js?v=1054"></script>
-<script src="app.js?v=1054"></script>
-<script src="beta.js?v=1054"></script>
+<script src="i18n.js?v=1055"></script>
+<script src="levels.js?v=1055"></script>
+<script src="unlock-config.js?v=1055"></script>
+<script src="unlock.js?v=1055"></script>
+<script src="app.js?v=1055"></script>
+<script src="beta.js?v=1055"></script>
 <script>
 /* v10.28: if a mixed cache leaves raw i18n keys in the UI, restore markup fallbacks. */
 (function(){
