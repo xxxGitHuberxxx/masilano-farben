@@ -39,7 +39,10 @@
     try { localStorage.setItem(prefix+k,v); } catch (_) {}
   }
   function valid(id) { return Object.prototype.hasOwnProperty.call(films,id); }
-  function offered(id) { return id==='app' ? appStarted : valid(id) && read('offered.'+id)==='1'; }
+  // v1057: Einmal-Merker erst, wenn der Film wirklich begonnen hat, uebersprungen oder zu Ende ist.
+  // Bricht er vorher ab (timeout, error, blocked), bekommt er beim naechsten Oeffnen eine neue Chance.
+  // Der alte Merker offered.* aus v1056 wurde schon vor dem ersten Bild gesetzt und zaehlt deshalb nicht mehr.
+  function offered(id) { return id==='app' ? appStarted : valid(id) && read('played.'+id)==='1'; }
   function sound() { return read('sound') !== 'off'; }
   function setSound(on) {
     save('sound',on?'on':'off');
@@ -66,7 +69,6 @@
       if (opt.resume || offered(id)) return Promise.resolve('seen');
       // Ein alter Erststart-Merker darf den Markenfilm nie blockieren.
       if (id==='app') appStarted=true;
-      else save('offered.'+id,'1');
       const block = opt.calm ? 'motion' : automaticBlock();
       if (block) return Promise.resolve(block);
     }
@@ -77,12 +79,20 @@
       const layer=doc.createElement('dialog'), video=doc.createElement('video');
       const off=[];
       let done=false, timer=0, paused=false, hidden=false, triedMute=false;
+      let started=false, loadT0=0, abortRetries=0, marked=false;
+      const LOAD_MS=15000, LOAD_MAX_MS=25000, STALL_MS=8000;
+      function markSeen() {
+        if (marked || id==='app' || opt.replay) { marked=true; return; }
+        marked=true;
+        save('played.'+id,'1');
+      }
       function listen(obj, type, fn, capture=false) {
         obj.addEventListener(type,fn,capture);
         off.push(function(){ obj.removeEventListener(type,fn,capture); });
       }
       function finish(reason) {
         if (done) return;
+        if (['skip','ended'].includes(reason)) markSeen();
         done=true;
         clearTimeout(timer);
         off.forEach(function(f){ f(); });
@@ -96,10 +106,20 @@
         signalState();
         resolve(reason);
       }
+      // v1057: Anfangsladen grosszuegiger (15 s seit dem letzten Ladefortschritt, hoechstens 25 s),
+      // Hänger waehrend der laufenden Wiedergabe nach 8 s ohne Fortschritt.
       function watch() {
         clearTimeout(timer);
-        if (!done && !paused && !hidden) timer=setTimeout(function(){ finish('timeout'); },4600);
+        if (done || paused || hidden) return;
+        let wait;
+        if (!started) {
+          const elapsed=Date.now()-loadT0;
+          wait=Math.min(LOAD_MS, LOAD_MAX_MS-elapsed);
+          if (wait<=0) { finish('timeout'); return; }
+        } else wait=STALL_MS;
+        timer=setTimeout(function(){ finish('timeout'); }, wait);
       }
+      function loadProgress() { if (!started) watch(); }
       function control(name,label,fn) {
         const b=doc.createElement('button');
         b.className='mi-'+name; b.type='button'; b.textContent=label;
@@ -113,7 +133,7 @@
         layer.setAttribute('aria-label',meta.title);
         layer.setAttribute('aria-modal','true');
         video.playsInline=true;
-        video.preload='none';
+        video.preload='auto';
         video.setAttribute('playsinline','');
         video.setAttribute('aria-label',meta.title);
         video.disablePictureInPicture=true;
@@ -141,9 +161,22 @@
         }
         function denied(err) {
           if (done || paused || hidden) return;
-          if (!video.muted && !triedMute && err && err.name==='NotAllowedError') {
+          const name=err && err.name;
+          if (!video.muted && !triedMute && name==='NotAllowedError') {
             triedMute=true; mute(true); start();
-          } else finish('blocked');
+            return;
+          }
+          // v1057: AbortError entsteht z. B., wenn play() unterbrochen wird, waehrend die Quelle noch laedt.
+          if (name==='AbortError' && abortRetries<3) {
+            abortRetries++;
+            if (video.readyState>=3) setTimeout(start, 150);
+            else {
+              const again=function(){ video.removeEventListener('canplay', again); start(); };
+              listen(video,'canplay',again);
+            }
+            return;
+          }
+          finish('blocked');
         }
         function start() {
           if (done || paused || hidden) return;
@@ -213,6 +246,10 @@
           try { welcome(); } catch (_) { finish('ended'); }
         });
         listen(video,'error',function(){ if (!greeting) finish('error'); });
+        listen(video,'playing',function(){ started=true; markSeen(); watch(); });
+        ['loadedmetadata','loadeddata','canplay','progress'].forEach(function(evt){
+          listen(video,evt,loadProgress);
+        });
         let last=-1;
         listen(video,'timeupdate',function(){
           takeStill();
@@ -233,6 +270,7 @@
         layer.showModal();
         skip.focus({preventScroll:true});
         signalState();
+        loadT0=Date.now();
         video.src=new URL(meta.file,dir).href;
         hidden=doc.hidden;
         if (!hidden) start();

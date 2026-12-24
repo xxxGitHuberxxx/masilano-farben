@@ -126,7 +126,7 @@ function loadTitles(){
     return Promise.resolve(window.MASILANO_TITLES);
   }
   if (titlesLoading) return titlesLoading;
-  const src = 'titles.js?v=1056';
+  const src = 'titles.js?v=1057';
   const boot = (I && I.loadScriptOnce) ? I.loadScriptOnce(src) : new Promise((res, rej) => {
     const s = document.createElement('script');
     s.src = src; s.onload = res; s.onerror = rej; document.head.appendChild(s);
@@ -138,7 +138,7 @@ function loadTitles(){
   return titlesLoading;
 }
 function assetPin(src){
-  return src.indexOf('?') >= 0 ? src : src + '?v=1056';
+  return src.indexOf('?') >= 0 ? src : src + '?v=1057';
 }
 function loadOnce(src){
   const url = assetPin(src);
@@ -1838,8 +1838,10 @@ function chooseFilmPath(path) {
   const cinema = window.MasilanoIntros;
   const normal = () => { pathCtx = { path }; storyCtx = null; showPath(path); };
   if (!cinema || !(window.MASILANO_BETA?.intro?.enabled) ||
-      !['vangogh','monet'].includes(path.id) || pathOpened(path) ||
+      !['vangogh','monet'].includes(path.id) || pathInProgress(path) ||
       (UL() && UL().pathLocked(path.id))) return normal();
+  // v1057: Ein bereits geoeffneter Weg ohne jeden Malfortschritt (z. B. nach einem abgebrochenen Film
+  // in v1056) bekommt den Kuenstlerfilm noch einmal; ob er schon lief, entscheidet der Player selbst.
   if (cinema.active) return;
   const origin = location.href;
   const meta = cinema.films[path.id];
@@ -2671,6 +2673,12 @@ function pathOpened(path){
   } catch (e) {}
   return false;
 }
+// v1057: Nur echter Malfortschritt zaehlt; blosses Oeffnen des Weges oder Ansehen eines Werks nicht.
+function pathInProgress(path){
+  // (Das blosse Ansehen des ersten Werks nach dem Film zaehlt nicht als Fortschritt.)
+  try { if (pathSteps(path).some(s => isDone(s.pid) || pctOf(s.pid) > 0)) return true; } catch (e) {}
+  return false;
+}
 function nextStationInfo(path){
   const stations = path.stations || [];
   const N = stations.length;
@@ -3003,7 +3011,7 @@ function albumRewardHtml(album){
   const faces = album.faces.map(f => {
     const F = window.MASILANO_FACES;
     const loc = (f.n && (f.n[I.lang] || f.n.de)) || f.id;
-    return `<button type="button" class="albrface" data-face="${esc(f.id)}"><img src="img/faces/${esc(f.id)}.webp?v=1056" alt="" width="72" height="72" loading="lazy" decoding="async"><span><span class="fn">${esc(loc)}</span><span class="fa">${esc(unlocked ? t(albumFaceState(album) === 'claimed' ? 'albumFaceClaimed' : 'albumFaceReady') : t('albumFaceRemain', { n: remain }))}</span></span></button>`;
+    return `<button type="button" class="albrface" data-face="${esc(f.id)}"><img src="img/faces/${esc(f.id)}.webp?v=1057" alt="" width="72" height="72" loading="lazy" decoding="async"><span><span class="fn">${esc(loc)}</span><span class="fa">${esc(unlocked ? t(albumFaceState(album) === 'claimed' ? 'albumFaceClaimed' : 'albumFaceReady') : t('albumFaceRemain', { n: remain }))}</span></span></button>`;
   }).join('');
   return `<section class="albreward${unlocked ? ' done' : ''}"><div class="rk">${esc(unlocked ? t('albumRewardDoneK') : t('albumRewardK'))}</div><p class="rlead">${esc(unlocked ? t('albumRewardDoneLead') : t('albumRewardLead', { N: album.N }))}</p><div class="albrfaces">${faces}</div></section>`;
 }
@@ -4063,14 +4071,14 @@ function loadShop(){
     if (!document.querySelector('link[data-shop-css]')) {
       const l = document.createElement('link');
       l.rel = 'stylesheet';
-      l.href = 'shop.css?v=1056';
+      l.href = 'shop.css?v=1057';
       l.setAttribute('data-shop-css', '1');
       document.head.appendChild(l);
     }
     const need = [];
-    if (!window.MASILANO_SHOP_CONFIG) need.push('shop-config.js?v=1056');
-    if (!window.MASILANO_SHOP_RES) need.push('shop-res.js?v=1056');
-    need.push('shop.js?v=1056');
+    if (!window.MASILANO_SHOP_CONFIG) need.push('shop-config.js?v=1057');
+    if (!window.MASILANO_SHOP_RES) need.push('shop-res.js?v=1057');
+    need.push('shop.js?v=1057');
     let i = 0;
     const next = () => {
       if (i >= need.length) {
@@ -4139,7 +4147,7 @@ bindShopEntries();
 let swReload = false;
 if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost' || location.hostname === '127.0.0.1')) {
   const hadCtrl = !!navigator.serviceWorker.controller;
-  navigator.serviceWorker.register('./sw.js?v=1056', { scope: './' }).catch(e => console.warn('SW', e));
+  navigator.serviceWorker.register('./sw.js?v=1057', { scope: './' }).catch(e => console.warn('SW', e));
   function requestSwReload(){
     if (!hadCtrl) return;           // first install: nothing to reload
     if (S) swReload = true; else location.reload();
