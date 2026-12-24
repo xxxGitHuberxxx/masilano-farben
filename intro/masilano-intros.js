@@ -1,4 +1,4 @@
-/* Masilano | Intro-Player 2.1.0 (v1058) | 24.12.2026
+/* Masilano | Intro-Player 2.2.0 (v1059) | 24.12.2026
  * Klassisches Script, lokal und unter einem beliebigen URL-Unterordner einsetzbar.
  * Keine automatische Navigation, keine Abhängigkeiten, keine Zugriffe auf Spielstände.
  */
@@ -19,7 +19,8 @@
   const films = Object.freeze({
     app: Object.freeze({title:'Brief 782', file:'intro-brief-782-40s.mp4', seconds:40, first:null, still:'load-brief-782.webp'}),
     vangogh: Object.freeze({title:'Vincent van Gogh · Der Anfang', file:'intro-vangogh-v3.mp4', seconds:44, first:'minersnow', still:'load-vangogh.webp'}),
-    monet: Object.freeze({title:'Claude Monet · Das Schaufenster', file:'intro-monet-v2.mp4', seconds:46, first:'carimancon', still:'load-monet.webp'})
+    monet: Object.freeze({title:'Claude Monet · Das Schaufenster', file:'intro-monet-v2.mp4', seconds:46, first:'carimancon', still:'load-monet.webp'}),
+    hokusai: Object.freeze({title:'Katsushika Hokusai · Zwei Zeichen im Schnee', file:'intro-hokusai-v1.mp4', seconds:60, first:'shopfront', still:'load-hokusai.webp'})
   });
   // v1058: Nur noch ein dezenter «Überspringen»-Knopf; kein Pause- und kein Ton-Knopf mehr.
   const ui = {
@@ -85,7 +86,7 @@
       const off=[];
       let done=false, timer=0, paused=false, hidden=false, triedMute=false;
       let started=false, loadT0=0, abortRetries=0, marked=false;
-      // v1058: etwas mehr Zeit fuer die groesseren Kuenstlerfilme (Van Gogh 53,8 MB, Monet 63,4 MB).
+      // v1058: etwas mehr Zeit fuer die groesseren Kuenstlerfilme (Van Gogh 53,8 MB, Monet 63,4 MB, Hokusai 71,2 MB).
       const LOAD_MS=20000, LOAD_MAX_MS=35000, STALL_MS=8000;
       let loader=null, barFill=null, barTimer=0, hideTimer=0, shown=false, progress=0;
       // v1058: Beim allerersten Lauf des Markenfilms kein «Überspringen»-Knopf; ein Tipp auf die Flaeche bricht immer ab.
