@@ -1,4 +1,4 @@
-/* Masilano | Intro-Player 2.0.0 | 24.12.2026
+/* Masilano | Intro-Player 2.1.0 (v1058) | 24.12.2026
  * Klassisches Script, lokal und unter einem beliebigen URL-Unterordner einsetzbar.
  * Keine automatische Navigation, keine Abhängigkeiten, keine Zugriffe auf Spielstände.
  */
@@ -17,16 +17,21 @@
   const dir = new URL('./', script.src);
   const prefix = script.dataset.speicher || 'masilano.film.v1.';
   const films = Object.freeze({
-    app: Object.freeze({title:'Brief 782', file:'intro-brief-782-40s.mp4', seconds:40, first:null}),
-    vangogh: Object.freeze({title:'Vincent van Gogh · Der Anfang', file:'intro-vangogh-v3.mp4', seconds:44, first:'minersnow'}),
-    monet: Object.freeze({title:'Claude Monet · Das Schaufenster', file:'intro-monet-v2.mp4', seconds:46, first:'carimancon'})
+    app: Object.freeze({title:'Brief 782', file:'intro-brief-782-40s.mp4', seconds:40, first:null, still:'load-brief-782.webp'}),
+    vangogh: Object.freeze({title:'Vincent van Gogh · Der Anfang', file:'intro-vangogh-v3.mp4', seconds:44, first:'minersnow', still:'load-vangogh.webp'}),
+    monet: Object.freeze({title:'Claude Monet · Das Schaufenster', file:'intro-monet-v2.mp4', seconds:46, first:'carimancon', still:'load-monet.webp'})
   });
+  // v1058: Nur noch ein dezenter «Überspringen»-Knopf; kein Pause- und kein Ton-Knopf mehr.
   const ui = {
-    de:['Überspringen','Ton einschalten','Ton ausschalten','Pause','Weiter'],
-    en:['Skip','Sound on','Mute','Pause','Resume'],
-    fr:['Passer','Activer le son','Couper le son','Pause','Reprendre'],
-    it:['Salta','Attiva audio','Disattiva audio','Pausa','Riprendi'],
-    es:['Saltar','Activar sonido','Silenciar','Pausa','Continuar']
+    de:'Überspringen', en:'Skip', fr:'Passer', it:'Salta', es:'Saltar'
+  };
+  // Ladebildschirm des Markenfilms: nur der Willkommensgruss aus der Begruessung, zweizeilig wie dort.
+  const loadCopy = {
+    de:['Willkommen in der','Welt der Meister.'],
+    en:['Welcome to the','world of the masters.'],
+    fr:['Bienvenue dans','le monde des maîtres.'],
+    it:['Benvenuto nel','mondo dei maestri.'],
+    es:['Te damos la bienvenida','al mundo de los maestros.']
   };
   const memory = new Map();
   let current = null;
@@ -80,7 +85,11 @@
       const off=[];
       let done=false, timer=0, paused=false, hidden=false, triedMute=false;
       let started=false, loadT0=0, abortRetries=0, marked=false;
-      const LOAD_MS=15000, LOAD_MAX_MS=25000, STALL_MS=8000;
+      // v1058: etwas mehr Zeit fuer die groesseren Kuenstlerfilme (Van Gogh 53,8 MB, Monet 63,4 MB).
+      const LOAD_MS=20000, LOAD_MAX_MS=35000, STALL_MS=8000;
+      let loader=null, barFill=null, barTimer=0, hideTimer=0, shown=false, progress=0;
+      // v1058: Beim allerersten Lauf des Markenfilms kein «Überspringen»-Knopf; ein Tipp auf die Flaeche bricht immer ab.
+      const showSkip=!(id==='app' && !opt.replay && read('seenAppOnce')!=='1');
       function markSeen() {
         if (marked || id==='app' || opt.replay) { marked=true; return; }
         marked=true;
@@ -93,8 +102,10 @@
       function finish(reason) {
         if (done) return;
         if (['skip','ended'].includes(reason)) markSeen();
+        // v1058: Nach dem ersten Lauf des Markenfilms (auch per Tipp abgebrochen) ist der erste Start vorbei.
+        if (id==='app' && !showSkip) save('seenAppOnce','1');
         done=true;
-        clearTimeout(timer);
+        clearTimeout(timer); clearInterval(barTimer); clearTimeout(hideTimer);
         off.forEach(function(f){ f(); });
         try { video.pause(); video.removeAttribute('src'); video.load(); } catch (_) {}
         try { if (layer.open) layer.close(); } catch (_) {}
@@ -120,6 +131,41 @@
         timer=setTimeout(function(){ finish('timeout'); }, wait);
       }
       function loadProgress() { if (!started) watch(); }
+      // Echter Pufferfortschritt (bis zum Wiedergabestart) plus sanfter Zeitfortschritt; hoechstens 92 %,
+      // bis das erste Bild wirklich laeuft.
+      function bufferedAhead() {
+        try {
+          const b=video.buffered;
+          for (let i=0;i<b.length;i++) if (b.start(i)<=video.currentTime+0.5 && b.end(i)>=video.currentTime) return b.end(i)-video.currentTime;
+        } catch (_) {}
+        return 0;
+      }
+      function setBar(v) {
+        progress=Math.max(progress,Math.min(1,v));
+        if (barFill) barFill.style.width=(progress*100).toFixed(1)+'%';
+      }
+      function tickBar() {
+        if (done || shown || !loader) return;
+        const t=(Date.now()-loadT0)/1000;
+        const gentle=0.92*(1-Math.exp(-t/7));
+        const real=0.92*Math.min(1,bufferedAhead()/3)*(video.readyState>=3?1:0.85);
+        setBar(Math.max(gentle,real));
+      }
+      function reveal() {
+        if (shown || done || !loader) return;
+        if (!(video.currentTime>0.05) && video.paused) return;
+        shown=true;
+        clearInterval(barTimer);
+        setBar(1);
+        const node=loader;
+        hideTimer=setTimeout(function(){
+          node.classList.add('mi-load-full');
+          hideTimer=setTimeout(function(){
+            node.classList.add('mi-load-hide');
+            hideTimer=setTimeout(function(){ node.remove(); if (loader===node) loader=null; },480);
+          },260);
+        },120);
+      }
       function control(name,label,fn) {
         const b=doc.createElement('button');
         b.className='mi-'+name; b.type='button'; b.textContent=label;
@@ -128,6 +174,7 @@
         return b;
       }
       try {
+        loadT0=Date.now();
         if (!doc.body || !layer.showModal || !video.canPlayType('video/mp4')) return finish('unsupported');
         layer.className='masilano-cinema';
         layer.setAttribute('aria-label',meta.title);
@@ -143,22 +190,32 @@
           try { video.volume=Math.min(1,opt.volume); } catch (_) {}
         }
         layer.appendChild(video);
-        const skip=control('skip',words[0],function(){ finish('skip'); });
-        const tone=control('tone','',function(){
-          // Ein stummes App-Profil kann den Ton nur für diesen Durchlauf freigeben.
-          if (opt.quiet && video.muted) mute(false);
-          else setSound(video.muted);
-        });
-        const toggle=control('pause',words[3],function(){
-          paused=!paused;
-          toggle.textContent=paused?words[4]:words[3];
-          if (paused) { clearTimeout(timer); video.pause(); }
-          else start();
-        });
-        function mute(flag) {
-          video.muted=flag;
-          tone.textContent=words[flag?1:2];
+        const skip=control('skip',words,function(){ finish('skip'); });
+        if (!showSkip) { skip.hidden=true; skip.setAttribute('aria-hidden','true'); }
+        function mute(flag) { video.muted=flag; }
+        // v1058: Ladebildschirm mit Standbild, beim Markenfilm nur «Willkommen in der Welt der Meister.»,
+        // dazu ein dezenter Ladebalken, bis das erste Filmbild laeuft. Kein schwarzer Bildschirm mehr.
+        loader=doc.createElement('div');
+        loader.className='mi-load'+(id==='app'?' mi-load-app':' mi-load-artist');
+        loader.setAttribute('aria-hidden','true');
+        if (meta.still) loader.style.backgroundImage='url("'+new URL(meta.still,dir).href+'")';
+        const loadBody=doc.createElement('div');
+        loadBody.className='mi-load-body';
+        if (id==='app') {
+          const lt=loadCopy[lang] || loadCopy.de;
+          const l1=doc.createElement('span'); l1.textContent=lt[0];
+          const l2=doc.createElement('em'); l2.textContent=lt[1];
+          loadBody.appendChild(l1); loadBody.appendChild(l2);
         }
+        const bar=doc.createElement('div');
+        bar.className='mi-bar';
+        barFill=doc.createElement('i');
+        bar.appendChild(barFill);
+        loadBody.appendChild(bar);
+        loader.appendChild(loadBody);
+        layer.appendChild(loader);
+        barTimer=setInterval(tickBar,120);
+        tickBar();
         function denied(err) {
           if (done || paused || hidden) return;
           const name=err && err.name;
@@ -246,7 +303,8 @@
           try { welcome(); } catch (_) { finish('ended'); }
         });
         listen(video,'error',function(){ if (!greeting) finish('error'); });
-        listen(video,'playing',function(){ started=true; markSeen(); watch(); });
+        listen(video,'playing',function(){ started=true; markSeen(); watch(); reveal(); });
+        listen(video,'timeupdate',reveal);
         ['loadedmetadata','loadeddata','canplay','progress'].forEach(function(evt){
           listen(video,evt,loadProgress);
         });
@@ -268,9 +326,8 @@
         // Bei fehlendem Stylesheet keine unbedienbare Ansicht öffnen.
         if (getComputedStyle(layer).getPropertyValue('--mi-ready').trim()!=='1') return finish('css');
         layer.showModal();
-        skip.focus({preventScroll:true});
+        layer.tabIndex=-1; layer.focus({preventScroll:true});
         signalState();
-        loadT0=Date.now();
         video.src=new URL(meta.file,dir).href;
         hidden=doc.hidden;
         if (!hidden) start();
