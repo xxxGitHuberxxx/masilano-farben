@@ -88,7 +88,7 @@
     const load = I && I.loadScriptOnce ? I.loadScriptOnce('music-' + name + '.js')
       : new Promise(function (resolve, reject) {
         const s = document.createElement('script');
-        s.src = 'music-' + name + '.js?v=1055';
+        s.src = 'music-' + name + '.js?v=1056';
         s.onload = resolve;
         s.onerror = reject;
         document.head.appendChild(s);
@@ -126,14 +126,46 @@
     return 'music/' + file + (fallback ? '.m4a' : (canOpus(audio) ? '.opus' : '.m4a'));
   }
 
+  // v1056: Waehrend eines Films pausiert die Stationsmusik wirklich (Position bleibt stehen),
+  // auch wenn sie erst waehrend des Films geladen wird. Danach laeuft sie nur weiter, wenn sie
+  // vorher lief oder waehrend des Films (Ein-Schalter, Stationswechsel) gestartet werden sollte.
+  let filmHold = false;
+  let filmResume = false;
+  function filmActive() {
+    return !!(window.MasilanoIntros && window.MasilanoIntros.active);
+  }
+  function holdForFilm() {
+    if (!filmHold) {
+      filmHold = true;
+      filmResume = !!(audio && !audio.paused);
+    }
+    if (audio) {
+      if (audio.muted) audio.muted = false;
+      if (!audio.paused) {
+        fadeId++; // laufende Ein-/Ausblendung abbrechen, damit die Position stehen bleibt
+        try { audio.pause(); } catch (e) {}
+      }
+    }
+  }
+  function syncFilmPause() {
+    if (filmActive()) { holdForFilm(); return; }
+    if (!filmHold) return;
+    filmHold = false;
+    const resume = filmResume;
+    filmResume = false;
+    if (resume && enabled && pathActive && currentFile && !document.hidden) ensurePlaying();
+  }
+  window.addEventListener('masilano:film', syncFilmPause);
   function getAudio() {
     if (audio) return audio;
     audio = new Audio();
+    if (filmActive()) holdForFilm();
     audio.preload = 'none';
     audio.setAttribute('playsinline', '');
     audio.setAttribute('aria-hidden', 'true');
     audio.addEventListener('ended', function () {
       if (!enabled || !pathActive || !currentFile) return;
+      if (filmActive()) { filmResume = true; holdForFilm(); return; }
       try {
         audio.currentTime = 0;
         audio.volume = 0;
@@ -141,6 +173,9 @@
         if (p && p.catch) p.catch(function () {});
         fadeTo(targetGain(), fadeMs());
       } catch (e) {}
+    });
+    audio.addEventListener('play', function () {
+      if (filmActive()) holdForFilm();
     });
     ['timeupdate', 'loadedmetadata', 'durationchange', 'seeked', 'play', 'pause'].forEach(function (ev) {
       audio.addEventListener(ev, function () {
@@ -153,7 +188,8 @@
         usingFallback = true;
         audio.src = srcFor(currentFile, true);
         audio.load();
-        if (enabled && gesture && pathActive) {
+        if (filmActive()) { filmResume = filmResume || (enabled && gesture && pathActive); holdForFilm(); }
+        else if (enabled && gesture && pathActive) {
           const p = audio.play();
           if (p && p.catch) p.catch(function () {});
         }
@@ -215,6 +251,7 @@
 
   function ensurePlaying() {
     if (!enabled || !gesture || !pathActive || !currentFile) return;
+    if (filmActive()) { filmResume = true; holdForFilm(); return; }
     const a = getAudio();
     const want = srcFor(currentFile, usingFallback);
     const same = a.src && a.src.indexOf(currentFile + '.') !== -1;

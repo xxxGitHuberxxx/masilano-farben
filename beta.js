@@ -117,6 +117,10 @@
   function reduceMotion() { try { return matchMedia('(prefers-reduced-motion: reduce)').matches; } catch (e) { return false; } }
   var introState = { mode: '', reason: '' };
   function closeIntro() {
+    if (window.MasilanoIntros && window.MasilanoIntros.active) {
+      window.MasilanoIntros.stop();
+      return;
+    }
     var o = document.getElementById('betaIntro');
     if (!o) return;
     if (introState.stop) { try { introState.stop(); } catch (e) {} }
@@ -228,6 +232,14 @@
     }).catch(function () { clearTimeout(guard); if (alive && document.getElementById('betaIntro')) showCard(o, 'error'); });
   }
   function openIntro(force) {
+    var cinema = window.MasilanoIntros;
+    if (cinema) {
+      if (cinema.active) return;
+      introState.mode = 'film';
+      return cinema.playInApp('app', !!force).then(function (reason) {
+        introState.mode = 'closed'; introState.reason = reason;
+      });
+    }
     if (document.getElementById('betaIntro')) return;
     var o = el('div', 'beta-intro');
     o.id = 'betaIntro'; o.setAttribute('role', 'dialog'); o.setAttribute('aria-modal', 'true'); o.setAttribute('aria-label', t('introCardTitle'));
@@ -259,8 +271,8 @@
     startCanvasIntro(o);
   }
   function maybeIntro() {
-    if (!IN.enabled || introSeen()) return;
-    if (hasProgress()) { markIntro(); return; }
+    var cinema = window.MasilanoIntros;
+    if (!IN.enabled || !cinema || !cinema.isLaunch) return;
     openIntro(false);
   }
 
@@ -274,6 +286,20 @@
       (IN.enabled ? '<button type="button" class="btn ghost" id="betaIntroReplay">' + esc(t('introReplay')) + '</button>' : '');
     card.insertBefore(row, btns);
     var b = row.querySelector('#betaIntroReplay');
+    var cinema = window.MasilanoIntros;
+    if (b && cinema) {
+      // Das Einstellungsblatt bleibt unter dem Dialog bestehen.
+      b.textContent = t('introReplay') + ' · Brief 782 (DE)';
+      b.onclick = function () { openIntro(true); };
+      ['vangogh', 'monet'].forEach(function (id) {
+        var a = el('button', 'btn ghost');
+        a.type = 'button'; a.dataset.film = id;
+        a.textContent = cinema.films[id].title + ' (DE)';
+        a.onclick = function () { cinema.playInApp(id, true); };
+        row.appendChild(a);
+      });
+      return;
+    }
     if (b) b.onclick = function () { var s = document.getElementById('settings'); if (s) s.classList.add('hidden'); openIntro(true); };
   }
   function relabelVersion() {
