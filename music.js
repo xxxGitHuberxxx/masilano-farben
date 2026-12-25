@@ -7,7 +7,7 @@
   const FADE_MS = 1000;
   const FADE_FAST = 280;
 
-  const KNOWN = { vangogh: true };
+  const KNOWN = { vangogh: true, monet: true, hokusai: true, klimt: true, anker: true };
 
   const packs = {};
   const packProm = {};
@@ -89,7 +89,7 @@
     const load = I && I.loadScriptOnce ? I.loadScriptOnce('music-' + name + '.js')
       : new Promise(function (resolve, reject) {
         const s = document.createElement('script');
-        s.src = 'music-' + name + '.js?v=1064';
+        s.src = 'music-' + name + '.js?v=1065';
         s.onload = resolve;
         s.onerror = reject;
         document.head.appendChild(s);
