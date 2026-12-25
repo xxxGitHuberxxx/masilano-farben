@@ -51,6 +51,10 @@ dialog.masilano-cinema .mi-load-app {
 dialog.masilano-cinema .mi-load-app .mi-load-body {
   background:linear-gradient(#061327df,transparent 20%,transparent 33%,#061327ba 57%,#061327 79%);
 }
+/* v1062: Kuenstler-Ladebilder vollstaendig zeigen; auf schmalen Displays (z. B. 360x780) schnitt cover die Kuenstlernamen seitlich an. */
+dialog.masilano-cinema .mi-load-artist {
+  background-color:#0b0a09; background-size:contain; background-position:center;
+}
 dialog.masilano-cinema .mi-load-artist .mi-load-body {
   background:linear-gradient(transparent 55%,#040a14b0 78%,#040a14e6 100%);
 }
@@ -80,7 +84,9 @@ dialog.masilano-cinema.mi-welcome {
   cursor:pointer; text-align:center; color:#fff5d7; overflow:auto;
   background:radial-gradient(ellipse at 55% 20%,#235077,#071529 76%);
 }
-dialog.masilano-cinema.mi-welcome canvas {
+/* v1062: Ersatzbild load-brief-782.webp, falls kein Filmbild uebernommen werden konnte; gleiche Lage wie das Canvas-Standbild. */
+dialog.masilano-cinema.mi-welcome canvas,
+dialog.masilano-cinema.mi-welcome img.mi-welcome-still {
   position:absolute; inset:0; margin:auto; height:100%; width:min(100%,76vh);
   object-fit:cover; object-position:center 39%; display:block; pointer-events:none;
 }
@@ -112,7 +118,8 @@ dialog.masilano-cinema.mi-welcome section small {
   font:italic clamp(15px,2.1vh,19px)/1.45 Georgia,serif;color:#f7e6bf;
 }
 @media (orientation:landscape) {
-  dialog.masilano-cinema.mi-welcome canvas {
+  dialog.masilano-cinema.mi-welcome canvas,
+  dialog.masilano-cinema.mi-welcome img.mi-welcome-still {
     margin:0;width:42%; height:100%;object-position:center 43%;
   }
   dialog.masilano-cinema.mi-welcome section {
