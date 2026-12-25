@@ -65,10 +65,10 @@ window.MUSIC_PACKS.anker = {
       },
       "note": {
         "de": "Musik seiner Zeit. Felix Mendelssohn komponierte das Nocturne zum Sommernachtstraum 1842, eine der beliebtesten Abendmusiken des 19. Jahrhunderts im deutschsprachigen Raum. Für Ankers Stillleben, sein Wirken im Berner Seeland und die Gotthelf-Illustrationen ist kein bestimmtes Stück überliefert.",
-        "en": "Music of his time. Felix Mendelssohn composed the Nocturne from A Midsummer Night's Dream in 1842, one of the most cherished evening pieces of the 19th century. No specific piece is documented for Anker's still lifes, civic life in Bern and Gotthelf illustrations.",
-        "es": "Música de su tiempo. Felix Mendelssohn compuso el Nocturno de El sueño de una noche de verano en 1842, una de las páginas más apreciadas del siglo XIX. No consta una obra concreta para los bodegones de Anker, su vida cívica en Berna y sus ilustraciones para Gotthelf.",
-        "fr": "Musique de son temps. Felix Mendelssohn composa le Nocturne du Songe d'une nuit d'été en 1842, l'une des pages les plus appréciées du XIXe siècle. Aucune pièce précise n'est attestée pour les natures mortes d'Anker, son engagement à Berne et ses illustrations pour Gotthelf.",
-        "it": "Musica del suo tempo. Felix Mendelssohn compose il Notturno dal Sogno di una notte di mezza estate nel 1842, una delle pagine più amate dell'Ottocento. Nessun brano preciso è documentato per le nature morte di Anker, il suo impegno a Berna e le illustrazioni per Gotthelf."
+        "en": "Music of his time. Felix Mendelssohn composed the Nocturne from A Midsummer Night's Dream in 1842, one of the most cherished evening pieces of the 19th century. No specific piece is documented for Anker's still lifes, his public life in Bern and the Seeland, and his Gotthelf illustrations.",
+        "es": "Música de su tiempo. Felix Mendelssohn compuso el Nocturno de El sueño de una noche de verano en 1842, una de las páginas más apreciadas del siglo XIX. No consta una obra concreta para los bodegones de Anker, su vida pública en Berna y el Seeland y sus ilustraciones para Gotthelf.",
+        "fr": "Musique de son temps. Felix Mendelssohn composa le Nocturne du Songe d'une nuit d'été en 1842, l'une des pages les plus appréciées du XIXe siècle. Aucune pièce précise n'est attestée pour les natures mortes d'Anker, son engagement public à Berne et dans le Seeland et ses illustrations pour Gotthelf.",
+        "it": "Musica del suo tempo. Felix Mendelssohn compose il Notturno dal Sogno di una notte di mezza estate nel 1842, una delle pagine più amate dell'Ottocento. Nessun brano preciso è documentato per le nature morte di Anker, il suo impegno pubblico a Berna e nel Seeland e le illustrazioni per Gotthelf."
       },
       "credit": {
         "de": "Aufnahme: European Archive, Wikimedia Commons, gemeinfrei.",
@@ -91,9 +91,9 @@ window.MUSIC_PACKS.anker = {
       "note": {
         "de": "Musik seiner Zeit. Mit dem stillen Epilog «Der Dichter spricht» beschliesst Robert Schumann 1838 die Kinderszenen. Für Albert Ankers späte Jahre in Ins nach dem Schlaganfall und seine stillen Stubenbilder ist kein bestimmtes Stück belegt; das Klavierstück schliesst den Bogen seiner Lebensstationen.",
         "en": "Music of his time. With the quiet epilogue The Poet Speaks, Robert Schumann closed Scenes from Childhood in 1838. No specific piece is documented for Albert Anker's late years in Ins after his stroke and his quiet interiors; this piano piece closes the arc of his life.",
-        "es": "Música de su tiempo. Con el sereno epílogo Habla el poeta, Robert Schumann cerró en 1838 sus Escenas de la infancia. No consta una pieza concreta para los últimos años de Albert Anker en Ins y sus interiores silenciosos; esta página cierra el arco de su recorrido.",
-        "fr": "Musique de son temps. Par le calme épilogue Le poète parle, Robert Schumann conclut en 1838 les Scènes d'enfants. Aucune pièce précise n'est attestée pour les dernières années d'Albert Anker à Ins et ses intérieurs paisibles ; cette page referme l'arc de son parcours.",
-        "it": "Musica del suo tempo. Con il raccolto epilogo Il poeta parla, Robert Schumann concluse nel 1838 le Scene infantili. Nessun brano preciso è documentato per gli ultimi anni di Albert Anker a Ins e per i suoi interni silenziosi; questa pagina chiude l'arco del suo percorso."
+        "es": "Música de su tiempo. Con el sereno epílogo Habla el poeta, Robert Schumann cerró en 1838 sus Escenas de la infancia. No consta una pieza concreta para los últimos años de Albert Anker en Ins tras su apoplejía y sus interiores silenciosos; esta página cierra el arco de su recorrido.",
+        "fr": "Musique de son temps. Par le calme épilogue Le poète parle, Robert Schumann conclut en 1838 les Scènes d'enfants. Aucune pièce précise n'est attestée pour les dernières années d'Albert Anker à Ins après son attaque cérébrale et ses intérieurs paisibles ; cette page referme l'arc de son parcours.",
+        "it": "Musica del suo tempo. Con il raccolto epilogo Il poeta parla, Robert Schumann concluse nel 1838 le Scene infantili. Nessun brano preciso è documentato per gli ultimi anni di Albert Anker a Ins dopo l'ictus e per i suoi interni silenziosi; questa pagina chiude l'arco del suo percorso."
       },
       "credit": {
         "de": "Aufnahme: Musopen, Wikimedia Commons, gemeinfrei.",

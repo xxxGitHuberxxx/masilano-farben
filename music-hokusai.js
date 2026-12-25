@@ -65,10 +65,10 @@ window.MUSIC_PACKS.hokusai = {
       },
       "note": {
         "de": "Musik seiner Zeit. Nagauta entstand im Kabuki-Theater der Edo-Zeit und verband erzählerischen Gesang mit dem Klang der Shamisen. Für Hokusais Reisen und Landschaftsserien ist keine bestimmte Musik überliefert; diese historische Aufnahme von 1931 hält die Bühnenmusik seiner Welt fest.",
-        "en": "Music of his time. Nagauta developed in the Kabuki theatre of the Edo period, pairing narrative song with the shamisen. No specific music is documented for Hokusai's landscape series; this historical 1931 recording preserves the theatrical music of his world.",
-        "es": "Música de su tiempo. El nagauta nació en el teatro kabuki del periodo Edo, uniendo canto narrativo y shamisen. No hay música concreta documentada para las series paisajísticas de Hokusai; esta grabación histórica de 1931 conserva la música escénica de su mundo.",
-        "fr": "Musique de son temps. Le nagauta s'est développé dans le théâtre kabuki de l'époque d'Edo, mêlant chant narratif et shamisen. Aucune musique précise n'est attestée pour les séries de paysages de Hokusai ; cet enregistrement historique de 1931 conserve la musique de scène de son monde.",
-        "it": "Musica del suo tempo. Il nagauta nacque nel teatro kabuki del periodo Edo, unendo canto narrativo e shamisen. Nessuna musica precisa è documentata per le serie di paesaggi di Hokusai; questa registrazione storica del 1931 custodisce la musica teatrale del suo mondo."
+        "en": "Music of his time. Nagauta developed in the Kabuki theatre of the Edo period, pairing narrative song with the shamisen. No specific music is documented for Hokusai's travels and landscape series; this historical 1931 recording preserves the theatrical music of his world.",
+        "es": "Música de su tiempo. El nagauta nació en el teatro kabuki del periodo Edo, uniendo canto narrativo y shamisen. No hay música concreta documentada para los viajes y las series paisajísticas de Hokusai; esta grabación histórica de 1931 conserva la música escénica de su mundo.",
+        "fr": "Musique de son temps. Le nagauta s'est développé dans le théâtre kabuki de l'époque d'Edo, mêlant chant narratif et shamisen. Aucune musique précise n'est attestée pour les voyages et les séries de paysages de Hokusai ; cet enregistrement historique de 1931 conserve la musique de scène de son monde.",
+        "it": "Musica del suo tempo. Il nagauta nacque nel teatro kabuki del periodo Edo, unendo canto narrativo e shamisen. Nessuna musica precisa è documentata per i viaggi e le serie di paesaggi di Hokusai; questa registrazione storica del 1931 custodisce la musica teatrale del suo mondo."
       },
       "credit": {
         "de": "Historische Aufnahme: Musik des Orients (1931), Wikimedia Commons, gemeinfrei.",
