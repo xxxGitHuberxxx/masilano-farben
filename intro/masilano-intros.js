@@ -1,4 +1,4 @@
-/* Masilano | Intro-Player 2.2.0 (v1059) | 24.12.2026
+/* Masilano | Intro-Player 2.3.0 (v1060) | 25.12.2026
  * Klassisches Script, lokal und unter einem beliebigen URL-Unterordner einsetzbar.
  * Keine automatische Navigation, keine Abhängigkeiten, keine Zugriffe auf Spielstände.
  */
@@ -15,6 +15,8 @@
     (!entryHash || entryHash==='#heute' || (navigation==='reload' && entryHash==='#wege'));
   let appStarted=false;
   const dir = new URL('./', script.src);
+  // v1060: Die vier grossen MP4-Intros liegen auf Cloudflare R2, die kleinen Ladebilder bleiben lokal in intro/.
+  const MEDIA_BASE = 'https://pub-cac38fec912a4f22beffb4506ac4878b.r2.dev/';
   const prefix = script.dataset.speicher || 'masilano.film.v1.';
   const films = Object.freeze({
     app: Object.freeze({title:'Brief 782', file:'intro-brief-782-40s.mp4', seconds:40, first:null, still:'load-brief-782.webp'}),
@@ -329,7 +331,7 @@
         layer.showModal();
         layer.tabIndex=-1; layer.focus({preventScroll:true});
         signalState();
-        video.src=new URL(meta.file,dir).href;
+        video.src=MEDIA_BASE+meta.file;
         hidden=doc.hidden;
         if (!hidden) start();
       } catch (_) { finish('error'); }
