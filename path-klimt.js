@@ -446,7 +446,7 @@
           "pid": "klara",
           "text": [
             "Klara Klimt, eine Schwester des Malers, erscheint als junge Frau in dunkelblauem Kleid, mit Perlenkette und weissem Spitzenkragen. Der Blick geht ruhig aus dem Bild.",
-            "Das Bild entsteht um 1880, in den Jahren der Kunstgewerbeschule. Es gehört heute zum Leopold Museum in Wien."
+            "Das Bild entsteht um 1880, in den Jahren der Kunstgewerbeschule. Das Bild befindet sich als Dauerleihgabe im Leopold Museum in Wien."
           ],
           "fact": "Ölbild, um 1880. Leopold Museum, Wien."
         },
