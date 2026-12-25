@@ -291,7 +291,7 @@
       // Das Einstellungsblatt bleibt unter dem Dialog bestehen.
       b.textContent = t('introReplay') + ' · Brief 782 (DE)';
       b.onclick = function () { openIntro(true); };
-      ['vangogh', 'monet', 'hokusai', 'klimt', 'anker'].forEach(function (id) {
+      ['vangogh', 'monet', 'hokusai', 'klimt', 'anker', 'hodler'].forEach(function (id) {
         var a = el('button', 'btn ghost');
         a.type = 'button'; a.dataset.film = id;
         a.textContent = cinema.films[id].title + ' (DE)';

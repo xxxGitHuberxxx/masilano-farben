@@ -1,4 +1,4 @@
-/* Masilano | Intro-Player 2.3.3 (v1064) | 25.12.2026
+/* Masilano | Intro-Player 2.3.4 (v1067) | 25.12.2026
  * Klassisches Script, lokal und unter einem beliebigen URL-Unterordner einsetzbar.
  * Keine automatische Navigation, keine Abhängigkeiten, keine Zugriffe auf Spielstände.
  */
@@ -26,7 +26,9 @@
     hokusai: Object.freeze({title:'Katsushika Hokusai', file:'intro-hokusai-v5.mp4', seconds:60, first:'shopfront', still:'load-hokusai-v5.webp'}),
     klimt: Object.freeze({title:'Gustav Klimt', file:'intro-klimt-v2.mp4', seconds:54, first:'klara', still:'load-klimt-v2.webp'}),
     // v1064: Albert Anker V1 kommt als fuenfter Kuenstler hinzu. Kuenstlername ohne Filmtitel.
-    anker: Object.freeze({title:'Albert Anker', file:'intro-anker-v1.mp4', seconds:54, first:'aself52', still:'load-anker-v1.webp'})
+    anker: Object.freeze({title:'Albert Anker', file:'intro-anker-v1.mp4', seconds:54, first:'aself52', still:'load-anker-v1.webp'}),
+    // v1067: Ferdinand Hodler V3 kommt als sechster Kuenstler hinzu. Kuenstlername ohne Filmtitel.
+    hodler: Object.freeze({title:'Ferdinand Hodler', file:'intro-hodler-v3.mp4', seconds:56, first:'hschadau', still:'load-hodler-v3.webp'})
   });
   // v1058: Nur noch ein dezenter «Überspringen»-Knopf; kein Pause- und kein Ton-Knopf mehr.
   const ui = {
