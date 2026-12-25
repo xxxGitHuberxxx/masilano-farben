@@ -1420,7 +1420,7 @@
     if (g && !_packSnap[g]) _packSnap[g] = snapPack(g);
     _scriptProm[src] = new Promise((resolve, reject) => {
       const s = document.createElement('script');
-      s.src = src.indexOf('?') >= 0 ? src : (src + '?v=1062');
+      s.src = src.indexOf('?') >= 0 ? src : (src + '?v=1063');
       s.async = true;
       s.onload = () => { try { mergePackCopies(g); } catch (e) {} resolve(src); };
       s.onerror = () => { delete _scriptProm[src]; try { s.remove(); } catch (e) {} reject(new Error('Failed to load ' + src)); };
@@ -1582,24 +1582,34 @@
     return sortPacks((PATHTEXT_FILES[code] || []).filter(function (f) { return re.test(f); }));
   }
 
-  function evictPath(id) {
-    const src = window.PATHS;
-    if (!src || !src.length) return;
-    const keep = [];
-    for (let i = 0; i < src.length; i++) if (src[i] && src[i].id !== id) keep.push(src[i]);
-    if (keep.length === src.length) return;
-    if (typeof src.splice === 'function') {
-      src.length = 0;
-      for (let i = 0; i < keep.length; i++) src.push(keep[i]);
-      window.PATHS = src;
-    } else window.PATHS = keep;
-  }
-
   const _pathPackProm = {};
   const _pathPackReady = {};
   const LABEL_FIELDS = ['title', 'part', 'subtitle', 'life'];
   const _pathStub = {};
   const _pathPartial = {};
+  let _canonicalOrder = null;
+  let _pathsRef = null;
+
+  // v1063: Remember the canonical path order from the complete index once and never evict a path
+  // while its pack scripts load. Concurrent pack loads or tab switches can no longer drop a path
+  // or sort it to the end of the list.
+  function captureCanonicalOrder(src) {
+    const list = src || window.PATHS || [];
+    if (!list.length) return;
+    if (!_pathsRef && typeof list.splice === 'function') _pathsRef = list;
+    if (!_canonicalOrder) {
+      _canonicalOrder = [];
+      for (let i = 0; i < list.length; i++) {
+        const pid = list[i] && list[i].id;
+        if (pid && _canonicalOrder.indexOf(pid) < 0) _canonicalOrder.push(pid);
+      }
+    } else {
+      for (let i = 0; i < list.length; i++) {
+        const pid = list[i] && list[i].id;
+        if (pid && _canonicalOrder.indexOf(pid) < 0) _canonicalOrder.push(pid);
+      }
+    }
+  }
 
   function findPath(id) {
     const list = window.PATHS || [];
@@ -1607,11 +1617,50 @@
     return null;
   }
 
-  // Replace the PATHS entry for id by obj (or append obj if there is none).
-  function swapPath(id, obj) {
-    evictPath(id);
+  // Atomically replace the entry for id in-place (or append if missing) without ever leaving id absent.
+  function replacePathInPlace(id, obj) {
     if (!window.PATHS) window.PATHS = [];
-    window.PATHS.push(obj);
+    const list = window.PATHS;
+    let first = -1;
+    for (let i = 0; i < list.length; i++) {
+      if (list[i] && list[i].id === id) {
+        if (first < 0) { list[i] = obj; first = i; }
+        else { list.splice(i, 1); i--; }
+      }
+    }
+    if (first < 0) list.push(obj);
+  }
+
+  // Deduplicate window.PATHS (keeping the newest entry per id), rescue any missing stub,
+  // restore canonical index order, and sync back into the original PATHS array reference.
+  function syncAndOrderPaths() {
+    const src = window.PATHS || [];
+    if (!src.length) return;
+    captureCanonicalOrder(src);
+    const byId = new Map();
+    for (let i = 0; i < src.length; i++) {
+      const p = src[i];
+      if (p && p.id) byId.set(p.id, p);
+    }
+    if (_canonicalOrder) {
+      for (let i = 0; i < _canonicalOrder.length; i++) {
+        const pid = _canonicalOrder[i];
+        if (!byId.has(pid) && _pathStub[pid]) byId.set(pid, _pathStub[pid]);
+      }
+    }
+    const rank = {};
+    if (_canonicalOrder) {
+      for (let i = 0; i < _canonicalOrder.length; i++) rank[_canonicalOrder[i]] = i;
+    }
+    const ordered = Array.from(byId.values()).sort(function (x, y) {
+      const a = x && rank[x.id] != null ? rank[x.id] : 1e6;
+      const b = y && rank[y.id] != null ? rank[y.id] : 1e6;
+      return a - b;
+    });
+    const dst = (_pathsRef && typeof _pathsRef.splice === 'function') ? _pathsRef : src;
+    dst.length = 0;
+    for (let i = 0; i < ordered.length; i++) dst.push(ordered[i]);
+    window.PATHS = dst;
   }
 
   function pathPackReady(id, code) {
@@ -1620,19 +1669,6 @@
     code = code || lang;
     if (code === 'de') return true;
     return !!_pathPackReady[id + ':' + code];
-  }
-
-  // A loaded pack re-appends its path; put every path back where the index had it (keeps menu order stable).
-  function restoreOrder(order) {
-    const list = window.PATHS;
-    if (!list || !list.length || !order || !order.length) return;
-    const rank = {};
-    order.forEach(function (pid, i) { if (pid != null && rank[pid] == null) rank[pid] = i; });
-    const sorted = list.slice().sort(function (x, y) {
-      const a = x && rank[x.id] != null ? rank[x.id] : 1e6, b = y && rank[y.id] != null ? rank[y.id] : 1e6;
-      return a - b;
-    });
-    for (let i = 0; i < sorted.length; i++) list[i] = sorted[i];
   }
 
   function markPackFull(id) {
@@ -1651,30 +1687,37 @@
       const deKey = id + ':de';
       if (_pathPackReady[deKey]) return Promise.resolve(id);
       if (_pathPackProm[deKey]) return _pathPackProm[deKey];
-      const order = (window.PATHS || []).map(function (p) { return p && p.id; });
-      // v10.42: if an earlier attempt failed half-way, continue with its partial pack (already-run
-      // scripts are not executed again); otherwise remember the index entry before evicting it.
-      if (_pathPartial[id]) swapPath(id, _pathPartial[id]);
-      else {
+      captureCanonicalOrder();
+      // v1063: keep the index stub visible while part-1 downloads; on retry after a partial load,
+      // swap the saved partial pack in-place so part-2 appends to it without ever evicting id.
+      if (_pathPartial[id]) {
+        replacePathInPlace(id, _pathPartial[id]);
+        syncAndOrderPaths();
+      } else {
         const cur = findPath(id);
         if (cur && !_pathStub[id]) _pathStub[id] = cur;
-        evictPath(id);
       }
       const files = pathPackFiles(id);
-      _pathPackProm[deKey] = loadInOrder(files).then(function () {
+      _pathPackProm[deKey] = files.reduce(function (p, f) {
+        return p.then(function () {
+          return loadScriptOnce(f).then(function () {
+            syncAndOrderPaths();
+          });
+        });
+      }, Promise.resolve()).then(function () {
         delete _pathPartial[id];
-        restoreOrder(order);
+        syncAndOrderPaths();
         markPackFull(id);
         _pathPackReady[deKey] = true;
         return id;
       }).catch(function (err) {
         delete _pathPackProm[deKey];
-        // v10.42: never leave a half-loaded path (part-1 labels, «Dieser erste Teil …») in the menu:
-        // show the whole-life index entry again and keep the partial pack aside for the retry.
+        // v10.42/v1063: never leave a half-loaded path (part-1 labels, «Dieser erste Teil …») in the menu:
+        // restore the whole-life index entry in-place and keep the partial pack aside for the retry.
         const partial = findPath(id);
         if (partial && partial !== _pathStub[id]) _pathPartial[id] = partial;
-        if (_pathStub[id]) swapPath(id, _pathStub[id]);
-        restoreOrder(order);
+        if (_pathStub[id]) replacePathInPlace(id, _pathStub[id]);
+        syncAndOrderPaths();
         throw err;
       });
       return _pathPackProm[deKey];
