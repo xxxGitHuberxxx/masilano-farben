@@ -1,4 +1,4 @@
-/* Masilano | Intro-Player 2.3.0 (v1060) | 25.12.2026
+/* Masilano | Intro-Player 2.3.1 (v1061) | 25.12.2026
  * Klassisches Script, lokal und unter einem beliebigen URL-Unterordner einsetzbar.
  * Keine automatische Navigation, keine Abhängigkeiten, keine Zugriffe auf Spielstände.
  */
@@ -51,7 +51,9 @@
   // Bricht er vorher ab (timeout, error, blocked), bekommt er beim naechsten Oeffnen eine neue Chance.
   // Der alte Merker offered.* aus v1056 wurde schon vor dem ersten Bild gesetzt und zaehlt deshalb nicht mehr.
   function offered(id) { return id==='app' ? appStarted : valid(id) && read('played.'+id)==='1'; }
-  function sound() { return read('sound') !== 'off'; }
+  // v1061: Der alte Ton-Merker aus v1056/v1057 wird nicht mehr ausgewertet; seit v1058 gibt es keinen Ton-Knopf mehr,
+  // der ein gespeichertes 'off' wieder aufheben koennte. Der Intro-Ton richtet sich nur nach dem Musik-Schalter (opt.quiet).
+  function sound() { return true; }
   function setSound(on) {
     save('sound',on?'on':'off');
     if (current) current.sound(!!on);
@@ -183,12 +185,15 @@
         layer.setAttribute('aria-label',meta.title);
         layer.setAttribute('aria-modal','true');
         video.playsInline=true;
+        // v1061: CORS-Abruf von R2 (Access-Control-Allow-Origin: *), damit takeStill() das Filmbild
+        // fuer den START-Bildschirm auf das Canvas zeichnen kann, ohne es zu sperren.
+        video.crossOrigin='anonymous';
         video.preload='auto';
         video.setAttribute('playsinline','');
         video.setAttribute('aria-label',meta.title);
         video.disablePictureInPicture=true;
         video.disableRemotePlayback=true;
-        video.muted=!sound() || !!opt.quiet;
+        video.muted=!!opt.quiet;
         if (Number.isFinite(opt.volume) && opt.volume > 0) {
           try { video.volume=Math.min(1,opt.volume); } catch (_) {}
         }

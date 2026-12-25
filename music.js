@@ -26,8 +26,9 @@
   let ioLockUntil = 0;
   let bound = false;
 
+  // v1061: Musik ist von Anfang an eingeschaltet; nur ein ausdrueckliches 'off' (Schalter in den Einstellungen) schaltet sie aus.
   function loadOn() {
-    try { return localStorage.getItem(ON_KEY) === 'on'; } catch (e) { return false; }
+    try { return localStorage.getItem(ON_KEY) !== 'off'; } catch (e) { return true; }
   }
   function loadVol() {
     try {
@@ -88,7 +89,7 @@
     const load = I && I.loadScriptOnce ? I.loadScriptOnce('music-' + name + '.js')
       : new Promise(function (resolve, reject) {
         const s = document.createElement('script');
-        s.src = 'music-' + name + '.js?v=1060';
+        s.src = 'music-' + name + '.js?v=1061';
         s.onload = resolve;
         s.onerror = reject;
         document.head.appendChild(s);
